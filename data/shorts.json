@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T20:34:51.119Z",
+  "generatedAt": "2026-12-09T11:40:17.910Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-2asttz",
+      "id": "technology-ago9ny",
       "track": "technology",
-      "title": "UK youth social media ban set to start in May",
-      "hook": "3 outlets on this technology story",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "hook": "4 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -16,17 +16,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: UK youth social media ban set to start in May.",
+          "text": "The topic, in the outlets' own headline: Anthropic bans using Claude chatbot to crack encryption systems.",
           "visual": {
             "kind": "headline",
-            "text": "UK youth social media ban set to start in May"
+            "text": "Anthropic bans using Claude chatbot to crack encryption systems"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, DW, The Guardian.",
+          "text": "4 outlets are covering it, including BBC News, The Guardian, The Verge.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -45,34 +45,40 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-          "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T17:14:28.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "UK youth social media ban set to start in May",
-          "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-08T08:04:00.000Z"
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T09:49:37.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "British under-16s may be banned from up to 150 social media sites",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
-          "publishedAt": "2026-12-07T23:34:29.000Z"
+          "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+          "publishedAt": "2026-12-08T22:37:46.000Z"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "publishedAt": "2026-12-08T21:31:00.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "publishedAt": "2026-12-08T19:45:07.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T17:14:28.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
+      "publishedAt": "2026-12-09T09:49:37.000Z",
+      "generatedAt": "2026-12-09T11:40:17.909Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-3w5b6",
+      "id": "technology-6f8ddo",
       "track": "technology",
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
       "hook": "3 outlets on this technology story",
       "segments": [
         {
@@ -83,14 +89,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: New York Times sues Elon Musk’s AI company for copyright infringement.",
+          "text": "The topic, in the outlets' own headline: Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount.",
           "visual": {
             "kind": "headline",
-            "text": "New York Times sues Elon Musk’s AI company for copyright infringement"
+            "text": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount"
           }
         },
         {
-          "text": "3 outlets are covering it, including Ars Technica, TechCrunch, The Guardian.",
+          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -111,27 +117,27 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Ars Technica",
-          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-          "publishedAt": "2026-12-08T19:22:29.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-          "publishedAt": "2026-12-08T15:01:22.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+          "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+          "publishedAt": "2026-12-09T07:58:31.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-          "publishedAt": "2026-12-08T14:52:05.000Z"
+          "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+          "publishedAt": "2026-12-09T06:27:21.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T06:25:30.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T19:22:29.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
+      "publishedAt": "2026-12-09T07:58:31.000Z",
+      "generatedAt": "2026-12-09T11:40:17.909Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -139,7 +145,7 @@
     {
       "id": "technology-1gvuo5v",
       "track": "technology",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "hook": "3 outlets on this technology story",
       "segments": [
         {
@@ -150,14 +156,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: World on borrowed time with AI safety, Microsoft warns.",
+          "text": "The topic, in the outlets' own headline: Microsoft calls for AI laws, warning that agents are slipping out of human control.",
           "visual": {
             "kind": "headline",
-            "text": "World on borrowed time with AI safety, Microsoft warns"
+            "text": "Microsoft calls for AI laws, warning that agents are slipping out of human control"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Verge, BBC News, The Guardian.",
+          "text": "3 outlets are covering it, including TechCrunch, The Verge, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -178,16 +184,16 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "TechCrunch",
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "publishedAt": "2026-12-08T23:06:51.000Z"
+        },
+        {
           "outlet": "The Verge",
           "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
           "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
           "publishedAt": "2026-12-08T18:21:20.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T17:47:05.000Z"
         },
         {
           "outlet": "The Guardian",
@@ -197,16 +203,77 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T18:21:20.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "generatedAt": "2026-12-09T11:40:17.909Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-9kdgaa",
+      "track": "sports",
+      "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Boos for Australia captain Cummins as Clayton makes century on debut.",
+          "visual": {
+            "kind": "headline",
+            "text": "Boos for Australia captain Cummins as Clayton makes century on debut"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T10:38:24.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Pat Cummins greeted by mix of jeers and cheers as sandpapergate casts shadow over Perth Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/09/pat-cummins-greeted-mix-jeers-cheers-sandpapergate-perth-test",
+          "publishedAt": "2026-12-09T09:51:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-09T10:38:24.000Z",
+      "generatedAt": "2026-12-09T11:40:17.909Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1bhhvgo",
+      "id": "sports-stcagd",
       "track": "sports",
-      "title": "Fury v Joshua - who wins at their best?",
+      "title": "Premier League",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -217,14 +284,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Fury v Joshua - who wins at their best?.",
+          "text": "The topic, in the outlets' own headline: Premier League.",
           "visual": {
             "kind": "headline",
-            "text": "Fury v Joshua - who wins at their best?"
+            "text": "Premier League"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -245,29 +312,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC Sport",
-          "title": "Klitschko predicts victory for 'powerhouse' Joshua",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T18:20:50.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Manchester City financial rule breaches: The 10 most interesting findings",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
+          "publishedAt": "2026-12-09T09:31:37.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
-          "url": "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing",
-          "publishedAt": "2026-12-08T07:00:54.000Z"
+          "outlet": "BBC Sport",
+          "title": "Premier League",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-08T11:00:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T18:20:50.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-09T09:31:37.000Z",
+      "generatedAt": "2026-12-09T11:40:17.909Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-lhgha3",
+      "id": "sports-1ubdg3f",
       "track": "sports",
-      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -278,10 +345,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Manchester City say their defence is irrefutable - this is their argument.",
+          "text": "The topic, in the outlets' own headline: More sprints and engine tweaks - what's new in F1 in 2027?.",
           "visual": {
             "kind": "headline",
-            "text": "Manchester City say their defence is irrefutable - this is their argument"
+            "text": "More sprints and engine tweaks - what's new in F1 in 2027?"
           }
         },
         {
@@ -307,82 +374,21 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Manchester City say their defence is irrefutable - this is their argument",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T16:11:05.000Z"
+          "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T07:27:48.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "A damning body of evidence, a ruling without precedent, yet City fight to the death | David Conn",
-          "url": "https://www.theguardian.com/football/2026/dec/08/defiant-manchester-city-defence-financial-charges-crown-prince-abu-dhabi",
-          "publishedAt": "2026-12-08T08:00:54.000Z"
+          "title": "F1 season review and 2027 predictions: big beasts knuckle down for new regulations",
+          "url": "https://www.theguardian.com/sport/2026/dec/08/formula-one-f1-2026-season-review-2027-predictions",
+          "publishedAt": "2026-12-08T16:50:44.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T16:11:05.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
+      "publishedAt": "2026-12-09T07:27:48.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-3aaqiv",
-      "track": "sports",
-      "title": "Seahawks breeze past Cowboys in hunt for the playoffs",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Seahawks breeze past Cowboys in hunt for the playoffs.",
-          "visual": {
-            "kind": "headline",
-            "text": "Seahawks breeze past Cowboys in hunt for the playoffs"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Seahawks breeze past Cowboys in hunt for the playoffs",
-          "url": "https://www.bbc.co.uk/sport/american-football/videos/c615e238z83po?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T10:59:46.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Charbonnet scores twice as Seahawks rout hapless Cowboys to tie for NFC wildcard spot",
-          "url": "https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl",
-          "publishedAt": "2026-12-08T04:33:34.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-08T10:59:46.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
-      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -390,7 +396,7 @@
       "id": "finance-1uapp3d",
       "track": "finance",
       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "hook": "6 outlets on this finance story",
+      "hook": "4 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -407,10 +413,10 @@
           }
         },
         {
-          "text": "6 outlets are covering it, including The Verge, The Guardian, MarketWatch.",
+          "text": "4 outlets are covering it, including The Verge, The Guardian, BBC News.",
           "visual": {
             "kind": "number",
-            "value": "6",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -440,22 +446,10 @@
           "publishedAt": "2026-12-08T20:05:39.000Z"
         },
         {
-          "outlet": "MarketWatch",
-          "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-          "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-08T19:56:00.000Z"
-        },
-        {
           "outlet": "BBC News",
           "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-08T18:58:15.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "US government accuses executive of diverting Nvidia AI chips to China",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-          "publishedAt": "2026-12-08T18:20:45.000Z"
         },
         {
           "outlet": "Fox News",
@@ -466,15 +460,82 @@
       ],
       "location": null,
       "publishedAt": "2026-12-08T20:23:37.000Z",
-      "generatedAt": "2026-12-08T20:34:51.118Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1bw8sho",
+      "id": "finance-1r18co5",
       "track": "finance",
-      "title": "India to release bulk whisky held in trade tariff row",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "hook": "3 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Tesla and SpaceX call off a merger — at least for now.",
+          "visual": {
+            "kind": "headline",
+            "text": "Tesla and SpaceX call off a merger — at least for now"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including TechCrunch, NPR, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "publishedAt": "2026-12-08T23:54:44.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "The merger between Tesla and SpaceX has been called off",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
+          "publishedAt": "2026-12-08T11:52:28.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-07T14:50:45.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-08T23:54:44.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-1s6njgg",
+      "track": "finance",
+      "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -485,14 +546,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: India to release bulk whisky held in trade tariff row.",
+          "text": "The topic, in the outlets' own headline: Trump aide ‘emailed Fed officials urging them to cut interest rates’.",
           "visual": {
             "kind": "headline",
-            "text": "India to release bulk whisky held in trade tariff row"
+            "text": "Trump aide ‘emailed Fed officials urging them to cut interest rates’"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including The Guardian, MarketWatch.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -514,46 +575,113 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "John Healey on mission to resolve Scotch whisky tariff row on visit to India",
-          "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
-          "publishedAt": "2026-12-08T19:54:20.000Z"
+          "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "publishedAt": "2026-12-09T11:06:49.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "India to release bulk whisky held in trade tariff row",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T11:13:22.000Z"
+          "outlet": "MarketWatch",
+          "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+          "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-09T09:19:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T19:54:20.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
+      "publishedAt": "2026-12-09T11:06:49.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1r18co5",
-      "track": "finance",
-      "title": "Tesla and SpaceX call off a merger — at least for now",
-      "hook": "2 outlets on this finance story",
+      "id": "politics-19o5njg",
+      "track": "politics",
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "hook": "3 outlets on this politics story",
       "segments": [
         {
-          "text": "Here's a finance story worth a minute of your time.",
+          "text": "Here's a politics story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Tesla and SpaceX call off a merger — at least for now.",
+          "text": "The topic, in the outlets' own headline: House panel says CIA interfered with findings about 'Havana syndrome'.",
           "visual": {
             "kind": "headline",
-            "text": "Tesla and SpaceX call off a merger — at least for now"
+            "text": "House panel says CIA interfered with findings about 'Havana syndrome'"
           }
         },
         {
-          "text": "2 outlets are covering it, including NPR, BBC News.",
+          "text": "3 outlets are covering it, including NPR, The Guardian, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+          "publishedAt": "2026-12-09T06:49:16.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+          "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+          "publishedAt": "2026-12-09T05:03:03.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "US intelligence agencies manipulated 'Havana Syndrome' medical evidence, House report alleges",
+          "url": "https://www.foxnews.com/politics/us-intelligence-agencies-manipulated-havana-syndrome-medical-evidence-house-report-alleges",
+          "publishedAt": "2026-12-08T22:10:34.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-09T06:49:16.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-wsjowd",
+      "track": "politics",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Alexandria Ocasio-Cortez to run for Senate in 2028.",
+          "visual": {
+            "kind": "headline",
+            "text": "Alexandria Ocasio-Cortez to run for Senate in 2028"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, NPR.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -574,102 +702,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NPR",
-          "title": "The merger between Tesla and SpaceX has been called off",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
-          "publishedAt": "2026-12-08T11:52:28.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T14:50:45.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-08T11:52:28.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1qp9a9c",
-      "track": "politics",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "hook": "4 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Alexandria Ocasio-Cortez to run for Senate in 2028.",
-          "visual": {
-            "kind": "headline",
-            "text": "Alexandria Ocasio-Cortez to run for Senate in 2028"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including BBC News, NPR, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
           "outlet": "BBC News",
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T19:31:06.000Z"
+          "publishedAt": "2026-12-09T02:54:35.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-          "publishedAt": "2026-12-08T13:58:43.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
-          "url": "https://www.foxnews.com/politics/alexandria-ocasio-cortez-announces-senate-campaign",
-          "publishedAt": "2026-12-08T13:22:18.000Z"
-        },
-        {
-          "outlet": "Politico",
-          "title": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
-          "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
-          "publishedAt": "2026-12-06T15:38:12.000Z"
+          "title": "How AOC 'exploded the possibility' of who can be in politics",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
+          "publishedAt": "2026-12-08T20:58:32.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T19:31:06.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-09T02:54:35.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-17b88ms",
+      "id": "politics-1kbwvhe",
       "track": "politics",
-      "title": "LIVE CHAT: Mamdani's 'Tax the Rich' rally to fund socialist agenda",
+      "title": "Mamdani unveils plan to tax the super rich",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -680,10 +735,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: LIVE CHAT: Mamdani's 'Tax the Rich' rally to fund socialist agenda.",
+          "text": "The topic, in the outlets' own headline: Mamdani unveils plan to tax the super rich.",
           "visual": {
             "kind": "headline",
-            "text": "LIVE CHAT: Mamdani's 'Tax the Rich' rally to fund socialist agenda"
+            "text": "Mamdani unveils plan to tax the super rich"
           }
         },
         {
@@ -709,89 +764,28 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
-          "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-          "publishedAt": "2026-12-08T19:51:10.000Z"
+          "title": "Mamdani unveils plan to tax the super rich",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+          "publishedAt": "2026-12-09T07:36:09.000Z"
         },
         {
           "outlet": "Fox News",
-          "title": "LIVE CHAT: Mamdani's 'Tax the Rich' rally to fund socialist agenda",
-          "url": "https://www.foxnews.com/politics/live-chat-mamdanis-tax-rich-rally-fund-socialist-agenda",
-          "publishedAt": "2026-12-08T16:12:28.000Z"
+          "title": "Mamdani using taxpayer-funded office to push socialist-backed ‘Tax the Rich’ rally",
+          "url": "https://www.foxnews.com/politics/mamdani-using-taxpayer-funded-office-push-socialist-backed-tax-rich-rally",
+          "publishedAt": "2026-12-08T20:43:09.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T19:51:10.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-09T07:36:09.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-2fs0fs",
-      "track": "politics",
-      "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Trump administration wants to use TikTok settlement money to fund D.C. arch.",
-          "visual": {
-            "kind": "headline",
-            "text": "Trump administration wants to use TikTok settlement money to fund D.C. arch"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NPR, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-          "publishedAt": "2026-12-08T11:57:52.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
-          "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
-          "publishedAt": "2026-12-08T08:12:17.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-08T11:57:52.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-6bsk2s",
+      "id": "world-vixmfk",
       "track": "world",
-      "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
       "hook": "4 outlets on this world story",
       "segments": [
         {
@@ -802,14 +796,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Germany’s far-right AfD takes power in a state, a first since WWII.",
+          "text": "The topic, in the outlets' own headline: Iran-backed Houthi rebels strike skyscraper in Saudi capital.",
           "visual": {
             "kind": "headline",
-            "text": "Germany’s far-right AfD takes power in a state, a first since WWII"
+            "text": "Iran-backed Houthi rebels strike skyscraper in Saudi capital"
           }
         },
         {
-          "text": "4 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
+          "text": "4 outlets are covering it, including BBC News, Al Jazeera, NPR.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -830,41 +824,41 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
-          "publishedAt": "2026-12-08T18:21:33.000Z"
-        },
-        {
           "outlet": "BBC News",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T16:56:50.000Z"
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T10:33:42.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-          "publishedAt": "2026-12-08T16:27:37.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+          "publishedAt": "2026-12-09T10:33:41.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-          "publishedAt": "2026-12-08T12:29:28.000Z"
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "publishedAt": "2026-12-09T08:40:12.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-09T04:21:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T18:21:33.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-09T10:33:42.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-v0smo",
+      "id": "world-1bwbkem",
       "track": "world",
-      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "title": "Far right takes power in German state for first time since World War Two",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -875,14 +869,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Syrians celebrate two years since ouster of Assad dynasty.",
+          "text": "The topic, in the outlets' own headline: Far right takes power in German state for first time since World War Two.",
           "visual": {
             "kind": "headline",
-            "text": "Syrians celebrate two years since ouster of Assad dynasty"
+            "text": "Far right takes power in German state for first time since World War Two"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -903,35 +897,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Syrians celebrate two years since ouster of Assad dynasty",
-          "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-          "publishedAt": "2026-12-08T19:08:48.000Z"
+          "outlet": "BBC News",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-08T16:56:50.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Two years after Assad, optimism gives way to realism in Syria",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T05:53:15.000Z"
+          "outlet": "The Guardian",
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "publishedAt": "2026-12-08T16:27:37.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-          "publishedAt": "2026-12-06T22:49:03.000Z"
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "publishedAt": "2026-12-08T12:29:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T19:08:48.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-08T16:56:50.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-g8lkza",
+      "id": "world-g1n0gd",
       "track": "world",
-      "title": "Barcelona v Manchester City: Champions League – live",
+      "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
       "hook": "2 outlets on this world story",
       "segments": [
         {
@@ -942,14 +936,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Barcelona v Manchester City: Champions League – live.",
+          "text": "The topic, in the outlets' own headline: Why Zelenskyy doesn’t think Trump wants Ukraine to win.",
           "visual": {
             "kind": "headline",
-            "text": "Barcelona v Manchester City: Champions League – live"
+            "text": "Why Zelenskyy doesn’t think Trump wants Ukraine to win"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
+          "text": "2 outlets are covering it, including The Guardian, Politico.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -971,28 +965,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Barcelona v Manchester City: Champions League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
-          "publishedAt": "2026-12-08T20:30:49.000Z"
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+          "publishedAt": "2026-12-09T10:59:04.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
-          "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-          "publishedAt": "2026-12-08T19:03:05.000Z"
+          "outlet": "Politico",
+          "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
+          "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
+          "publishedAt": "2026-12-09T10:45:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T20:30:49.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
+      "publishedAt": "2026-12-09T10:59:04.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-898s12",
+      "id": "india-186ltq6",
       "track": "india",
-      "title": "Elusive tiger spotted on road in Vandalur, moves back into forest",
+      "title": "Nipah outbreak puts Telangana on alert: 10 things to know",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1003,14 +997,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Elusive tiger spotted on road in Vandalur, moves back into forest.",
+          "text": "The topic, in the outlets' own headline: Nipah outbreak puts Telangana on alert: 10 things to know.",
           "visual": {
             "kind": "headline",
-            "text": "Elusive tiger spotted on road in Vandalur, moves back into forest"
+            "text": "Nipah outbreak puts Telangana on alert: 10 things to know"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Hindu, BBC News.",
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1032,28 +1026,28 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Elusive tiger spotted on road in Vandalur, moves back into forest",
-          "url": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-in-vandalur-moves-back-into-forest-says-minister/article71789863.ece",
-          "publishedAt": "2026-12-08T19:15:20.000Z"
+          "title": "No fresh Nipah case, 30 people test negative: Officials inform Telangana Health Minister",
+          "url": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-case-30-people-test-negative-officials-inform-telangana-health-ministe/article71794430.ece",
+          "publishedAt": "2026-12-09T11:28:52.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-          "url": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T14:47:51.000Z"
+          "outlet": "Times of India",
+          "title": "Nipah scare: Five deaths under probe as Telangana steps up surveillance",
+          "url": "https://timesofindia.indiatimes.com/india/nipah-scare-five-deaths-under-probe-as-telangana-steps-up-surveillance/articleshow/136589260.cms",
+          "publishedAt": "2026-12-09T11:10:42.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T19:15:20.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
+      "publishedAt": "2026-12-09T11:28:52.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-w0uaf5",
+      "id": "india-wxeq09",
       "track": "india",
-      "title": "Akhilesh Yadav's \"Curse Of Ram\" Warning As Ayodhya Seers Protest His Visit",
+      "title": "FCRA bill panel to seek extension amid concerns from Christian groups, activists",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1064,10 +1058,71 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Akhilesh Yadav's \"Curse Of Ram\" Warning As Ayodhya Seers Protest His Visit.",
+          "text": "The topic, in the outlets' own headline: FCRA bill panel to seek extension amid concerns from Christian groups, activists.",
           "visual": {
             "kind": "headline",
-            "text": "Akhilesh Yadav's \"Curse Of Ram\" Warning As Ayodhya Seers Protest His Visit"
+            "text": "FCRA bill panel to seek extension amid concerns from Christian groups, activists"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "FCRA Bill JPC to seek extension of tenure; Christian groups, ex-SC judge make presentations",
+          "url": "https://www.thehindu.com/news/national/fcra-bill-jpc-to-seek-extension-of-tenure-christian-groups-ex-sc-judge-make-presentations/article71795277.ece",
+          "publishedAt": "2026-12-09T11:24:45.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "FCRA bill panel to seek extension amid concerns from Christian groups, activists",
+          "url": "https://timesofindia.indiatimes.com/india/fcra-bill-panel-to-seek-extension-amid-concerns-from-christian-groups-activists/articleshow/136589552.cms",
+          "publishedAt": "2026-12-09T10:51:52.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-09T11:24:45.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1plqmlq",
+      "track": "india",
+      "title": "\"Will MK Stalin Be Made Chief Minister Too?\" Politics Over Supriya Sule Buzz",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: \"Will MK Stalin Be Made Chief Minister Too?\" Politics Over Supriya Sule Buzz.",
+          "visual": {
+            "kind": "headline",
+            "text": "\"Will MK Stalin Be Made Chief Minister Too?\" Politics Over Supriya Sule Buzz"
           }
         },
         {
@@ -1093,81 +1148,20 @@
       "sources": [
         {
           "outlet": "NDTV",
-          "title": "Akhilesh Yadav's \"Curse Of Ram\" Warning As Ayodhya Seers Protest His Visit",
-          "url": "https://www.ndtv.com/india-news/cars-vandalised-massive-protest-in-ayodhya-over-akhilesh-yadavs-visit-12434102#publisher=newsstand",
-          "publishedAt": "2026-12-08T17:33:00.000Z"
+          "title": "\"Will MK Stalin Be Made Chief Minister Too?\" Politics Over Supriya Sule Buzz",
+          "url": "https://www.ndtv.com/india-news/prasad-to-pawar-chasing-power-politics-on-ncp-sp-mp-supriya-sule-for-maharashtra-chief-minister-post-buzz-12439176#publisher=newsstand",
+          "publishedAt": "2026-12-09T10:18:04.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "36 yrs after Mulayam's folly, Akhilesh's Ram Temple visit a battle to reclaim Ayodhya",
-          "url": "https://timesofindia.indiatimes.com/india/36-years-after-mulayams-folly-akhileshs-pda-at-ram-temple-a-battle-to-reclaim-ayodhya/articleshow/136566478.cms",
-          "publishedAt": "2026-12-08T15:42:24.000Z"
+          "title": "NCP (SP) MP makes a case for Supriya Sule as Maharashtra CM; Sanjay Raut has a dare for BJP",
+          "url": "https://timesofindia.indiatimes.com/india/ncp-sp-mp-makes-a-case-for-supriya-sule-as-maharashtra-cm-sanjay-raut-has-a-dare-for-bjp/articleshow/136583053.cms",
+          "publishedAt": "2026-12-09T06:57:42.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T17:33:00.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-tvjaqq",
-      "track": "india",
-      "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives.",
-          "visual": {
-            "kind": "headline",
-            "text": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "title": "'Publish In Pak Newspapers': 26/11 Mastermind Hafiz Saeed Declared Fugitive",
-          "url": "https://www.ndtv.com/india-news/pak-based-terrorist-hafiz-saeed-six-others-accused-in-26-11-mumbai-terror-case-declared-fugitive-12435917#publisher=newsstand",
-          "publishedAt": "2026-12-08T16:13:18.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
-          "url": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
-          "publishedAt": "2026-12-08T15:50:37.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-08T16:13:18.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
+      "publishedAt": "2026-12-09T10:18:04.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -1234,15 +1228,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-07T21:57:52.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-dxckzv",
+      "id": "science-az9orc",
       "track": "science",
-      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "title": "100 experts wargamed climate breakdown. Here's what happened",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1253,14 +1247,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch.",
+          "text": "The topic, in the outlets' own headline: 100 experts wargamed climate breakdown. Here's what happened.",
           "visual": {
             "kind": "headline",
-            "text": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch"
+            "text": "100 experts wargamed climate breakdown. Here's what happened"
           }
         },
         {
-          "text": "It's being reported by NASA.",
+          "text": "It's being reported by The Guardian.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -1281,23 +1275,23 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NASA",
-          "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-          "publishedAt": "2026-12-08T17:50:34.000Z"
+          "outlet": "The Guardian",
+          "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+          "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+          "publishedAt": "2026-12-09T06:00:02.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T17:50:34.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 24,
+      "publishedAt": "2026-12-09T06:00:02.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-17uwojz",
+      "id": "science-ge4mid",
       "track": "science",
-      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+      "title": "Tiny footprints lead to new nests of the elusive dormouse",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1308,14 +1302,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Curiosity’s Close-Up of the ‘Nazca’ Drill Hole.",
+          "text": "The topic, in the outlets' own headline: Tiny footprints lead to new nests of the elusive dormouse.",
           "visual": {
             "kind": "headline",
-            "text": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole"
+            "text": "Tiny footprints lead to new nests of the elusive dormouse"
           }
         },
         {
-          "text": "It's being reported by NASA.",
+          "text": "It's being reported by BBC News.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -1336,16 +1330,16 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NASA",
-          "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-          "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
-          "publishedAt": "2026-12-08T17:46:49.000Z"
+          "outlet": "BBC News",
+          "title": "Tiny footprints lead to new nests of the elusive dormouse",
+          "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T11:25:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-08T17:46:49.000Z",
-      "generatedAt": "2026-12-08T20:34:51.119Z",
-      "estDurationSec": 24,
+      "publishedAt": "2026-12-09T11:25:28.000Z",
+      "generatedAt": "2026-12-09T11:40:17.910Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     }
