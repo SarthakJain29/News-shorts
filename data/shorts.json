@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T06:19:27.481Z",
+  "generatedAt": "2026-12-11T01:40:01.614Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-ldgbuj",
+      "id": "technology-mklyhv",
       "track": "technology",
-      "title": "Social media to be banned for under-16s from May",
-      "hook": "3 outlets on this technology story",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "hook": "5 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -16,17 +16,157 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Social media to be banned for under-16s from May.",
+          "text": "The topic, in the outlets' own headline: Here is Jensen Huang’s plan to stop Nvidia chip diversion.",
           "visual": {
             "kind": "headline",
-            "text": "Social media to be banned for under-16s from May"
+            "text": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "text": "5 outlets are covering it, including BBC News, MarketWatch, The Verge.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "5",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T01:17:07.000Z"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+          "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-10T22:25:00.000Z"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "publishedAt": "2026-12-10T21:28:16.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "publishedAt": "2026-12-10T21:20:03.000Z"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "publishedAt": "2026-12-09T21:15:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-11T01:17:07.000Z",
+      "generatedAt": "2026-12-11T01:40:01.612Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-2p7o3",
+      "track": "technology",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Nscale’s Anthropic data center on hold as Nvidia’s austerity bites.",
+          "visual": {
+            "kind": "headline",
+            "text": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+          "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+          "publishedAt": "2026-12-10T15:14:45.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "publishedAt": "2026-12-10T14:58:02.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T15:14:45.000Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-1wrixs8",
+      "track": "technology",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Has Australia's under-16s social media ban worked, one year on?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Has Australia's under-16s social media ban worked, one year on?"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -50,12 +190,6 @@
           "publishedAt": "2026-12-10T03:04:24.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "One year on, has Australia’s social media ban for under-16s worked?",
-          "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-          "publishedAt": "2026-12-09T22:59:20.000Z"
-        },
-        {
           "outlet": "The Guardian",
           "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
           "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
@@ -64,277 +198,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-10T03:04:24.000Z",
-      "generatedAt": "2026-12-10T06:19:27.480Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-6f8ddo",
-      "track": "technology",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Retail giant Woolworths and Australia Post hit by suspected cyber-attacks.",
-          "visual": {
-            "kind": "headline",
-            "text": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; NAB online banking services return after outage – latest updates",
-          "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-          "publishedAt": "2026-12-10T06:10:53.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T06:25:30.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T06:10:53.000Z",
-      "generatedAt": "2026-12-10T06:19:27.480Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-1jkcq6k",
-      "track": "technology",
-      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack.",
-          "visual": {
-            "kind": "headline",
-            "text": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Verge, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-          "publishedAt": "2026-12-09T23:19:04.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-          "publishedAt": "2026-12-09T00:37:21.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-09T23:19:04.000Z",
-      "generatedAt": "2026-12-10T06:19:27.480Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-15sc67b",
+      "id": "sports-un2smu",
       "track": "sports",
-      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-      "hook": "4 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: How 'ruthless' Real Madrid were able to beat Arsenal.",
-          "visual": {
-            "kind": "headline",
-            "text": "How 'ruthless' Real Madrid were able to beat Arsenal"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including ESPN, BBC Sport, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "ESPN",
-          "title": "Mbappé double topples Arsenal as records from Ronaldo, Messi fall",
-          "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-          "publishedAt": "2026-12-10T03:08:09.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T23:24:53.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
-          "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
-          "publishedAt": "2026-12-09T22:10:15.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
-          "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
-          "publishedAt": "2026-12-09T22:05:54.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T03:08:09.000Z",
-      "generatedAt": "2026-12-10T06:19:27.480Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-89qblo",
-      "track": "sports",
-      "title": "Liverpool stunned as Porto fight back to win at Anfield",
-      "hook": "3 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Liverpool stunned as Porto fight back to win at Anfield.",
-          "visual": {
-            "kind": "headline",
-            "text": "Liverpool stunned as Porto fight back to win at Anfield"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
-          "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
-          "publishedAt": "2026-12-09T23:29:19.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Liverpool stunned as Porto fight back to win at Anfield",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T22:26:09.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-          "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-          "publishedAt": "2026-12-09T22:07:44.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-09T23:29:19.000Z",
-      "generatedAt": "2026-12-10T06:19:27.480Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-37kegz",
-      "track": "sports",
-      "title": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
+      "title": "Fury-Joshua news conference descends into chaos",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -345,14 +217,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Five-star Slavia Prague shock Bayern Munich in eight-goal thriller.",
+          "text": "The topic, in the outlets' own headline: Fury-Joshua news conference descends into chaos.",
           "visual": {
             "kind": "headline",
-            "text": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller"
+            "text": "Fury-Joshua news conference descends into chaos"
           }
         },
         {
-          "text": "2 outlets are covering it, including ESPN, BBC Sport.",
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -373,21 +245,143 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "ESPN",
-          "title": "Champions League talking points: Is Bayern Munich's season falling apart?",
-          "url": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe",
-          "publishedAt": "2026-12-10T05:29:02.000Z"
+          "outlet": "The Guardian",
+          "title": "Fury and Joshua carry scars, grief and faded glory into their moment of truth",
+          "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing",
+          "publishedAt": "2026-12-11T00:00:42.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T22:05:16.000Z"
+          "title": "Could Fury-AJ superfight signal new era for boxing?",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T00:00:15.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-10T05:29:02.000Z",
-      "generatedAt": "2026-12-10T06:19:27.480Z",
+      "publishedAt": "2026-12-11T00:00:42.000Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-fwy51p",
+      "track": "sports",
+      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: San Siro day out turns into nightmare, but Sunderland 'still growing'.",
+          "visual": {
+            "kind": "headline",
+            "text": "San Siro day out turns into nightmare, but Sunderland 'still growing'"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T23:55:41.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Sunderland’s special San Siro night turns sour in first half against Milan",
+          "url": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
+          "publishedAt": "2026-12-10T21:59:34.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T23:55:41.000Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-ypn3u6",
+      "track": "sports",
+      "title": "Sindarov beats Gukesh to become world chess champion",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Sindarov beats Gukesh to become world chess champion.",
+          "visual": {
+            "kind": "headline",
+            "text": "Sindarov beats Gukesh to become world chess champion"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Al Jazeera, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Sindarov beats Gukesh to become world chess champion",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+          "publishedAt": "2026-12-10T20:42:20.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship",
+          "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+          "publishedAt": "2026-12-10T19:32:35.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T20:42:20.000Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -396,7 +390,7 @@
       "id": "finance-d5k3zt",
       "track": "finance",
       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "hook": "5 outlets on this finance story",
+      "hook": "3 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -413,10 +407,10 @@
           }
         },
         {
-          "text": "5 outlets are covering it, including The Guardian, MarketWatch, BBC News.",
+          "text": "3 outlets are covering it, including The Guardian, BBC News, NPR.",
           "visual": {
             "kind": "number",
-            "value": "5",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -440,22 +434,10 @@
           "publishedAt": "2026-12-09T22:49:18.000Z"
         },
         {
-          "outlet": "MarketWatch",
-          "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-09T22:27:00.000Z"
-        },
-        {
           "outlet": "BBC News",
           "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
           "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-09T21:05:59.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "The Fed just threw a wrench in Trump's promise to lower costs for Americans",
-          "url": "https://www.foxnews.com/politics/fed-threw-wrench-trumps-promise-lower-costs-americans",
-          "publishedAt": "2026-12-09T19:22:07.000Z"
         },
         {
           "outlet": "NPR",
@@ -466,94 +448,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-09T22:49:18.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1psqbju",
+      "id": "finance-1ym1899",
       "track": "finance",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "hook": "5 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Nvidia has reduced CEO Jensen Huang’s salary to $1.",
-          "visual": {
-            "kind": "headline",
-            "text": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including BBC News, Al Jazeera, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-10T03:59:52.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-          "publishedAt": "2026-12-10T02:21:22.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-          "publishedAt": "2026-12-09T23:47:39.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-          "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-09T22:52:00.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-          "publishedAt": "2026-12-09T21:48:56.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T03:59:52.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1p6xhm2",
-      "track": "finance",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -564,14 +467,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Nvidia just issued a slew of new warnings about problems with its business.",
+          "text": "The topic, in the outlets' own headline: Nvidia’s stock gives back its Huang bump entirely.",
           "visual": {
             "kind": "headline",
-            "text": "Nvidia just issued a slew of new warnings about problems with its business"
+            "text": "Nvidia’s stock gives back its Huang bump entirely"
           }
         },
         {
-          "text": "2 outlets are covering it, including MarketWatch, TechCrunch.",
+          "text": "2 outlets are covering it, including TechCrunch, MarketWatch.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -591,172 +494,44 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-          "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-10T01:05:00.000Z"
-        },
         {
           "outlet": "TechCrunch",
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "publishedAt": "2026-12-10T00:38:14.000Z"
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "publishedAt": "2026-12-11T00:55:42.000Z"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+          "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-10T22:41:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-10T01:05:00.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-11T00:55:42.000Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1mnyxb9",
-      "track": "politics",
-      "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-      "hook": "3 outlets on this politics story",
+      "id": "finance-196expu",
+      "track": "finance",
+      "title": "Gatwick Airport announces £7bn investment",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Why Zelenskyy doesn’t think Trump wants Ukraine to win.",
+          "text": "The topic, in the outlets' own headline: Gatwick Airport announces £7bn investment.",
           "visual": {
             "kind": "headline",
-            "text": "Why Zelenskyy doesn’t think Trump wants Ukraine to win"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Fox News, BBC News, Politico.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
-          "url": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
-          "publishedAt": "2026-12-09T19:35:03.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T19:25:51.000Z"
-        },
-        {
-          "outlet": "Politico",
-          "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-          "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
-          "publishedAt": "2026-12-09T10:45:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-09T19:35:03.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-nrc29m",
-      "track": "politics",
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: House passes bill that would ban lawmakers from buying stocks.",
-          "visual": {
-            "kind": "headline",
-            "text": "House passes bill that would ban lawmakers from buying stocks"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NPR, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "House passes bill that would ban lawmakers from buying stocks",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-          "publishedAt": "2026-12-10T02:07:07.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
-          "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
-          "publishedAt": "2026-12-09T22:53:01.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T02:07:07.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1y5q83i",
-      "track": "politics",
-      "title": "Labour Party investigating potential hack of members' details",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Labour Party investigating potential hack of members' details.",
-          "visual": {
-            "kind": "headline",
-            "text": "Labour Party investigating potential hack of members' details"
+            "text": "Gatwick Airport announces £7bn investment"
           }
         },
         {
@@ -782,528 +557,601 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Labour investigating after ‘cyber incident’ hits party systems",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-          "publishedAt": "2026-12-10T01:10:36.000Z"
+          "title": "Gatwick announces plan to expand both terminals alongside second runway",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
+          "publishedAt": "2026-12-10T15:03:34.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Labour Party investigating potential hack of members' details",
-          "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-10T01:10:17.000Z"
+          "title": "Gatwick Airport announces £7bn investment",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T14:54:14.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-10T01:10:36.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1nbmhqh",
-      "track": "world",
-      "title": "Colombia president says he was targeted by drone strike",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Colombia president says he was targeted by drone strike.",
-          "visual": {
-            "kind": "headline",
-            "text": "Colombia president says he was targeted by drone strike"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Al Jazeera, DW, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Colombia’s president says drone missed him but killed a woman",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-          "publishedAt": "2026-12-10T04:08:43.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Colombia president says he was targeted by drone strike",
-          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-10T04:04:00.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Colombia president says his helicopter targeted in drone attack",
-          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-          "publishedAt": "2026-12-09T23:29:12.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T04:08:43.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-vixmfk",
-      "track": "world",
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Iran-backed Houthi rebels strike skyscraper in Saudi capital.",
-          "visual": {
-            "kind": "headline",
-            "text": "Iran-backed Houthi rebels strike skyscraper in Saudi capital"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, NPR, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T10:33:42.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-          "publishedAt": "2026-12-09T08:40:12.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-09T04:21:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-09T10:33:42.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-urwu2t",
-      "track": "world",
-      "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-      "hook": "2 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?.",
-          "visual": {
-            "kind": "headline",
-            "text": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-          "publishedAt": "2026-12-10T01:16:11.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-          "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-08T16:20:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T01:16:11.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-898s12",
-      "track": "india",
-      "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Drones, commandos and goats: The hunt for a tiger on the loose in India.",
-          "visual": {
-            "kind": "headline",
-            "text": "Drones, commandos and goats: The hunt for a tiger on the loose in India"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
-          "url": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
-          "publishedAt": "2026-12-10T06:03:02.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-          "url": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T14:47:51.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T06:03:02.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1a9u069",
-      "track": "india",
-      "title": "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist.",
-          "visual": {
-            "kind": "headline",
-            "text": "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Times of India, The Hindu.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Times of India",
-          "title": "Deadlier than Covid, but less contagious: What experts say about Nipah virus amid Telangana alert",
-          "url": "https://timesofindia.indiatimes.com/india/deadlier-than-covid-but-less-contagious-what-experts-say-about-nipah-virus-amid-telangana-alert/articleshow/136612900.cms",
-          "publishedAt": "2026-12-10T06:11:05.000Z"
-        },
-        {
-          "outlet": "The Hindu",
-          "title": "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist",
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/nipah-not-airborne-like-covid-but-highly-fatal-hygiene-is-key-says-scientist/article71795507.ece",
-          "publishedAt": "2026-12-10T06:09:15.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T06:11:05.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-65153y",
-      "track": "india",
-      "title": "'Will deepen India's strategic, economic ties': PM Modi kicks off four-nation tour; what's",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 'Will deepen India's strategic, economic ties': PM Modi kicks off four-nation tour; what's on agenda.",
-          "visual": {
-            "kind": "headline",
-            "text": "'Will deepen India's strategic, economic ties': PM Modi kicks off four-nation tour; what"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Indian Express, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "title": "India news Live Updates, 10 December 2026: PM Modi kicks off 4-nation tour to Czech Republic, Canada, US, Belgium",
-          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-10-december-2026-pm-modi-four-nation-tour-mark-carney-toronto-rally-rahul-gandhi-congress-10999386/",
-          "publishedAt": "2026-12-10T05:02:07.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "'Will deepen India's strategic, economic ties': PM Modi kicks off four-nation tour; what's on agenda",
-          "url": "https://timesofindia.indiatimes.com/india/will-deepen-indias-strategic-economic-ties-pm-modi-kicks-off-four-nation-tour-covering-czech-republic-canada-us-belgium-whats-on-agenda/articleshow/136609438.cms",
-          "publishedAt": "2026-12-10T03:08:26.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T05:02:07.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 30,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-zsjyxp",
-      "track": "science",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "hook": "3 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Nasa publishes first images of the Universe from new space telescope.",
-          "visual": {
-            "kind": "headline",
-            "text": "Nasa publishes first images of the Universe from new space telescope"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including NPR, BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-          "publishedAt": "2026-12-07T21:57:52.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Nasa publishes first images of the Universe from new space telescope",
-          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T21:42:06.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
-          "url": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
-          "publishedAt": "2026-12-07T20:49:31.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-07T21:57:52.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-2gzoz9",
-      "track": "science",
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: APOD: 2026 December 10 – Toward the Galactic Center Roman.",
-          "visual": {
-            "kind": "headline",
-            "text": "APOD: 2026 December 10 – Toward the Galactic Center Roman"
-          }
-        },
-        {
-          "text": "It's being reported by NASA.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NASA",
-          "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-          "publishedAt": "2026-12-10T05:05:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-10T05:05:00.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
+      "publishedAt": "2026-12-10T15:03:34.000Z",
+      "generatedAt": "2026-12-11T01:40:01.613Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-1yc00it",
+      "id": "politics-crfwfb",
+      "track": "politics",
+      "title": "Why is the UK blocking visitor visas for Eritreans?",
+      "hook": "3 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Why is the UK blocking visitor visas for Eritreans?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Why is the UK blocking visitor visas for Eritreans?"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+          "publishedAt": "2026-12-10T22:19:37.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+          "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T17:51:01.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "publishedAt": "2026-12-10T17:42:51.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T22:19:37.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-u33udu",
+      "track": "politics",
+      "title": "How Nvidia has tried to influence congressional regulation",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: How Nvidia has tried to influence congressional regulation.",
+          "visual": {
+            "kind": "headline",
+            "text": "How Nvidia has tried to influence congressional regulation"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+          "publishedAt": "2026-12-10T20:24:42.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "publishedAt": "2026-12-10T20:19:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T20:24:42.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1ar8wmg",
+      "track": "politics",
+      "title": "AOC announces run for the Senate",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: AOC announces run for the Senate.",
+          "visual": {
+            "kind": "headline",
+            "text": "AOC announces run for the Senate"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Fox News, Politico.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
+          "url": "https://www.foxnews.com/politics/kamala-harris-backs-aoc-senate-bid-vows-help-any-way-she-can",
+          "publishedAt": "2026-12-10T19:05:30.000Z"
+        },
+        {
+          "outlet": "Politico",
+          "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
+          "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479",
+          "publishedAt": "2026-12-08T16:19:18.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T19:05:30.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-xqqxi7",
+      "track": "world",
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "hook": "4 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Who is Israel’s new prime minister, Gadi Eisenkot?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Who is Israel’s new prime minister, Gadi Eisenkot?"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including Al Jazeera, NDTV, The Hindu.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+          "publishedAt": "2026-12-11T01:19:48.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "\"Look Forward To Working With Him\": PM Modi Congratulates Israel's Eisenkot",
+          "url": "https://www.ndtv.com/india-news/pm-modi-congratulates-gadi-eisenkot-on-becoming-israel-new-prime-minister-12447710#publisher=newsstand",
+          "publishedAt": "2026-12-10T23:51:45.000Z"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+          "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+          "publishedAt": "2026-12-10T22:34:37.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'Take our strategic partnership to new heights': PM Modi congratulates Gadi Eisenkot on becoming Israel PM",
+          "url": "https://timesofindia.indiatimes.com/india/take-our-strategic-partnership-to-new-heights-pm-modi-congratulates-gadi-eisenkot-on-becoming-israel-pm/articleshow/136636679.cms",
+          "publishedAt": "2026-12-10T21:46:32.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-11T01:19:48.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-htmxcr",
+      "track": "world",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Buyer of Princess Diana's $5.8m 'revenge dress' revealed.",
+          "visual": {
+            "kind": "headline",
+            "text": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T21:05:53.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+          "publishedAt": "2026-12-10T20:13:00.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+          "publishedAt": "2026-12-10T09:44:25.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T21:05:53.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-c6gxs9",
+      "track": "world",
+      "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Nvidia chief Jensen Huang's salary slashed to $1.",
+          "visual": {
+            "kind": "headline",
+            "text": "Nvidia chief Jensen Huang's salary slashed to $1"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, DW, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T10:10:25.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-10T06:44:00.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+          "publishedAt": "2026-12-09T23:47:39.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T10:10:25.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1qp5yfk",
+      "track": "india",
+      "title": "PM Modi begins landmark Czech Republic visit - what's on the agenda",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: PM Modi begins landmark Czech Republic visit - what's on the agenda.",
+          "visual": {
+            "kind": "headline",
+            "text": "PM Modi begins landmark Czech Republic visit - what's on the agenda"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "\"Yeh Dosti In Prague\": PM Modi Receives Grand Welcome In Czech Republic",
+          "url": "https://www.ndtv.com/world-news/yeh-dosti-in-prague-pm-modi-receives-grand-welcome-in-czech-republic-12446826#publisher=newsstand",
+          "publishedAt": "2026-12-10T18:42:18.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "PM Modi welcomed in Prague with Sholay's 'Yeh Dosti' rendition - video",
+          "url": "https://timesofindia.indiatimes.com/india/pm-modi-welcomed-in-prague-with-sholays-yeh-dosti-rendition-video/articleshow/136631247.cms",
+          "publishedAt": "2026-12-10T16:35:55.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T18:42:18.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-wvy1bu",
+      "track": "india",
+      "title": "Gujarat Ratifies 132nd Constitution Amendment Bill Linked To Women's Quota",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Gujarat Ratifies 132nd Constitution Amendment Bill Linked To Women's Quota.",
+          "visual": {
+            "kind": "headline",
+            "text": "Gujarat Ratifies 132nd Constitution Amendment Bill Linked To Women's Quota"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Times of India, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "title": "Women's quota, delimitation clears another step as 14 states ratify Bill; President's assent likely within a week",
+          "url": "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms",
+          "publishedAt": "2026-12-10T17:56:24.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "Gujarat Ratifies 132nd Constitution Amendment Bill Linked To Women's Quota",
+          "url": "https://www.ndtv.com/india-news/gujarat-ratifies-132nd-constitution-amendment-bill-linked-to-women-reservation-quota-delimitation-12446661#publisher=newsstand",
+          "publishedAt": "2026-12-10T16:08:23.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T17:56:24.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-7n8gfq",
+      "track": "india",
+      "title": "Amarinder’s return a double-edged sword for Congress, say analysts",
+      "hook": "1 outlet on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Amarinder’s return a double-edged sword for Congress, say analysts.",
+          "visual": {
+            "kind": "headline",
+            "text": "Amarinder’s return a double-edged sword for Congress, say analysts"
+          }
+        },
+        {
+          "text": "It's being reported by The Hindu.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Amarinder’s return a double-edged sword for Congress, say analysts",
+          "url": "https://www.thehindu.com/news/national/punjab/amarinders-return-a-double-edged-sword-for-congress-say-analysts/article71799355.ece",
+          "publishedAt": "2026-12-11T01:37:13.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-11T01:37:13.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-gu5bss",
       "track": "science",
-      "title": "A Wet Turnaround for the Four Corners",
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1314,10 +1162,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: A Wet Turnaround for the Four Corners.",
+          "text": "The topic, in the outlets' own headline: More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers.",
           "visual": {
             "kind": "headline",
-            "text": "A Wet Turnaround for the Four Corners"
+            "text": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers"
           }
         },
         {
@@ -1343,15 +1191,125 @@
       "sources": [
         {
           "outlet": "NASA",
-          "title": "A Wet Turnaround for the Four Corners",
-          "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-          "publishedAt": "2026-12-10T05:01:00.000Z"
+          "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+          "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+          "publishedAt": "2026-12-10T22:55:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-10T05:01:00.000Z",
-      "generatedAt": "2026-12-10T06:19:27.481Z",
-      "estDurationSec": 24,
+      "publishedAt": "2026-12-10T22:55:00.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1qqnrq5",
+      "track": "science",
+      "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Mosquitoes more attracted to ‘less responsible’ people at festivals, study says.",
+          "visual": {
+            "kind": "headline",
+            "text": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says"
+          }
+        },
+        {
+          "text": "It's being reported by The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+          "publishedAt": "2026-12-10T19:24:11.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T19:24:11.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-10sa6jd",
+      "track": "science",
+      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Why Met office scientists 'truly shocked' by record 2027 heat forecast.",
+          "visual": {
+            "kind": "headline",
+            "text": "Why Met office scientists 'truly shocked' by record 2027 heat forecast"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T11:22:42.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-10T11:22:42.000Z",
+      "generatedAt": "2026-12-11T01:40:01.614Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     }
