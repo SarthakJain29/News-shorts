@@ -1,79 +1,12 @@
 {
-  "generatedAt": "2026-12-12T01:38:31.756Z",
+  "generatedAt": "2026-12-13T00:15:03.051Z",
   "mode": "live",
   "shorts": [
-    {
-      "id": "technology-g4pexu",
-      "track": "technology",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "hook": "3 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Jensen Huang was unsure if he had security clearance. How is that possible?.",
-          "visual": {
-            "kind": "headline",
-            "text": "Jensen Huang was unsure if he had security clearance. How is that possible?"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T21:49:15.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-          "publishedAt": "2026-12-10T20:24:42.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-          "publishedAt": "2026-12-10T20:19:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-11T21:49:15.000Z",
-      "generatedAt": "2026-12-12T01:38:31.755Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
     {
       "id": "technology-xt1m52",
       "track": "technology",
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "hook": "3 outlets on this technology story",
+      "hook": "2 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -90,10 +23,10 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, The Guardian, Ars Technica.",
+          "text": "2 outlets are covering it, including BBC News, Ars Technica.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -117,12 +50,6 @@
           "publishedAt": "2026-12-11T20:56:01.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-          "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-          "publishedAt": "2026-12-11T12:46:46.000Z"
-        },
-        {
           "outlet": "Ars Technica",
           "title": "The passport data of world leaders was exposed by flaws in border systems",
           "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
@@ -131,8 +58,8 @@
       ],
       "location": null,
       "publishedAt": "2026-12-11T20:56:01.000Z",
-      "generatedAt": "2026-12-12T01:38:31.755Z",
-      "estDurationSec": 29,
+      "generatedAt": "2026-12-13T00:15:03.050Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -192,179 +119,33 @@
       ],
       "location": null,
       "publishedAt": "2026-12-11T04:44:15.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "generatedAt": "2026-12-13T00:15:03.050Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1la4rd6",
-      "track": "sports",
-      "title": "Fury-Joshua news conference descends into chaos",
-      "hook": "4 outlets on this sports story",
+      "id": "technology-12fyi4c",
+      "track": "technology",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "hook": "1 outlet on this technology story",
       "segments": [
         {
-          "text": "Here's a sports story worth a minute of your time.",
+          "text": "Here's a technology story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Fury-Joshua news conference descends into chaos.",
+          "text": "The topic, in the outlets' own headline: Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party.",
           "visual": {
             "kind": "headline",
-            "text": "Fury-Joshua news conference descends into chaos"
+            "text": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party"
           }
         },
         {
-          "text": "4 outlets are covering it, including The Guardian, Al Jazeera, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Tyson Fury v Anthony Joshua: heavyweight boxing updates – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live",
-          "publishedAt": "2026-12-12T01:25:52.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Tyson Fury vs Anthony Joshua LIVE: WBA Heavyweight boxing fight",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
-          "publishedAt": "2026-12-11T23:51:36.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "What time are the ringwalks? All you need to know about Fury v Joshua",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T23:38:52.000Z"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Fury vs. Joshua LIVE: Latest updates from British blockbuster in Cardiff",
-          "url": "https://www.espn.com/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing",
-          "publishedAt": "2026-12-11T21:02:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-12T01:25:52.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-11flq7a",
-      "track": "sports",
-      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-      "hook": "4 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: U.S. draw sets up Sweden showdown at 2027 Women's World Cup.",
-          "visual": {
-            "kind": "headline",
-            "text": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including The Guardian, NPR, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
-          "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
-          "publishedAt": "2026-12-11T22:42:40.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-          "publishedAt": "2026-12-11T22:05:31.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-          "publishedAt": "2026-12-11T19:34:57.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T17:44:45.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-11T22:42:40.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-fhir0h",
-      "track": "sports",
-      "title": "Hale: Jake Dickert, Wake Forest and a broken CFB system",
-      "hook": "1 outlet on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Hale: Jake Dickert, Wake Forest and a broken CFB system.",
-          "visual": {
-            "kind": "headline",
-            "text": "Hale: Jake Dickert, Wake Forest and a broken CFB system"
-          }
-        },
-        {
-          "text": "It's being reported by ESPN.",
+          "text": "It's being reported by TechCrunch.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -385,239 +166,44 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "ESPN",
-          "title": "Hale: Jake Dickert, Wake Forest and a broken CFB system",
-          "url": "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
-          "publishedAt": "2026-12-12T01:08:47.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-12T01:08:47.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 25,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-x8cb1f",
-      "track": "finance",
-      "title": "Can Jensen Huang survive as Nvidia CEO?",
-      "hook": "4 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Can Jensen Huang survive as Nvidia CEO?.",
-          "visual": {
-            "kind": "headline",
-            "text": "Can Jensen Huang survive as Nvidia CEO?"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including NPR, TechCrunch, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Can Jensen Huang survive as Nvidia CEO?",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
-          "publishedAt": "2026-12-11T20:51:38.000Z"
-        },
-        {
           "outlet": "TechCrunch",
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-          "publishedAt": "2026-12-10T21:20:03.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-10T10:10:25.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-10T06:44:00.000Z"
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+          "publishedAt": "2026-12-12T22:10:44.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T20:51:38.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-12T22:10:44.000Z",
+      "generatedAt": "2026-12-13T00:15:03.050Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1xjoej6",
-      "track": "finance",
-      "title": "Millions of Americans locked out of their retirement accounts",
-      "hook": "2 outlets on this finance story",
+      "id": "sports-290qgj",
+      "track": "sports",
+      "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+      "hook": "2 outlets on this sports story",
       "segments": [
         {
-          "text": "Here's a finance story worth a minute of your time.",
+          "text": "Here's a sports story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Millions of Americans locked out of their retirement accounts.",
+          "text": "The topic, in the outlets' own headline: Drama, chaos and uncertainty - a game to sum up Man City's season.",
           "visual": {
             "kind": "headline",
-            "text": "Millions of Americans locked out of their retirement accounts"
+            "text": "Drama, chaos and uncertainty - a game to sum up Man City's season"
           }
         },
         {
-          "text": "2 outlets are covering it, including NPR, MarketWatch.",
+          "text": "2 outlets are covering it, including BBC Sport, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-          "publishedAt": "2026-12-11T22:58:14.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-          "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-11T22:23:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-11T22:58:14.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-100s0xj",
-      "track": "finance",
-      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal.",
-          "visual": {
-            "kind": "headline",
-            "text": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including MarketWatch, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-          "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-12T01:02:00.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
-          "publishedAt": "2026-12-11T20:36:31.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-12T01:02:00.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-n1iy9z",
-      "track": "politics",
-      "title": "Burnham insists Man City records will show he acted 'in the right way'",
-      "hook": "4 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Burnham insists Man City records will show he acted 'in the right way'.",
-          "visual": {
-            "kind": "headline",
-            "text": "Burnham insists Man City records will show he acted 'in the right way'"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including BBC Sport, The Guardian, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -636,40 +222,394 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T21:30:04.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-          "publishedAt": "2026-12-11T20:54:06.000Z"
+          "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+          "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T21:19:01.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-          "publishedAt": "2026-12-11T20:23:05.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Burnham insists Man City records will show he acted 'in the right way'",
-          "url": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-10T16:25:32.000Z"
+          "title": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
+          "url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
+          "publishedAt": "2026-12-12T20:23:25.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T21:30:04.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-12T21:19:01.000Z",
+      "generatedAt": "2026-12-13T00:15:03.050Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-18ib2e1",
+      "track": "sports",
+      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Fury and Joshua - the end of an era, but not the farewell boxing wanted.",
+          "visual": {
+            "kind": "headline",
+            "text": "Fury and Joshua - the end of an era, but not the farewell boxing wanted"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Inspiration from Mike Tyson’: Joshua reveals plot to take down ‘rangy’ Fury",
+          "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-fury-fight-mike-tyson-inspiration",
+          "publishedAt": "2026-12-12T13:44:38.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T06:21:30.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T13:44:38.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-crfwfb",
+      "id": "sports-cgx1l9",
+      "track": "sports",
+      "title": "More glory for Greaves with dominant win over Wade",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: More glory for Greaves with dominant win over Wade.",
+          "visual": {
+            "kind": "headline",
+            "text": "More glory for Greaves with dominant win over Wade"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "More glory for Greaves with dominant win over Wade",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T23:25:19.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Beau Greaves stuns James Wade to become second woman to win at PDC worlds",
+          "url": "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves",
+          "publishedAt": "2026-12-12T22:21:38.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T23:25:19.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-5ubevk",
+      "track": "finance",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Jensen Huang was unsure if he had security clearance. How is that possible?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Jensen Huang was unsure if he had security clearance. How is that possible?"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+          "publishedAt": "2026-12-12T12:00:35.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T21:49:15.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T12:00:35.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-1xzduxp",
+      "track": "finance",
+      "title": "A federal THC ban is a buzzkill for customers and businesses",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: A federal THC ban is a buzzkill for customers and businesses.",
+          "visual": {
+            "kind": "headline",
+            "text": "A federal THC ban is a buzzkill for customers and businesses"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+          "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+          "publishedAt": "2026-12-11T17:42:11.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "A federal THC ban is a buzzkill for customers and businesses",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+          "publishedAt": "2026-12-11T10:00:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-11T17:42:11.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-rjd5w6",
+      "track": "finance",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I d",
+      "hook": "1 outlet on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?.",
+          "visual": {
+            "kind": "headline",
+            "text": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I"
+          }
+        },
+        {
+          "text": "It's being reported by MarketWatch.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-12T23:00:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T23:00:00.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 31,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-fa04b1",
       "track": "politics",
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "title": "What we know about the Milwaukee Islamic center shooting",
+      "hook": "3 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: What we know about the Milwaukee Islamic center shooting.",
+          "visual": {
+            "kind": "headline",
+            "text": "What we know about the Milwaukee Islamic center shooting"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+          "publishedAt": "2026-12-12T21:41:21.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T14:21:38.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "What we know about the Milwaukee Islamic center shooting",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+          "publishedAt": "2026-12-11T22:58:23.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T21:41:21.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-n1iy9z",
+      "track": "politics",
+      "title": "Burnham insists Man City records will show he acted 'in the right way'",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -680,10 +620,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Eritrea threatens UK with 'reciprocal measures' over visa ban.",
+          "text": "The topic, in the outlets' own headline: Burnham insists Man City records will show he acted 'in the right way'.",
           "visual": {
             "kind": "headline",
-            "text": "Eritrea threatens UK with 'reciprocal measures' over visa ban"
+            "text": "Burnham insists Man City records will show he acted 'in the right way'"
           }
         },
         {
@@ -709,28 +649,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T19:32:10.000Z"
+          "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T12:37:23.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "publishedAt": "2026-12-11T11:48:18.000Z"
+          "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+          "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+          "publishedAt": "2026-12-12T00:01:12.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T19:32:10.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-12T12:37:23.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1oozfas",
+      "id": "politics-1re5mo9",
       "track": "politics",
-      "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -741,14 +681,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Senate inches closer on vote to avoid an end-of-day government shutdown.",
+          "text": "The topic, in the outlets' own headline: UK Atomic Energy Authority hit by ‘cybersecurity incident’.",
           "visual": {
             "kind": "headline",
-            "text": "Senate inches closer on vote to avoid an end-of-day government shutdown"
+            "text": "UK Atomic Energy Authority hit by ‘cybersecurity incident’"
           }
         },
         {
-          "text": "2 outlets are covering it, including Fox News, NPR.",
+          "text": "2 outlets are covering it, including Al Jazeera, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -769,97 +709,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Fox News",
-          "title": "Senate clears key hurdle to avert shutdown, but midnight deadline still looms",
-          "url": "https://www.foxnews.com/politics/senate-clears-key-hurdle-avert-shutdown-midnight-deadline-looms",
-          "publishedAt": "2026-12-11T17:31:38.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-          "publishedAt": "2026-12-11T10:00:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-11T17:31:38.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1y3qbn",
-      "track": "world",
-      "title": "Police swarm scene of Milwaukee mosque shooting",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Police swarm scene of Milwaukee mosque shooting.",
-          "visual": {
-            "kind": "headline",
-            "text": "Police swarm scene of Milwaukee mosque shooting"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, Al Jazeera, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-12T01:25:30.000Z"
-        },
-        {
           "outlet": "Al Jazeera",
-          "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-          "publishedAt": "2026-12-12T00:12:08.000Z"
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+          "publishedAt": "2026-12-12T18:12:54.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "What we know about the Milwaukee Islamic center shooting",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-          "publishedAt": "2026-12-11T22:58:23.000Z"
+          "outlet": "The Guardian",
+          "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+          "publishedAt": "2026-12-12T16:29:55.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-12T01:25:30.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-12T18:12:54.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-4ckh8n",
+      "id": "world-1ydbv58",
       "track": "world",
-      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-      "hook": "3 outlets on this world story",
+      "title": "Catalan separatist leader returns to Spain after nine years in exile",
+      "hook": "5 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -869,17 +742,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia.",
+          "text": "The topic, in the outlets' own headline: Catalan separatist leader returns to Spain after nine years in exile.",
           "visual": {
             "kind": "headline",
-            "text": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia"
+            "text": "Catalan separatist leader returns to Spain after nine years in exile"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "text": "5 outlets are covering it, including Al Jazeera, The Guardian, NPR.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "5",
             "label": "outlets covering this"
           }
         },
@@ -897,36 +770,48 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T22:21:56.000Z"
-        },
-        {
           "outlet": "Al Jazeera",
-          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-          "publishedAt": "2026-12-11T21:15:44.000Z"
+          "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+          "publishedAt": "2026-12-12T21:24:37.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "publishedAt": "2026-12-11T16:40:42.000Z"
+          "title": "Catalan separatist leader returns to Spain after nine years in exile",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+          "publishedAt": "2026-12-12T14:52:36.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "publishedAt": "2026-12-12T14:05:15.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T13:56:31.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-12T09:13:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T22:21:56.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-12T21:24:37.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-tpvadp",
+      "id": "world-zu5ozq",
       "track": "world",
-      "title": "Can Gadi Eisenkot deliver political change in Israel?",
-      "hook": "3 outlets on this world story",
+      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "hook": "4 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -936,17 +821,90 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Can Gadi Eisenkot deliver political change in Israel?.",
+          "text": "The topic, in the outlets' own headline: Serbia: Is the Balkans' arms powerhouse in trouble?.",
           "visual": {
             "kind": "headline",
-            "text": "Can Gadi Eisenkot deliver political change in Israel?"
+            "text": "Serbia: Is the Balkans' arms powerhouse in trouble?"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, The Indian Express.",
+          "text": "4 outlets are covering it, including NPR, BBC News, DW.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Massive explosion rips through Serbian sky early Saturday morning",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+          "publishedAt": "2026-12-12T23:15:10.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T21:08:28.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+          "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-12T19:03:00.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+          "publishedAt": "2026-12-12T17:59:59.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T23:15:10.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-1g2u267",
+      "track": "world",
+      "title": "What is a US government shutdown?",
+      "hook": "4 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: What is a US government shutdown?.",
+          "visual": {
+            "kind": "headline",
+            "text": "What is a US government shutdown?"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -965,35 +923,41 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Can Gadi Eisenkot deliver political change in Israel?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-          "publishedAt": "2026-12-11T20:31:19.000Z"
+          "title": "Trump signs spending bill, averting last-minute government shutdown",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+          "publishedAt": "2026-12-12T19:21:06.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T11:40:39.000Z"
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T18:35:31.000Z"
         },
         {
-          "outlet": "The Indian Express",
-          "title": "PM Modi looks to build strategic ties with Israel’s leader Gadi Eisenkot",
-          "url": "https://indianexpress.com/article/india/modi-congratulates-gadi-eisenkot-israel-pm-after-netanyahu-ouster-11000781/",
-          "publishedAt": "2026-12-11T03:10:01.000Z"
+          "outlet": "NPR",
+          "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+          "publishedAt": "2026-12-12T12:40:42.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "What is a US government shutdown?",
+          "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-11T10:09:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T20:31:19.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-12T19:21:06.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1mqmu7d",
+      "id": "india-1erx97p",
       "track": "india",
-      "title": "What next after lapse of Ganga Water Treaty? | Explained",
-      "hook": "3 outlets on this india story",
+      "title": "India-Canada trade deal likely today, signals Modi at rally",
+      "hook": "4 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -1003,17 +967,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What next after lapse of Ganga Water Treaty? | Explained.",
+          "text": "The topic, in the outlets' own headline: India-Canada trade deal likely today, signals Modi at rally.",
           "visual": {
             "kind": "headline",
-            "text": "What next after lapse of Ganga Water Treaty? | Explained"
+            "text": "India-Canada trade deal likely today, signals Modi at rally"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Hindu, NDTV, BBC News.",
+          "text": "4 outlets are covering it, including The Hindu, Times of India, NDTV.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -1032,34 +996,40 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "What next after lapse of Ganga Water Treaty? | Explained",
-          "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
-          "publishedAt": "2026-12-12T01:00:04.000Z"
+          "title": "PM Modi four-nation tour LIVE: Modi, Carney witness declaration on India-Canada trade pact",
+          "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+          "publishedAt": "2026-12-13T00:03:36.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "India-Canada trade deal likely today, signals Modi at rally",
+          "url": "https://timesofindia.indiatimes.com/india/india-canada-trade-deal-likely-today-signals-modi-at-rally/articleshow/136689695.cms",
+          "publishedAt": "2026-12-12T21:58:13.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "India-Bangladesh Ganga Water Treaty Expires, Renewal Talks Yet To Begin",
-          "url": "https://www.ndtv.com/india-news/india-and-bangladesh-ganga-water-treaty-expires-renewal-talks-yet-to-begin-12452210#publisher=newsstand",
-          "publishedAt": "2026-12-11T18:29:11.000Z"
+          "title": "PM Modi Arrives In Ottawa, Stage Set For Strengthening India-Canada Ties",
+          "url": "https://www.ndtv.com/india-news/pm-modi-arrives-in-ottawa-stage-set-for-strengthening-india-canada-ties-12455693#publisher=newsstand",
+          "publishedAt": "2026-12-12T18:02:08.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T00:42:04.000Z"
+          "outlet": "The Guardian",
+          "title": "Modi hails ‘new momentum’ in Canada-India relations at Toronto rally",
+          "url": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands",
+          "publishedAt": "2026-12-12T07:53:30.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-12T01:00:04.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-13T00:03:36.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-vzk538",
+      "id": "india-2xmmdh",
       "track": "india",
-      "title": "Telangana races to fight spread of deadly Nipah virus",
+      "title": "Explosions, gunfire reported as BSF foils suspected terror infiltration in J&K",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1070,14 +1040,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Telangana races to fight spread of deadly Nipah virus.",
+          "text": "The topic, in the outlets' own headline: Explosions, gunfire reported as BSF foils suspected terror infiltration in J&K.",
           "visual": {
             "kind": "headline",
-            "text": "Telangana races to fight spread of deadly Nipah virus"
+            "text": "Explosions, gunfire reported as BSF foils suspected terror infiltration in J&K"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Hindu, BBC News.",
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1098,144 +1068,83 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "Haryana issues advisory on Nipah virus; death of three Sirsa residents under scrutiny",
-          "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
-          "publishedAt": "2026-12-11T19:52:32.000Z"
+          "outlet": "NDTV",
+          "title": "Infiltration Bid Foiled On Pakistan Border In J&K's Samba. Then An Explosion Is Heard",
+          "url": "https://www.ndtv.com/india-news/infiltration-bid-foiled-on-border-with-pakistan-in-j-ks-samba-then-a-blast-12455793#publisher=newsstand",
+          "publishedAt": "2026-12-12T18:01:15.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Telangana races to fight spread of deadly Nipah virus",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-10T07:08:53.000Z"
+          "outlet": "Times of India",
+          "title": "Explosions, gunfire reported as BSF foils suspected terror infiltration in J&K",
+          "url": "https://timesofindia.indiatimes.com/india/blasts-and-gunfire-as-bsf-foils-major-infiltration-bid-at-jk-border/articleshow/136684788.cms",
+          "publishedAt": "2026-12-12T16:13:06.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T19:52:32.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-12T18:01:15.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-xapduk",
+      "track": "india",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: How Canada's Carney and India's Modi are mending ruptured ties.",
+          "visual": {
+            "kind": "headline",
+            "text": "How Canada's Carney and India's Modi are mending ruptured ties"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including DW, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-12T14:06:00.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T23:37:14.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T14:06:00.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1dnc9o7",
-      "track": "india",
-      "title": "Smriti Irani, Yogi Adityanath, Pankaj Chaudhary named in BJP’s core committee for UP",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Smriti Irani, Yogi Adityanath, Pankaj Chaudhary named in BJP’s core committee for UP.",
-          "visual": {
-            "kind": "headline",
-            "text": "Smriti Irani, Yogi Adityanath, Pankaj Chaudhary named in BJP’s core committee for UP"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NDTV, The Indian Express.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "title": "Yogi Adityanath, Smriti Irani Among 16 Leaders In BJP Core Committee Ahead Of UP Polls",
-          "url": "https://www.ndtv.com/india-news/yogi-adityanath-smriti-irani-among-16-leaders-in-bjp-core-committee-ahead-of-up-polls-12452046#publisher=newsstand",
-          "publishedAt": "2026-12-11T17:34:39.000Z"
-        },
-        {
-          "outlet": "The Indian Express",
-          "title": "Smriti Irani, Yogi Adityanath, Pankaj Chaudhary named in BJP’s core committee for UP",
-          "url": "https://indianexpress.com/article/india/uttar-pradesh-bjp-core-committee-yogi-adityanath-smriti-irani-pankaj-chaudhary-11001847/",
-          "publishedAt": "2026-12-11T13:40:37.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-11T17:34:39.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-14l7gih",
-      "track": "science",
-      "title": "Flu, Covid or a mystery virus? Why is everyone ill? - video",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Flu, Covid or a mystery virus? Why is everyone ill? - video.",
-          "visual": {
-            "kind": "headline",
-            "text": "Flu, Covid or a mystery virus? Why is everyone ill? - video"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including MarketWatch, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-          "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-11T21:29:00.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Flu, Covid or a mystery virus? Why is everyone ill? - video",
-          "url": "https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video",
-          "publishedAt": "2026-12-10T12:40:54.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-11T21:29:00.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
-      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -1243,7 +1152,7 @@
       "id": "science-1aiefbg",
       "track": "science",
       "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "hook": "2 outlets on this science story",
+      "hook": "3 outlets on this science story",
       "segments": [
         {
           "text": "Here's a science story worth a minute of your time.",
@@ -1260,10 +1169,10 @@
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, ScienceDaily.",
+          "text": "3 outlets are covering it, including NPR, BBC News, ScienceDaily.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -1281,6 +1190,12 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "NPR",
+          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+          "publishedAt": "2026-12-12T20:20:28.000Z"
+        },
+        {
           "outlet": "BBC News",
           "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
           "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
@@ -1294,8 +1209,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T17:06:23.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "publishedAt": "2026-12-12T20:20:28.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -1356,8 +1271,63 @@
       ],
       "location": null,
       "publishedAt": "2026-12-11T16:25:10.000Z",
-      "generatedAt": "2026-12-12T01:38:31.756Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
       "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1f39c25",
+      "track": "science",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision.",
+          "visual": {
+            "kind": "headline",
+            "text": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision"
+          }
+        },
+        {
+          "text": "It's being reported by ScienceDaily.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+          "publishedAt": "2026-12-12T13:10:49.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-12T13:10:49.000Z",
+      "generatedAt": "2026-12-13T00:15:03.051Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     }
