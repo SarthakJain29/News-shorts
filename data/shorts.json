@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T06:31:57.709Z",
+  "generatedAt": "2026-12-15T05:19:45.054Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-ykbni6",
+      "id": "technology-nebxat",
       "track": "technology",
-      "title": "Researchers derailed AI cyberattacks with video games",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "hook": "3 outlets on this technology story",
       "segments": [
         {
@@ -16,10 +16,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Researchers derailed AI cyberattacks with video games.",
+          "text": "The topic, in the outlets' own headline: OpenAI’s Skydive offers high-speed voice-controlled computer use.",
           "visual": {
             "kind": "headline",
-            "text": "Researchers derailed AI cyberattacks with video games"
+            "text": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
           }
         },
         {
@@ -45,34 +45,34 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-          "publishedAt": "2026-12-14T03:41:08.000Z"
+          "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+          "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+          "publishedAt": "2026-12-15T02:58:24.000Z"
         },
         {
           "outlet": "TechCrunch",
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-          "publishedAt": "2026-12-13T15:00:00.000Z"
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "publishedAt": "2026-12-14T19:38:11.000Z"
         },
         {
           "outlet": "The Verge",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-          "publishedAt": "2026-12-12T19:13:34.000Z"
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "publishedAt": "2026-12-14T19:34:24.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T03:41:08.000Z",
-      "generatedAt": "2026-12-14T06:31:57.707Z",
+      "publishedAt": "2026-12-15T02:58:24.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-wlvmh1",
+      "id": "technology-39jn5s",
       "track": "technology",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
       "hook": "2 outlets on this technology story",
       "segments": [
         {
@@ -83,14 +83,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers.",
+          "text": "The topic, in the outlets' own headline: Kodiak launches daily driverless freight runs in Texas.",
           "visual": {
             "kind": "headline",
-            "text": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+            "text": "Kodiak launches daily driverless freight runs in Texas"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
+          "text": "2 outlets are covering it, including TechCrunch, The Verge.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -110,30 +110,30 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-          "publishedAt": "2026-12-14T05:10:05.000Z"
-        },
         {
           "outlet": "TechCrunch",
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "publishedAt": "2026-12-12T18:00:00.000Z"
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "publishedAt": "2026-12-14T23:13:28.000Z"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Kodiak launches daily driverless freight runs in Texas",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+          "publishedAt": "2026-12-14T21:06:16.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T05:10:05.000Z",
-      "generatedAt": "2026-12-14T06:31:57.707Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-14T23:13:28.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-xt1m52",
+      "id": "technology-1fe9ont",
       "track": "technology",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
       "hook": "2 outlets on this technology story",
       "segments": [
         {
@@ -144,14 +144,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Harry, Meghan and ex-PMs' passports appear to have been exposed in breach.",
+          "text": "The topic, in the outlets' own headline: Apple is delaying Siri Recap and Live Rewind.",
           "visual": {
             "kind": "headline",
-            "text": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach"
+            "text": "Apple is delaying Siri Recap and Live Rewind"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, Ars Technica.",
+          "text": "2 outlets are covering it, including TechCrunch, The Verge.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -172,29 +172,90 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T20:56:01.000Z"
+          "outlet": "TechCrunch",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "publishedAt": "2026-12-14T19:32:28.000Z"
         },
         {
-          "outlet": "Ars Technica",
-          "title": "The passport data of world leaders was exposed by flaws in border systems",
-          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-          "publishedAt": "2026-12-11T11:00:59.000Z"
+          "outlet": "The Verge",
+          "title": "Apple is delaying Siri Recap and Live Rewind",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "publishedAt": "2026-12-14T18:24:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-11T20:56:01.000Z",
-      "generatedAt": "2026-12-14T06:31:57.707Z",
+      "publishedAt": "2026-12-14T19:32:28.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-bzl218",
+      "track": "sports",
+      "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Cruz Hewitt - son of Lleyton - given Australian Open wildcard.",
+          "visual": {
+            "kind": "headline",
+            "text": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T23:21:40.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Cruz Hewitt handed Australian Open wildcard for ‘dream’ grand slam debut",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/cruz-hewitt-australian-open-tennis-wildcard-grand-slam-debut",
+          "publishedAt": "2026-12-14T21:45:26.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-14T23:21:40.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-14l8ctx",
+      "id": "sports-1cbxj2o",
       "track": "sports",
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "title": "Fury does not need to fight anymore - Warren",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -205,10 +266,71 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Aston Martin ditch sponsor that supplies Israeli army.",
+          "text": "The topic, in the outlets' own headline: Fury does not need to fight anymore - Warren.",
           "visual": {
             "kind": "headline",
-            "text": "Aston Martin ditch sponsor that supplies Israeli army"
+            "text": "Fury does not need to fight anymore - Warren"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Fury does not need to fight anymore - Warren",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T19:03:29.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
+          "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
+          "publishedAt": "2026-12-13T09:00:03.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-14T19:03:29.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-e5nycm",
+      "track": "sports",
+      "title": "How Man Utd defence has got worse - and a dilemma for January",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: How Man Utd defence has got worse - and a dilemma for January.",
+          "visual": {
+            "kind": "headline",
+            "text": "How Man Utd defence has got worse - and a dilemma for January"
           }
         },
         {
@@ -234,150 +356,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
-          "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
-          "publishedAt": "2026-12-13T21:27:26.000Z"
+          "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+          "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
+          "publishedAt": "2026-12-14T16:05:44.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Aston Martin ditch sponsor that supplies Israeli army",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-13T21:14:00.000Z"
+          "title": "How Man Utd defence has got worse - and a dilemma for January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T13:07:01.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-13T21:27:26.000Z",
-      "generatedAt": "2026-12-14T06:31:57.707Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-14T16:05:44.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-k54csz",
-      "track": "sports",
-      "title": "Vonn has eyelid surgery to remove cancerous cells",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Vonn has eyelid surgery to remove cancerous cells.",
-          "visual": {
-            "kind": "headline",
-            "text": "Vonn has eyelid surgery to remove cancerous cells"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "‘Could 2027 just please start’: Lindsey Vonn has surgery on cancerous cells under eyelid",
-          "url": "https://www.theguardian.com/sport/2026/dec/13/could-2027-just-please-start-lindsey-vonn-has-surgery-on-cancerous-cells-under-eyelid",
-          "publishedAt": "2026-12-14T01:55:50.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Vonn has eyelid surgery to remove cancerous cells",
-          "url": "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-13T20:17:33.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-14T01:55:50.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1m36kea",
-      "track": "sports",
-      "title": "Flawless Van Veen lays down World Championship marker",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Flawless Van Veen lays down World Championship marker.",
-          "visual": {
-            "kind": "headline",
-            "text": "Flawless Van Veen lays down World Championship marker"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Van Veen gives Fred Krueger a nightmare on Ally Pally with PDC World Darts rout",
-          "url": "https://www.theguardian.com/sport/2026/dec/13/van-veen-gives-fred-krueger-a-nightmare-with-rout-at-world-darts-championship",
-          "publishedAt": "2026-12-13T23:22:43.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Flawless Van Veen lays down World Championship marker",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-13T22:59:02.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-13T23:22:43.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-psf87w",
+      "id": "finance-pf2njp",
       "track": "finance",
-      "title": "Palace warning over Andrew bankers' North Korea links",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -388,10 +388,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Palace warning over Andrew bankers' North Korea links.",
+          "text": "The topic, in the outlets' own headline: BP agrees $3.6bn deal to exit North Sea after 60 years.",
           "visual": {
             "kind": "headline",
-            "text": "Palace warning over Andrew bankers' North Korea links"
+            "text": "BP agrees $3.6bn deal to exit North Sea after 60 years"
           }
         },
         {
@@ -417,28 +417,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
-          "publishedAt": "2026-12-13T16:45:03.000Z"
+          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+          "publishedAt": "2026-12-14T20:52:48.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Palace warning over Andrew bankers' North Korea links",
-          "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-13T06:01:25.000Z"
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T12:31:22.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-13T16:45:03.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-14T20:52:48.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-5ubevk",
+      "id": "finance-1rrxg3v",
       "track": "finance",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -449,14 +449,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Jensen Huang was unsure if he had security clearance. How is that possible?.",
+          "text": "The topic, in the outlets' own headline: Billionaire Warren Buffett leaves millions for longtime employees.",
           "visual": {
             "kind": "headline",
-            "text": "Jensen Huang was unsure if he had security clearance. How is that possible?"
+            "text": "Billionaire Warren Buffett leaves millions for longtime employees"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including MarketWatch, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -477,30 +477,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-          "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
-          "publishedAt": "2026-12-12T12:00:35.000Z"
+          "outlet": "MarketWatch",
+          "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+          "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-15T01:00:00.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T21:49:15.000Z"
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T23:27:58.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-12T12:00:35.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-15T01:00:00.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-4q6sjh",
+      "id": "finance-hmwizm",
       "track": "finance",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "hook": "1 outlet on this finance story",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -510,18 +510,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Anthropic boss says 'we don't know how' AI models work.",
+          "text": "The topic, in the outlets' own headline: Will the Nvidia scandal help rival chip makers?.",
           "visual": {
             "kind": "headline",
-            "text": "Anthropic boss says 'we don't know how' AI models work"
+            "text": "Will the Nvidia scandal help rival chip makers?"
           }
         },
         {
-          "text": "It's being reported by BBC News.",
+          "text": "2 outlets are covering it, including BBC News, MarketWatch.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "2",
+            "label": "outlets covering this"
           }
         },
         {
@@ -539,22 +539,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Anthropic boss says 'we don't know how' AI models work",
-          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T04:45:19.000Z"
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T00:03:13.000Z"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+          "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-14T21:25:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T04:45:19.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
+      "publishedAt": "2026-12-15T00:03:13.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-uyl6x1",
+      "id": "politics-czzu23",
       "track": "politics",
-      "title": "DNC picks Philadelphia for 2028 convention",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
       "hook": "3 outlets on this politics story",
       "segments": [
         {
@@ -565,14 +571,81 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: DNC picks Philadelphia for 2028 convention.",
+          "text": "The topic, in the outlets' own headline: Diplomacy and Trump branding collide at G20 summit.",
           "visual": {
             "kind": "headline",
-            "text": "DNC picks Philadelphia for 2028 convention"
+            "text": "Diplomacy and Trump branding collide at G20 summit"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, Fox News, Politico.",
+          "text": "3 outlets are covering it, including BBC News, Fox News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T21:38:18.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
+          "url": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
+          "publishedAt": "2026-12-14T13:28:07.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "publishedAt": "2026-12-14T12:02:02.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-14T21:38:18.000Z",
+      "generatedAt": "2026-12-15T05:19:45.053Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-flyasx",
+      "track": "politics",
+      "title": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+      "hook": "3 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: US Supreme Court declines to hear challenge to displaying Ten Commandments.",
+          "visual": {
+            "kind": "headline",
+            "text": "US Supreme Court declines to hear challenge to displaying Ten Commandments"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, NPR, Fox News.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -594,34 +667,34 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
-          "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
-          "publishedAt": "2026-12-14T00:50:50.000Z"
+          "title": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+          "url": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss",
+          "publishedAt": "2026-12-14T22:53:42.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "publishedAt": "2026-12-14T22:01:23.000Z"
         },
         {
           "outlet": "Fox News",
-          "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
-          "url": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
-          "publishedAt": "2026-12-13T22:51:25.000Z"
-        },
-        {
-          "outlet": "Politico",
-          "title": "DNC picks Philadelphia for 2028 convention",
-          "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
-          "publishedAt": "2026-12-13T22:38:31.000Z"
+          "title": "Supreme Court leaves Ten Commandments mandates intact decades after striking down nearly identical law",
+          "url": "https://www.foxnews.com/politics/supreme-court-leaves-ten-commandments-mandates-intact-decades-after-striking-down-nearly-identical-law",
+          "publishedAt": "2026-12-14T17:08:44.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T00:50:50.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-14T22:53:42.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-19p82l1",
+      "id": "politics-6193n7",
       "track": "politics",
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -632,14 +705,215 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Burnham will call out Putin if he joins G20 via video.",
+          "text": "The topic, in the outlets' own headline: Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion.",
           "visual": {
             "kind": "headline",
-            "text": "Burnham will call out Putin if he joins G20 via video"
+            "text": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
+          "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+          "publishedAt": "2026-12-15T05:00:13.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T00:47:19.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-15T05:00:13.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-wkedxw",
+      "track": "world",
+      "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+      "hook": "4 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Brazil: Indigenous Amazonian leader Raoni Metuktire dies.",
+          "visual": {
+            "kind": "headline",
+            "text": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including BBC News, DW, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T04:14:31.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+          "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-14T21:34:00.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "publishedAt": "2026-12-14T20:12:46.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "publishedAt": "2026-12-14T19:04:49.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-15T04:14:31.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-11iydas",
+      "track": "world",
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Scores killed as earthquake strikes mountainous Chinese region.",
+          "visual": {
+            "kind": "headline",
+            "text": "Scores killed as earthquake strikes mountainous Chinese region"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T15:03:43.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "publishedAt": "2026-12-14T12:09:25.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "publishedAt": "2026-12-14T06:46:24.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-14T15:03:43.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-7q2owa",
+      "track": "world",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Satellite images reveal scale of Serbia blast damage.",
+          "visual": {
+            "kind": "headline",
+            "text": "Satellite images reveal scale of Serbia blast damage"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, DW.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -661,107 +935,46 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T01:18:38.000Z"
+          "title": "Satellite images reveal scale of Serbia blast damage",
+          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T18:07:22.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-          "publishedAt": "2026-12-13T20:00:12.000Z"
+          "outlet": "DW",
+          "title": "Serbian prosecutors probe deadly blast at explosives factory",
+          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-13T19:29:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T01:18:38.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-14T18:07:22.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-czzu23",
-      "track": "politics",
-      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-      "hook": "2 outlets on this politics story",
+      "id": "india-pngd8b",
+      "track": "india",
+      "title": "India and US sign $500bn trade deal",
+      "hook": "4 outlets on this india story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a india story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: All eyes are on Trump and Xi at the Miami G20 summit.",
+          "text": "The topic, in the outlets' own headline: India and US sign $500bn trade deal.",
           "visual": {
             "kind": "headline",
-            "text": "All eyes are on Trump and Xi at the Miami G20 summit"
+            "text": "India and US sign $500bn trade deal"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-          "publishedAt": "2026-12-14T05:31:51.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-          "publishedAt": "2026-12-13T12:15:36.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-14T05:31:51.000Z",
-      "generatedAt": "2026-12-14T06:31:57.708Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1xpdr41",
-      "track": "world",
-      "title": "Satellite images show devastation of Serbia blast",
-      "hook": "4 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Satellite images show devastation of Serbia blast.",
-          "visual": {
-            "kind": "headline",
-            "text": "Satellite images show devastation of Serbia blast"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
+          "text": "4 outlets are covering it, including Al Jazeera, The Hindu, Times of India.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -783,169 +996,41 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Satellite images show devastation of Serbia blast",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
-          "publishedAt": "2026-12-14T00:23:46.000Z"
+          "title": "India and US sign $500bn trade deal",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+          "publishedAt": "2026-12-15T04:58:19.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-13T20:59:41.000Z"
+          "outlet": "The Hindu",
+          "title": "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
+          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+          "publishedAt": "2026-12-15T04:15:06.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-          "publishedAt": "2026-12-13T17:15:15.000Z"
+          "outlet": "Times of India",
+          "title": "'High on intent, opaque in content': Congress flags concerns over India-US trade pact",
+          "url": "https://timesofindia.indiatimes.com/india/high-on-intent-opaque-in-content-congress-flags-concerns-over-india-us-trade-pact/articleshow/136745739.cms",
+          "publishedAt": "2026-12-15T03:49:40.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "Massive explosion rips through Serbian sky early Saturday morning",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-          "publishedAt": "2026-12-12T23:15:10.000Z"
+          "outlet": "NDTV",
+          "title": "17% Tariffs, $500 Billion Trade: What India Stands To Gain From US Deal",
+          "url": "https://www.ndtv.com/world-news/india-us-trade-deal-donald-trump-pm-modi-india-us-sign-interim-trade-deal-what-new-delhi-stands-to-gain-12464598#publisher=newsstand",
+          "publishedAt": "2026-12-14T23:57:11.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T00:23:46.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
+      "publishedAt": "2026-12-15T04:58:19.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-gi8ogf",
-      "track": "world",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Canada's former Prime Minister Paul Martin dies aged 88.",
-          "visual": {
-            "kind": "headline",
-            "text": "Canada's former Prime Minister Paul Martin dies aged 88"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-          "publishedAt": "2026-12-14T01:27:34.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "publishedAt": "2026-12-14T01:24:02.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T01:08:02.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-14T01:27:34.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-xylolv",
-      "track": "world",
-      "title": "Earthquake in northwest China kills at least 61",
-      "hook": "2 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Earthquake in northwest China kills at least 61.",
-          "visual": {
-            "kind": "headline",
-            "text": "Earthquake in northwest China kills at least 61"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Death tolls rises after earthquake hits northwest China",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-          "publishedAt": "2026-12-14T05:17:33.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "publishedAt": "2026-12-14T04:56:11.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-14T05:17:33.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1fqy92n",
+      "id": "india-1hbrtca",
       "track": "india",
-      "title": "IndiGo cancels Kannur-Mumbai flight after Microsoft Azure outage",
-      "hook": "3 outlets on this india story",
+      "title": "IndiGo cancels 287 flights after Microsoft outage",
+      "hook": "4 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -955,17 +1040,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: IndiGo cancels Kannur-Mumbai flight after Microsoft Azure outage.",
+          "text": "The topic, in the outlets' own headline: IndiGo cancels 287 flights after Microsoft outage.",
           "visual": {
             "kind": "headline",
-            "text": "IndiGo cancels Kannur-Mumbai flight after Microsoft Azure outage"
+            "text": "IndiGo cancels 287 flights after Microsoft outage"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
+          "text": "4 outlets are covering it, including The Hindu, Times of India, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -984,101 +1069,40 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "50 flights from Hyderabad cancelled by IndiGo amidst Microsoft outage",
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/50-flights-from-hyderabad-cancelled-by-indigo-amidst-microsoft-outage/article71812913.ece",
-          "publishedAt": "2026-12-14T05:49:25.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "\"Was So Excited\": IndiGo Cancellation Ruins Woman's First Flying Experience At Delhi Airport",
-          "url": "https://www.ndtv.com/india-news/was-so-excited-indigo-cancellation-ruins-womans-first-flying-experience-at-delhi-airport-12460362#publisher=newsstand",
-          "publishedAt": "2026-12-14T05:34:11.000Z"
+          "title": "IndiGo cancels 287 flights after Microsoft outage",
+          "url": "https://www.thehindu.com/news/national/indigo-check-in-systems-restored-after-global-microsoft-azure-outage-says-ministry-of-civil-aviation/article71813260.ece",
+          "publishedAt": "2026-12-15T02:50:55.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "IndiGo cancels 281 flights; Delhi route worst-affected: See full list of flight cancellations",
-          "url": "https://timesofindia.indiatimes.com/india/indigo-cancels-269-flights-delhi-route-worst-affected-see-full-list-of-flight-cancellations/articleshow/136713334.cms",
-          "publishedAt": "2026-12-14T01:54:02.000Z"
+          "title": "300 IndiGo flights cancelled, 51k flyers hit due to MS outage",
+          "url": "https://timesofindia.indiatimes.com/india/300-indigo-flights-cancelled-51k-flyers-hit-due-to-ms-outage/articleshow/136743177.cms",
+          "publishedAt": "2026-12-14T23:58:44.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+          "publishedAt": "2026-12-14T18:26:54.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T07:54:07.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T05:49:25.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
+      "publishedAt": "2026-12-15T02:50:55.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1r6kosn",
+      "id": "india-dx7bgw",
       "track": "india",
-      "title": "Forty Indian coal miners feared trapped after mine explosion",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Forty Indian coal miners feared trapped after mine explosion.",
-          "visual": {
-            "kind": "headline",
-            "text": "Forty Indian coal miners feared trapped after mine explosion"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Times of India, NDTV, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Times of India",
-          "title": "Over 50 workers trapped for more than 10 hours: Why rescue operations at WB coal mine are proving difficult",
-          "url": "https://timesofindia.indiatimes.com/india/over-50-workers-trapped-for-more-than-10-hours-why-rescue-operations-at-wb-coal-mine-are-proving-difficult/articleshow/136716765.cms",
-          "publishedAt": "2026-12-14T05:54:28.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Air Force Mobilised, Disaster Teams Rush To Rescue 57 Trapped In Bengal Mine",
-          "url": "https://www.ndtv.com/india-news/west-bengal-coal-mine-blast-57-trapped-in-bengal-mine-rescue-teams-battle-toxic-gases-what-we-know-12460295#publisher=newsstand",
-          "publishedAt": "2026-12-14T05:22:20.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Forty Indian coal miners feared trapped after mine explosion",
-          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-          "publishedAt": "2026-12-14T02:15:28.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-14T05:54:28.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-5ty080",
-      "track": "india",
-      "title": "What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1089,14 +1113,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20.",
+          "text": "The topic, in the outlets' own headline: Race to find survivors as dozens feared trapped in India coal mine.",
           "visual": {
             "kind": "headline",
-            "text": "What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20"
+            "text": "Race to find survivors as dozens feared trapped in India coal mine"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
+          "text": "2 outlets are covering it, including The Hindu, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1118,28 +1142,28 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Modi four-nation tour LIVE: Trump says U.S., India nearing trade agreement ahead of G20",
-          "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-miami-g20-summit-live-updates-december-14-2026/article71812643.ece",
-          "publishedAt": "2026-12-14T05:23:04.000Z"
+          "title": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+          "publishedAt": "2026-12-15T04:41:32.000Z"
         },
         {
-          "outlet": "NDTV",
-          "title": "What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20",
-          "url": "https://www.ndtv.com/world-news/very-close-trump-teases-india-trade-deal-ahead-of-meet-with-pm-modi-at-g20-12459825#publisher=newsstand",
-          "publishedAt": "2026-12-14T03:10:29.000Z"
+          "outlet": "BBC News",
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T06:57:45.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T05:23:04.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-15T04:41:32.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "science-1whe90s",
       "track": "science",
-      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
       "hook": "2 outlets on this science story",
       "segments": [
         {
@@ -1150,10 +1174,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: One of the biggest meteor showers of the year peaks Sunday. Here's how to see it.",
+          "text": "The topic, in the outlets' own headline: Geminid meteor shower peaks in one of the most active displays of the year.",
           "visual": {
             "kind": "headline",
-            "text": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it"
+            "text": "Geminid meteor shower peaks in one of the most active displays of the year"
           }
         },
         {
@@ -1179,9 +1203,9 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+          "title": "Geminid meteor shower peaks in one of the most active displays of the year",
           "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-13T13:57:23.000Z"
+          "publishedAt": "2026-12-14T08:12:34.000Z"
         },
         {
           "outlet": "NPR",
@@ -1191,17 +1215,17 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-13T13:57:23.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-14T08:12:34.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-1qara11",
+      "id": "science-1u4ynip",
       "track": "science",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "hook": "1 outlet on this science story",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "hook": "2 outlets on this science story",
       "segments": [
         {
           "text": "Here's a science story worth a minute of your time.",
@@ -1211,18 +1235,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: APOD: 2026 December 12 – Phaethon’s Brood.",
+          "text": "The topic, in the outlets' own headline: Escaped tiger recaptured alive in India after a week on loose.",
           "visual": {
             "kind": "headline",
-            "text": "APOD: 2026 December 12 – Phaethon’s Brood"
+            "text": "Escaped tiger recaptured alive in India after a week on loose"
           }
         },
         {
-          "text": "It's being reported by NASA.",
+          "text": "2 outlets are covering it, including NPR, BBC News.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "2",
+            "label": "outlets covering this"
           }
         },
         {
@@ -1239,71 +1263,77 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NASA",
-          "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-          "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-          "publishedAt": "2026-12-14T05:05:00.000Z"
+          "outlet": "NPR",
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "publishedAt": "2026-12-13T22:28:54.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-13T02:25:54.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-14T05:05:00.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
-      "estDurationSec": 24,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1uw09zl",
-      "track": "science",
-      "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn.",
-          "visual": {
-            "kind": "headline",
-            "text": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn"
-          }
-        },
-        {
-          "text": "It's being reported by The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-          "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-          "publishedAt": "2026-12-14T06:00:25.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-14T06:00:25.000Z",
-      "generatedAt": "2026-12-14T06:31:57.709Z",
+      "publishedAt": "2026-12-13T22:28:54.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
       "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1f39c25",
+      "track": "science",
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars.",
+          "visual": {
+            "kind": "headline",
+            "text": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars"
+          }
+        },
+        {
+          "text": "It's being reported by ScienceDaily.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+          "publishedAt": "2026-12-14T12:54:38.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-14T12:54:38.000Z",
+      "generatedAt": "2026-12-15T05:19:45.054Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     }
