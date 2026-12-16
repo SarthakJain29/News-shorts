@@ -1,11 +1,145 @@
 {
-  "generatedAt": "2026-12-16T03:47:41.646Z",
+  "generatedAt": "2026-12-16T19:00:16.879Z",
   "mode": "live",
   "shorts": [
     {
+      "id": "technology-d7qv4d",
+      "track": "technology",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "hook": "3 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Google’s hard stance on AI search in schools just cost it $1 billion.",
+          "visual": {
+            "kind": "headline",
+            "text": "Google’s hard stance on AI search in schools just cost it $1 billion"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including The Verge, Ars Technica, TechCrunch.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "publishedAt": "2026-12-16T18:37:02.000Z"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "publishedAt": "2026-12-16T17:49:10.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "publishedAt": "2026-12-16T17:39:53.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T18:37:02.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-v6oaqf",
+      "track": "technology",
+      "title": "US states seek moratorium on AI development without safeguards",
+      "hook": "3 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: US states seek moratorium on AI development without safeguards.",
+          "visual": {
+            "kind": "headline",
+            "text": "US states seek moratorium on AI development without safeguards"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T18:25:15.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "US states seek moratorium on AI development without safeguards",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+          "publishedAt": "2026-12-16T15:55:41.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+          "publishedAt": "2026-12-16T15:25:57.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T18:25:15.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
       "id": "technology-19t77a",
       "track": "technology",
-      "title": "AI agents are running into a busywork problem",
+      "title": "OpenAI thinks AI agents need to get simpler",
       "hook": "2 outlets on this technology story",
       "segments": [
         {
@@ -16,10 +150,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: AI agents are running into a busywork problem.",
+          "text": "The topic, in the outlets' own headline: OpenAI thinks AI agents need to get simpler.",
           "visual": {
             "kind": "headline",
-            "text": "AI agents are running into a busywork problem"
+            "text": "OpenAI thinks AI agents need to get simpler"
           }
         },
         {
@@ -45,9 +179,9 @@
       "sources": [
         {
           "outlet": "The Verge",
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-          "publishedAt": "2026-12-15T20:43:30.000Z"
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "publishedAt": "2026-12-16T18:36:51.000Z"
         },
         {
           "outlet": "TechCrunch",
@@ -57,138 +191,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T20:43:30.000Z",
-      "generatedAt": "2026-12-16T03:47:41.645Z",
+      "publishedAt": "2026-12-16T18:36:51.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-req8xw",
-      "track": "technology",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Tesla's self-driving system approved for whole of EU.",
-          "visual": {
-            "kind": "headline",
-            "text": "Tesla's self-driving system approved for whole of EU"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including TechCrunch, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-          "publishedAt": "2026-12-15T17:25:56.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Tesla's self-driving system approved for whole of EU",
-          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T14:06:38.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-15T17:25:56.000Z",
-      "generatedAt": "2026-12-16T03:47:41.645Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-wwygiw",
-      "track": "technology",
-      "title": "Can the US stop Nvidia's AI chips reaching China?",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Can the US stop Nvidia's AI chips reaching China?.",
-          "visual": {
-            "kind": "headline",
-            "text": "Can the US stop Nvidia's AI chips reaching China?"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including TechCrunch, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "Nvidia reportedly pauses AI chip shipments to China",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-          "publishedAt": "2026-12-15T15:11:14.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Can the US stop Nvidia's AI chips reaching China?",
-          "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-15T10:43:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "generatedAt": "2026-12-16T03:47:41.645Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-c8i1ql",
+      "id": "sports-jy1k2a",
       "track": "sports",
-      "title": "Cummins to miss second NZ Test through injury",
+      "title": "Root reacts to Baker becoming IPL's most expensive England player",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -199,132 +211,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Cummins to miss second NZ Test through injury.",
+          "text": "The topic, in the outlets' own headline: Root reacts to Baker becoming IPL's most expensive England player.",
           "visual": {
             "kind": "headline",
-            "text": "Cummins to miss second NZ Test through injury"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Pat Cummins to miss Adelaide Test with Steve Smith to assume Australia captaincy",
-          "url": "https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain",
-          "publishedAt": "2026-12-15T23:57:42.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Cummins to miss second NZ Test through injury",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T23:54:33.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-15T23:57:42.000Z",
-      "generatedAt": "2026-12-16T03:47:41.645Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1lomwo3",
-      "track": "sports",
-      "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Algeria’s Olympic champion Imane Khelif wins first professional boxing bout.",
-          "visual": {
-            "kind": "headline",
-            "text": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-          "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-          "publishedAt": "2026-12-16T03:24:06.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Imane Khelif wins first professional bout two years after Olympic gender eligibility row",
-          "url": "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris",
-          "publishedAt": "2026-12-16T01:16:08.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-16T03:24:06.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1qxcmml",
-      "track": "sports",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Cherki's perfect response serves as reminder of magical talent.",
-          "visual": {
-            "kind": "headline",
-            "text": "Cherki's perfect response serves as reminder of magical talent"
+            "text": "Root reacts to Baker becoming IPL's most expensive England player"
           }
         },
         {
@@ -350,28 +240,150 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Cherki's perfect response serves as reminder of magical talent",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T23:20:06.000Z"
+          "title": "Root reacts to Baker becoming IPL's most expensive England player",
+          "url": "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T16:01:58.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-          "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
-          "publishedAt": "2026-12-15T22:00:26.000Z"
+          "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
+          "publishedAt": "2026-12-16T14:12:48.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T23:20:06.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "publishedAt": "2026-12-16T16:01:58.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-13gvk06",
+      "id": "sports-1j37pfj",
+      "track": "sports",
+      "title": "Arsenal agree deal to appoint Cushing as manager",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Arsenal agree deal to appoint Cushing as manager.",
+          "visual": {
+            "kind": "headline",
+            "text": "Arsenal agree deal to appoint Cushing as manager"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Arsenal agree deal to appoint Cushing as manager",
+          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T17:22:44.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+          "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
+          "publishedAt": "2026-12-16T17:17:47.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T17:22:44.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-iuftbm",
+      "track": "sports",
+      "title": "McIlroy to co-design course to host 2031 Ryder Cup",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: McIlroy to co-design course to host 2031 Ryder Cup.",
+          "visual": {
+            "kind": "headline",
+            "text": "McIlroy to co-design course to host 2031 Ryder Cup"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+          "publishedAt": "2026-12-16T16:24:10.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "McIlroy to co-design course to host 2031 Ryder Cup",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T13:46:17.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T16:24:10.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-egl12v",
       "track": "finance",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "title": "Will the Nvidia scandal help rival chip makers?",
       "hook": "3 outlets on this finance story",
       "segments": [
         {
@@ -382,14 +394,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Billionaire Warren Buffett leaves millions for longtime employees.",
+          "text": "The topic, in the outlets' own headline: Will the Nvidia scandal help rival chip makers?.",
           "visual": {
             "kind": "headline",
-            "text": "Billionaire Warren Buffett leaves millions for longtime employees"
+            "text": "Will the Nvidia scandal help rival chip makers?"
           }
         },
         {
-          "text": "3 outlets are covering it, including MarketWatch, BBC News, The Guardian.",
+          "text": "3 outlets are covering it, including MarketWatch, The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -411,34 +423,34 @@
       "sources": [
         {
           "outlet": "MarketWatch",
-          "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-          "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-16T02:00:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T15:06:25.000Z"
+          "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-16T17:16:00.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Warren Buffett’s will sets aside millions for his longtime employees",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-          "publishedAt": "2026-12-15T00:34:43.000Z"
+          "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+          "publishedAt": "2026-12-16T09:47:16.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T00:03:13.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-16T02:00:00.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "publishedAt": "2026-12-16T17:16:00.000Z",
+      "generatedAt": "2026-12-16T19:00:16.877Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-v2tv7w",
+      "id": "finance-1v5yub1",
       "track": "finance",
-      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "title": "What is happening to UK prices?",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -449,10 +461,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Car finance compensation scheme axed - how does it affect you?.",
+          "text": "The topic, in the outlets' own headline: What is happening to UK prices?.",
           "visual": {
             "kind": "headline",
-            "text": "Car finance compensation scheme axed - how does it affect you?"
+            "text": "What is happening to UK prices?"
           }
         },
         {
@@ -478,28 +490,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T16:46:39.000Z"
+          "title": "What is happening to UK prices?",
+          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T12:28:25.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-          "publishedAt": "2026-12-15T16:06:15.000Z"
+          "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+          "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+          "publishedAt": "2026-12-16T08:27:48.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T16:46:39.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-16T12:28:25.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-16kdr5p",
+      "id": "finance-vhtx5j",
       "track": "finance",
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -510,14 +522,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Sainsbury's hit by data breach as spate of cyber incidents continues.",
+          "text": "The topic, in the outlets' own headline: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
           "visual": {
             "kind": "headline",
-            "text": "Sainsbury's hit by data breach as spate of cyber incidents continues"
+            "text": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including MarketWatch, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -538,27 +550,27 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-          "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-          "publishedAt": "2026-12-15T16:08:57.000Z"
+          "outlet": "MarketWatch",
+          "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+          "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-16T18:15:00.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T13:07:23.000Z"
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T14:30:12.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T16:08:57.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "publishedAt": "2026-12-16T18:15:00.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-jtbawh",
+      "id": "politics-3e4697",
       "track": "politics",
       "title": "Takeaways from the Trump-hosted G20 summit",
       "hook": "3 outlets on this politics story",
@@ -578,7 +590,7 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including Fox News, NPR, BBC News.",
+          "text": "3 outlets are covering it, including Al Jazeera, Fox News, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -599,35 +611,35 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "Al Jazeera",
+          "title": "Beyond politics: Viral moments from this year’s G20 summit",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+          "publishedAt": "2026-12-16T15:47:14.000Z"
+        },
+        {
           "outlet": "Fox News",
-          "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
-          "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
-          "publishedAt": "2026-12-16T00:35:55.000Z"
+          "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+          "url": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+          "publishedAt": "2026-12-16T09:00:23.000Z"
         },
         {
           "outlet": "NPR",
           "title": "Takeaways from the Trump-hosted G20 summit",
           "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
           "publishedAt": "2026-12-15T17:01:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "'Some of them I do not like': Trump on G20 leaders",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T07:42:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-16T00:35:55.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "publishedAt": "2026-12-16T15:47:14.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1c7vsgr",
+      "id": "politics-m0nmsh",
       "track": "politics",
-      "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+      "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -638,10 +650,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row.",
+          "text": "The topic, in the outlets' own headline: BBC will die without licence fee overhaul, says Lisa Nandy.",
           "visual": {
             "kind": "headline",
-            "text": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row"
+            "text": "BBC will die without licence fee overhaul, says Lisa Nandy"
           }
         },
         {
@@ -667,28 +679,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-          "publishedAt": "2026-12-15T17:42:51.000Z"
+          "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+          "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+          "publishedAt": "2026-12-16T18:42:04.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T17:00:53.000Z"
+          "title": "New BBC licence fee plan for every household set out by Nandy",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T18:20:26.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T17:42:51.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-16T18:42:04.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-16a7e1v",
+      "id": "politics-69wps9",
       "track": "politics",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "title": "Ex-MP guilty of sexually assaulting woman",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -699,14 +711,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump agrees to answer questions under oath in BBC defamation lawsuit.",
+          "text": "The topic, in the outlets' own headline: Ex-MP guilty of sexually assaulting woman.",
           "visual": {
             "kind": "headline",
-            "text": "Trump agrees to answer questions under oath in BBC defamation lawsuit"
+            "text": "Ex-MP guilty of sexually assaulting woman"
           }
         },
         {
-          "text": "2 outlets are covering it, including NPR, BBC News.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -727,101 +739,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NPR",
-          "title": "BBC lawyers to question Trump under oath next month in defamation case",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-          "publishedAt": "2026-12-15T22:37:17.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T18:22:58.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-15T22:37:17.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-u88ula",
-      "track": "world",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "hook": "5 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: G20 exposes rifts between Trump and allies on Russia.",
-          "visual": {
-            "kind": "headline",
-            "text": "G20 exposes rifts between Trump and allies on Russia"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including BBC News, The Hindu, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T02:34:59.000Z"
-        },
-        {
-          "outlet": "The Hindu",
-          "title": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
-          "url": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
-          "publishedAt": "2026-12-16T02:15:17.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-          "publishedAt": "2026-12-16T01:35:40.000Z"
-        },
-        {
           "outlet": "The Guardian",
-          "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-          "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-          "publishedAt": "2026-12-15T17:03:47.000Z"
+          "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
+          "publishedAt": "2026-12-16T18:13:28.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "publishedAt": "2026-12-15T10:16:20.000Z"
+          "outlet": "BBC News",
+          "title": "Ex-MP guilty of sexually assaulting woman",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T17:53:35.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-16T02:34:59.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-16T18:13:28.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -893,15 +826,82 @@
       ],
       "location": null,
       "publishedAt": "2026-12-15T04:14:31.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-1jqdv6a",
+      "id": "world-u88ula",
       "track": "world",
-      "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: G20 exposes rifts between Trump and allies on Russia.",
+          "visual": {
+            "kind": "headline",
+            "text": "G20 exposes rifts between Trump and allies on Russia"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T01:44:27.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+          "publishedAt": "2026-12-15T17:03:47.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "publishedAt": "2026-12-15T10:16:20.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T01:44:27.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-1fqltgx",
+      "track": "world",
+      "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
       "hook": "2 outlets on this world story",
       "segments": [
         {
@@ -912,14 +912,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Serbia deals with aftermath of Baric disaster in a power vacuum.",
+          "text": "The topic, in the outlets' own headline: Live: Israeli shelling of UN position in Syria kills four peacekeepers.",
           "visual": {
             "kind": "headline",
-            "text": "Serbia deals with aftermath of Baric disaster in a power vacuum"
+            "text": "Live: Israeli shelling of UN position in Syria kills four peacekeepers"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, DW.",
+          "text": "2 outlets are covering it, including BBC News, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -940,30 +940,30 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "BBC News",
+          "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T18:08:21.000Z"
+        },
+        {
           "outlet": "Al Jazeera",
-          "title": "Residents return to wrecked homes after deadly Serbia factory blast",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-          "publishedAt": "2026-12-15T22:00:42.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
-          "url": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-15T13:59:00.000Z"
+          "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+          "publishedAt": "2026-12-16T16:20:50.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T22:00:42.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-16T18:08:21.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-w411gh",
+      "id": "india-iig36e",
       "track": "india",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "hook": "5 outlets on this india story",
+      "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -973,17 +973,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Massive search operation after mine explosion in West Bengal.",
+          "text": "The topic, in the outlets' own headline: ‘A historic turning point’ in India-EU relations, says Modi as FTA is signed.",
           "visual": {
             "kind": "headline",
-            "text": "Massive search operation after mine explosion in West Bengal"
+            "text": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed"
           }
         },
         {
-          "text": "5 outlets are covering it, including The Hindu, NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
           "visual": {
             "kind": "number",
-            "value": "5",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -1002,180 +1002,150 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Bengal mine explosion LIVE updates: Seven bodies recovered, officials say; Army, Australian teams to join rescue operations",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
-          "publishedAt": "2026-12-16T03:12:08.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Bengal Coal Mine Tragedy Death Count Rises To 8, Over 50 Still Trapped",
-          "url": "https://www.ndtv.com/india-news/bengal-coal-mine-tragedy-death-count-rises-to-7-rescue-ops-enter-day-4-12470161#publisher=newsstand",
-          "publishedAt": "2026-12-16T01:35:17.000Z"
+          "title": "PM Modi four-nation tour LIVE: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+          "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+          "publishedAt": "2026-12-16T18:09:08.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "Bengal coal mine blast: Toll rises to 8; rescue op enters Day 4 - top developments",
-          "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
-          "publishedAt": "2026-12-16T00:43:34.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-          "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-          "publishedAt": "2026-12-15T13:58:16.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Massive search operation after mine explosion in West Bengal",
-          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T11:15:07.000Z"
+          "title": "'New golden chapter': PM Modi hails India-EU FTA, deal to double trade in 5 years",
+          "url": "https://timesofindia.indiatimes.com/india/new-golden-chapter-pm-modi-hails-india-eu-fta-deal-to-double-trade-in-5-years/articleshow/136796435.cms",
+          "publishedAt": "2026-12-16T16:02:20.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-16T03:12:08.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-i4v0l2",
-      "track": "india",
-      "title": "India agrees to spend $500 billion to buy American products: Trump",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: India agrees to spend $500 billion to buy American products: Trump.",
-          "visual": {
-            "kind": "headline",
-            "text": "India agrees to spend $500 billion to buy American products: Trump"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including The Hindu, NDTV, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "India agrees to spend $500 billion to buy American products: Trump",
-          "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
-          "publishedAt": "2026-12-16T03:06:07.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim",
-          "url": "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand",
-          "publishedAt": "2026-12-16T02:59:32.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T00:42:39.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-16T03:06:07.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1hbrtca",
-      "track": "india",
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: India's biggest airline cancels more than 200 flights after Microsoft outage.",
-          "visual": {
-            "kind": "headline",
-            "text": "India's biggest airline cancels more than 200 flights after Microsoft outage"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Times of India, The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Times of India",
-          "title": "IndiGo's 6-hour outage led to India's domestic air travel falling 8% in a day",
-          "url": "https://timesofindia.indiatimes.com/india/indigos-6-hour-outage-led-to-indias-domestic-air-travel-falling-8-in-a-day/articleshow/136768061.cms",
-          "publishedAt": "2026-12-15T17:52:21.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-          "publishedAt": "2026-12-14T18:26:54.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T07:54:07.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-15T17:52:21.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "publishedAt": "2026-12-16T18:09:08.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-zethbb",
+      "id": "india-1ht2e1h",
+      "track": "india",
+      "title": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh.",
+          "visual": {
+            "kind": "headline",
+            "text": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh",
+          "url": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
+          "publishedAt": "2026-12-16T14:35:50.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "Who was Kamal Kishore Sharma: Punjab Congress leader shot dead outside party office in Chandigarh",
+          "url": "https://timesofindia.indiatimes.com/india/who-was-kamal-kishore-sharma-punjab-congress-leader-shot-dead-outside-party-office-in-chandigarh/articleshow/136792941.cms",
+          "publishedAt": "2026-12-16T14:28:09.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T14:35:50.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1j4uwcs",
+      "track": "india",
+      "title": "PMO reviews rescue, relief operations in Asansol’s coal mine blast",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: PMO reviews rescue, relief operations in Asansol’s coal mine blast.",
+          "visual": {
+            "kind": "headline",
+            "text": "PMO reviews rescue, relief operations in Asansol’s coal mine blast"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "PMO reviews rescue, relief operations in Asansol’s coal mine blast",
+          "url": "https://www.thehindu.com/news/national/west-bengal/pmo-reviews-rescue-relief-operations-in-asansols-coal-mine-blast/article71824153.ece",
+          "publishedAt": "2026-12-16T17:51:12.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "Chinakuri coal mine blast: Victims' families to get Rs 20 lakh from Suvendu govt, Rs 77 lakh from Coal India",
+          "url": "https://timesofindia.indiatimes.com/india/chinakuri-coal-mine-blast-victims-families-to-get-rs-20-lakh-from-suvendu-govt-rs-77-lakh-from-coal-india/articleshow/136795064.cms",
+          "publishedAt": "2026-12-16T15:02:08.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T17:51:12.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1mrb6hq",
       "track": "science",
-      "title": "Europe takes €260m step towards becoming independent space power",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "hook": "2 outlets on this science story",
       "segments": [
         {
@@ -1186,10 +1156,71 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Europe takes €260m step towards becoming independent space power.",
+          "text": "The topic, in the outlets' own headline: 'Deepfake' among 100 new AI terms developed for BSL users.",
           "visual": {
             "kind": "headline",
-            "text": "Europe takes €260m step towards becoming independent space power"
+            "text": "'Deepfake' among 100 new AI terms developed for BSL users"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+          "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+          "publishedAt": "2026-12-16T11:08:31.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+          "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T06:21:05.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-16T11:08:31.000Z",
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-zethbb",
+      "track": "science",
+      "title": "Europe votes to develop independent astronaut programme",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Europe votes to develop independent astronaut programme.",
+          "visual": {
+            "kind": "headline",
+            "text": "Europe votes to develop independent astronaut programme"
           }
         },
         {
@@ -1221,22 +1252,22 @@
         },
         {
           "outlet": "BBC News",
-          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+          "title": "Europe votes to develop independent astronaut programme",
           "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-15T16:49:01.000Z"
         }
       ],
       "location": null,
       "publishedAt": "2026-12-15T18:24:28.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 27,
+      "generatedAt": "2026-12-16T19:00:16.878Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-1535v2h",
+      "id": "science-psla2g",
       "track": "science",
-      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1247,10 +1278,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars.",
+          "text": "The topic, in the outlets' own headline: NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars.",
           "visual": {
             "kind": "headline",
-            "text": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars"
+            "text": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars"
           }
         },
         {
@@ -1276,70 +1307,15 @@
       "sources": [
         {
           "outlet": "ScienceDaily",
-          "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-          "publishedAt": "2026-12-15T11:21:03.000Z"
+          "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+          "publishedAt": "2026-12-16T12:03:20.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-15T11:21:03.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
+      "publishedAt": "2026-12-16T12:03:20.000Z",
+      "generatedAt": "2026-12-16T19:00:16.879Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-cueq7o",
-      "track": "science",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors.",
-          "visual": {
-            "kind": "headline",
-            "text": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors"
-          }
-        },
-        {
-          "text": "It's being reported by NASA.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NASA",
-          "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-          "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-          "publishedAt": "2026-12-16T00:30:35.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-16T00:30:35.000Z",
-      "generatedAt": "2026-12-16T03:47:41.646Z",
-      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     }
