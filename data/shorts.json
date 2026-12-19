@@ -1,74 +1,7 @@
 {
-  "generatedAt": "2026-12-19T14:18:42.384Z",
+  "generatedAt": "2026-12-19T19:54:02.927Z",
   "mode": "live",
   "shorts": [
-    {
-      "id": "technology-12btsjb",
-      "track": "technology",
-      "title": "007 First Light is getting a sequel",
-      "hook": "3 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 007 First Light is getting a sequel.",
-          "visual": {
-            "kind": "headline",
-            "text": "007 First Light is getting a sequel"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, The Verge, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "007 will return - James Bond game sequel revealed to be in the works",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T18:08:57.000Z"
-        },
-        {
-          "outlet": "The Verge",
-          "title": "007 First Light is getting a sequel",
-          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-          "publishedAt": "2026-12-18T15:22:32.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-          "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-          "publishedAt": "2026-12-18T14:00:10.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-18T18:08:57.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
     {
       "id": "technology-10ef1am",
       "track": "technology",
@@ -125,15 +58,76 @@
       ],
       "location": null,
       "publishedAt": "2026-12-18T17:00:22.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "generatedAt": "2026-12-19T19:54:02.925Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-lohwcl",
+      "id": "technology-1u0v7ay",
       "track": "technology",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Britain hit by more than 100 cyber-attacks a week, watchdog says.",
+          "visual": {
+            "kind": "headline",
+            "text": "Britain hit by more than 100 cyber-attacks a week, watchdog says"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T16:25:48.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+          "publishedAt": "2026-12-18T08:22:11.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-18T16:25:48.000Z",
+      "generatedAt": "2026-12-19T19:54:02.925Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-1u7vsj4",
+      "track": "technology",
+      "title": "Our favorite Installer things of 2026",
       "hook": "1 outlet on this technology story",
       "segments": [
         {
@@ -144,14 +138,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump aims to cement lax methane rules for oil and gas.",
+          "text": "The topic, in the outlets' own headline: Our favorite Installer things of 2026.",
           "visual": {
             "kind": "headline",
-            "text": "Trump aims to cement lax methane rules for oil and gas"
+            "text": "Our favorite Installer things of 2026"
           }
         },
         {
-          "text": "It's being reported by Ars Technica.",
+          "text": "It's being reported by The Verge.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -172,16 +166,138 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Ars Technica",
-          "title": "Trump aims to cement lax methane rules for oil and gas",
-          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-          "publishedAt": "2026-12-19T12:15:32.000Z"
+          "outlet": "The Verge",
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "publishedAt": "2026-12-19T18:42:05.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T12:15:32.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "publishedAt": "2026-12-19T18:42:05.000Z",
+      "generatedAt": "2026-12-19T19:54:02.925Z",
+      "estDurationSec": 24,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-1l1utbb",
+      "track": "sports",
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Liverpool v Tottenham: Premier League – live.",
+          "visual": {
+            "kind": "headline",
+            "text": "Liverpool v Tottenham: Premier League – live"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Liverpool v Tottenham: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+          "publishedAt": "2026-12-19T19:41:31.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Liverpool 2-1 Tottenham Hotspur LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+          "publishedAt": "2026-12-19T14:30:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T19:41:31.000Z",
+      "generatedAt": "2026-12-19T19:54:02.925Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-1ejbbq6",
+      "track": "sports",
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Earps saves penalty on WSL return in narrow London City win over Villa.",
+          "visual": {
+            "kind": "headline",
+            "text": "Earps saves penalty on WSL return in narrow London City win over Villa"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:37:52.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+          "publishedAt": "2026-12-19T15:36:58.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T18:37:52.000Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -241,130 +357,8 @@
       ],
       "location": null,
       "publishedAt": "2026-12-19T10:21:17.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-epk4bn",
-      "track": "sports",
-      "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Middlesex & Cornish guilty of conduct breaches against female staff.",
-          "visual": {
-            "kind": "headline",
-            "text": "Middlesex & Cornish guilty of conduct breaches against female staff"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Former Middlesex CCC chief fined for saying female employee had ‘a big bum’",
-          "url": "https://www.theguardian.com/sport/2026/dec/18/former-middlesex-ccc-chief-andrew-cornish-fined-for-saying-female-employee-had-big-bum",
-          "publishedAt": "2026-12-19T13:10:38.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T17:41:19.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T13:10:38.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-xa1gar",
-      "track": "sports",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Door 'even more closed' on Endrick exit - Mourinho.",
-          "visual": {
-            "kind": "headline",
-            "text": "Door 'even more closed' on Endrick exit - Mourinho"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-          "publishedAt": "2026-12-19T11:55:53.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Door 'even more closed' on Endrick exit - Mourinho",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T11:42:40.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T11:55:53.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
-      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -442,7 +436,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-18T23:07:46.000Z",
-      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -509,15 +503,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-17T22:09:22.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1cdu41p",
+      "id": "finance-1466v5t",
       "track": "finance",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -528,14 +522,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse.",
+          "text": "The topic, in the outlets' own headline: ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’.",
           "visual": {
             "kind": "headline",
-            "text": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+            "text": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’"
           }
         },
         {
-          "text": "2 outlets are covering it, including TechCrunch, MarketWatch.",
+          "text": "2 outlets are covering it, including MarketWatch, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -556,21 +550,21 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "publishedAt": "2026-12-18T23:43:27.000Z"
-        },
-        {
           "outlet": "MarketWatch",
           "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
           "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-18T22:01:00.000Z"
+          "publishedAt": "2026-12-19T19:31:00.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+          "publishedAt": "2026-12-19T17:00:41.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-18T23:43:27.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "publishedAt": "2026-12-19T19:31:00.000Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -637,7 +631,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-19T10:12:25.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -698,15 +692,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-18T06:00:03.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-vzb8b5",
+      "id": "politics-1em2e8w",
       "track": "politics",
-      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+      "title": "US says thousands of Somali refugees could be deported",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -717,14 +711,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Britain can't be a 'museum state', says Burnham on Lords plans.",
+          "text": "The topic, in the outlets' own headline: US says thousands of Somali refugees could be deported.",
           "visual": {
             "kind": "headline",
-            "text": "Britain can't be a 'museum state', says Burnham on Lords plans"
+            "text": "US says thousands of Somali refugees could be deported"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including BBC News, Fox News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -745,22 +739,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-          "publishedAt": "2026-12-18T17:47:02.000Z"
+          "outlet": "BBC News",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T07:27:23.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T16:03:19.000Z"
+          "outlet": "Fox News",
+          "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+          "publishedAt": "2026-12-18T23:31:11.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-18T17:47:02.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-19T07:27:23.000Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -826,15 +820,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-19T12:37:24.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "generatedAt": "2026-12-19T19:54:02.926Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-1em2e8w",
+      "id": "world-1qef02z",
       "track": "world",
-      "title": "US says thousands of Somali refugees could be deported",
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -845,14 +839,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US says thousands of Somali refugees could be deported.",
+          "text": "The topic, in the outlets' own headline: China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy.",
           "visual": {
             "kind": "headline",
-            "text": "US says thousands of Somali refugees could be deported"
+            "text": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, Fox News.",
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -874,74 +868,13 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Somali refugees in the US face deportation under new plans",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-          "publishedAt": "2026-12-19T08:27:11.000Z"
+          "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+          "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+          "publishedAt": "2026-12-19T18:04:30.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T07:27:23.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
-          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
-          "publishedAt": "2026-12-18T23:31:11.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T08:27:11.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1qef02z",
-      "track": "world",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "hook": "2 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Dune apologises for costume designer's comments after China premiere cancelled.",
-          "visual": {
-            "kind": "headline",
-            "text": "Dune apologises for costume designer's comments after China premiere cancelled"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
           "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-19T12:37:58.000Z"
         },
@@ -953,209 +886,20 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T12:37:58.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-19T18:04:30.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-uiz8zk",
-      "track": "india",
-      "title": "Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order.",
-          "visual": {
-            "kind": "headline",
-            "text": "Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Sonia Gandhi, Rahul should answer on her 'vote chori': BJP on court ordering FIR",
-          "url": "https://www.thehindu.com/news/national/sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-court-ordering-fir/article71834977.ece",
-          "publishedAt": "2026-12-19T13:58:45.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order",
-          "url": "https://www.ndtv.com/india-news/sonia-gandhi-voter-list-case-delhi-court-orders-fir-against-sonia-gandhi-in-voter-list-case-12486619#publisher=newsstand",
-          "publishedAt": "2026-12-19T13:24:06.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Voter list row: Delhi Police files FIR against Sonia Gandhi after court order",
-          "url": "https://timesofindia.indiatimes.com/india/voter-list-row-delhi-police-files-fir-against-sonia-gandhi-after-court-order/articleshow/136875462.cms",
-          "publishedAt": "2026-12-19T13:00:02.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T13:58:45.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-wm2obg",
-      "track": "india",
-      "title": "Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations.",
-          "visual": {
-            "kind": "headline",
-            "text": "Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "West Bengal mine explosion LIVE: Rescuers reach areas where miners feared trapped, operation enters final stages",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-          "publishedAt": "2026-12-19T14:13:23.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations",
-          "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-7-days-on-whats-causing-delays-in-asansol-rescue-operations/articleshow/136876932.cms",
-          "publishedAt": "2026-12-19T13:00:54.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T14:13:23.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-18xctr8",
-      "track": "india",
-      "title": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation S",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation Support.",
-          "visual": {
-            "kind": "headline",
-            "text": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Bihar Youth Congress targets Tejashwi, sends ₹101 money orders over RJD's stand on delimitation Bill",
-          "url": "https://www.thehindu.com/news/national/bihar/bihar-youth-congress-targets-tejashwi-sends-101-money-orders-over-rjds-stand-on-delimitation-bill/article71834846.ece",
-          "publishedAt": "2026-12-19T13:53:46.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation Support",
-          "url": "https://www.ndtv.com/india-news/with-rs-101-money-orders-congress-deal-dig-at-tejashwi-yadav-over-delimitation-support-12487613#publisher=newsstand",
-          "publishedAt": "2026-12-19T13:20:46.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T13:53:46.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1hmn179",
-      "track": "science",
+      "id": "world-1hmn179",
+      "track": "world",
       "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "hook": "2 outlets on this science story",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
-          "text": "Here's a science story worth a minute of your time.",
+          "text": "Here's a world story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
@@ -1191,9 +935,9 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "publishedAt": "2026-12-19T06:49:56.000Z"
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "publishedAt": "2026-12-19T18:33:08.000Z"
         },
         {
           "outlet": "BBC News",
@@ -1203,34 +947,34 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T06:49:56.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "publishedAt": "2026-12-19T18:33:08.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-lmmil4",
-      "track": "science",
-      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "hook": "2 outlets on this science story",
+      "id": "india-rx2ysl",
+      "track": "india",
+      "title": "Four-year-old boy dies in hit-and-run crash in Bengaluru",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
-          "text": "Here's a science story worth a minute of your time.",
+          "text": "Here's a india story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What the 500m-year-old ‘penis worm’ reveals about the tree of life.",
+          "text": "The topic, in the outlets' own headline: Four-year-old boy dies in hit-and-run crash in Bengaluru.",
           "visual": {
             "kind": "headline",
-            "text": "What the 500m-year-old ‘penis worm’ reveals about the tree of life"
+            "text": "Four-year-old boy dies in hit-and-run crash in Bengaluru"
           }
         },
         {
-          "text": "2 outlets are covering it, including ScienceDaily, The Guardian.",
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1251,47 +995,47 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "ScienceDaily",
-          "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-          "publishedAt": "2026-12-17T11:43:09.000Z"
+          "outlet": "The Hindu",
+          "title": "Four-year-old boy dies in hit-and-run crash in Bengaluru",
+          "url": "https://www.thehindu.com/news/cities/bangalore/four-year-old-boy-dies-in-hit-and-run-crash-in-bengaluru/article71836086.ece",
+          "publishedAt": "2026-12-19T19:18:15.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-          "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-          "publishedAt": "2026-12-16T19:11:48.000Z"
+          "outlet": "NDTV",
+          "title": "Boy, 4, Dies After Being Hit By Speeding Bike In Bengaluru's Rachenahalli",
+          "url": "https://www.ndtv.com/india-news/boy-4-dies-after-hit-by-bike-while-returning-from-school-in-bengalurus-rachenahalli-12488230#publisher=newsstand",
+          "publishedAt": "2026-12-19T16:30:03.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-17T11:43:09.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-19T19:18:15.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-9msojz",
-      "track": "science",
-      "title": "Galaxy discovery casts light on how stars form",
-      "hook": "2 outlets on this science story",
+      "id": "india-g6ryxc",
+      "track": "india",
+      "title": "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
-          "text": "Here's a science story worth a minute of your time.",
+          "text": "Here's a india story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Galaxy discovery casts light on how stars form.",
+          "text": "The topic, in the outlets' own headline: Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud.",
           "visual": {
             "kind": "headline",
-            "text": "Galaxy discovery casts light on how stars form"
+            "text": "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Frau"
           }
         },
         {
-          "text": "2 outlets are covering it, including ScienceDaily, BBC News.",
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1312,22 +1056,248 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "ScienceDaily",
-          "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-          "publishedAt": "2026-12-17T08:16:48.000Z"
+          "outlet": "The Hindu",
+          "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+          "url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+          "publishedAt": "2026-12-19T18:46:27.000Z"
         },
+        {
+          "outlet": "NDTV",
+          "title": "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
+          "url": "https://www.ndtv.com/india-news/government-funds-cricket-boards-bank-account-hit-in-rs-92-crore-cyber-fraud-12488537#publisher=newsstand",
+          "publishedAt": "2026-12-19T17:52:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T18:46:27.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-19hxj0h",
+      "track": "india",
+      "title": "4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: 4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested.",
+          "visual": {
+            "kind": "headline",
+            "text": "4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Times of India, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "title": "4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested",
+          "url": "https://timesofindia.indiatimes.com/india/4-jem-ogws-held-in-pulwama-terror-module-busted-in-rajouri-1-arrested/articleshow/136883516.cms",
+          "publishedAt": "2026-12-19T18:22:59.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "Jaish-e-Mohammad Terror Module Busted By J&K Police, 4 Terror Associates Arrested",
+          "url": "https://www.ndtv.com/india-news/jaish-e-mohammad-terror-module-busted-by-j-k-police-4-terror-associates-arrested-12488388#publisher=newsstand",
+          "publishedAt": "2026-12-19T17:18:39.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T18:22:59.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-166izlu",
+      "track": "science",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Wales' longest drought in 20 years comes to an end.",
+          "visual": {
+            "kind": "headline",
+            "text": "Wales' longest drought in 20 years comes to an end"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
         {
           "outlet": "BBC News",
-          "title": "Galaxy discovery casts light on how stars form",
-          "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T16:10:04.000Z"
+          "title": "Wales' longest drought in 20 years comes to an end",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T19:17:14.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-17T08:16:48.000Z",
-      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "publishedAt": "2026-12-19T19:17:14.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1fzyt2z",
+      "track": "science",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Sydney to host William's environmental Earthshot Prize in 2027.",
+          "visual": {
+            "kind": "headline",
+            "text": "Sydney to host William's environmental Earthshot Prize in 2027"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T13:01:23.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T13:01:23.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-17kxhaa",
+      "track": "science",
+      "title": "Designs sought for new public art trail",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Designs sought for new public art trail.",
+          "visual": {
+            "kind": "headline",
+            "text": "Designs sought for new public art trail"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Designs sought for new public art trail",
+          "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T11:22:34.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T11:22:34.000Z",
+      "generatedAt": "2026-12-19T19:54:02.927Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     }
