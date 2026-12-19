@@ -1,164 +1,12 @@
 {
-  "generatedAt": "2026-12-19T05:25:57.455Z",
+  "generatedAt": "2026-12-19T14:18:42.384Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-vhtx5j",
-      "track": "technology",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "hook": "5 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Lutnick stands by embattled Nvidia CEO Jensen Huang.",
-          "visual": {
-            "kind": "headline",
-            "text": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including Fox News, BBC News, TechCrunch.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
-          "url": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
-          "publishedAt": "2026-12-18T23:07:46.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T23:22:33.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-          "publishedAt": "2026-12-17T20:52:29.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-          "publishedAt": "2026-12-17T19:15:50.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-          "publishedAt": "2026-12-17T18:25:13.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-18T23:07:46.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-11kqsgl",
-      "track": "technology",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "hook": "4 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: TikTok fined €1.9bn and told to stop 'addictive features'.",
-          "visual": {
-            "kind": "headline",
-            "text": "TikTok fined €1.9bn and told to stop 'addictive features'"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including NPR, Ars Technica, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-          "publishedAt": "2026-12-17T22:09:22.000Z"
-        },
-        {
-          "outlet": "Ars Technica",
-          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-          "publishedAt": "2026-12-17T18:46:25.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T14:03:48.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-          "publishedAt": "2026-12-17T13:16:11.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-17T22:09:22.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-fzyib4",
+      "id": "technology-12btsjb",
       "track": "technology",
       "title": "007 First Light is getting a sequel",
-      "hook": "2 outlets on this technology story",
+      "hook": "3 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -175,10 +23,10 @@
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, The Verge.",
+          "text": "3 outlets are covering it, including BBC News, The Verge, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -206,11 +54,194 @@
           "title": "007 First Light is getting a sequel",
           "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
           "publishedAt": "2026-12-18T15:22:32.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+          "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+          "publishedAt": "2026-12-18T14:00:10.000Z"
         }
       ],
       "location": null,
       "publishedAt": "2026-12-18T18:08:57.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-10ef1am",
+      "track": "technology",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Anthropic wants to solve biology. It needs scientists’ help..",
+          "visual": {
+            "kind": "headline",
+            "text": "Anthropic wants to solve biology. It needs scientists’ help."
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Ars Technica, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "publishedAt": "2026-12-18T17:00:22.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T07:06:04.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-18T17:00:22.000Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-lohwcl",
+      "track": "technology",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "hook": "1 outlet on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Trump aims to cement lax methane rules for oil and gas.",
+          "visual": {
+            "kind": "headline",
+            "text": "Trump aims to cement lax methane rules for oil and gas"
+          }
+        },
+        {
+          "text": "It's being reported by Ars Technica.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "publishedAt": "2026-12-19T12:15:32.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T12:15:32.000Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-g5inw1",
+      "track": "sports",
+      "title": "New Zealand lead despite another Head century",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: New Zealand lead despite another Head century.",
+          "visual": {
+            "kind": "headline",
+            "text": "New Zealand lead despite another Head century"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "New Zealand lead despite another Head century",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T10:21:17.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Travis Head reigns supreme in Adelaide but natural home remains up for debate | Geoff Lemon",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/travis-head-adelaide-oval-centuries-australia-opener-batting-order",
+          "publishedAt": "2026-12-19T09:20:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T10:21:17.000Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -260,7 +291,7 @@
           "outlet": "The Guardian",
           "title": "Former Middlesex CCC chief fined for saying female employee had ‘a big bum’",
           "url": "https://www.theguardian.com/sport/2026/dec/18/former-middlesex-ccc-chief-andrew-cornish-fined-for-saying-female-employee-had-big-bum",
-          "publishedAt": "2026-12-18T18:57:53.000Z"
+          "publishedAt": "2026-12-19T13:10:38.000Z"
         },
         {
           "outlet": "BBC Sport",
@@ -270,16 +301,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-18T18:57:53.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
+      "publishedAt": "2026-12-19T13:10:38.000Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1cu8jmt",
+      "id": "sports-xa1gar",
       "track": "sports",
-      "title": "Superb England take charge of first Test in SA",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -290,14 +321,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Superb England take charge of first Test in SA.",
+          "text": "The topic, in the outlets' own headline: Door 'even more closed' on Endrick exit - Mourinho.",
           "visual": {
             "kind": "headline",
-            "text": "Superb England take charge of first Test in SA"
+            "text": "Door 'even more closed' on Endrick exit - Mourinho"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -318,51 +349,51 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
-          "url": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
-          "publishedAt": "2026-12-18T16:03:01.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+          "publishedAt": "2026-12-19T11:55:53.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Superb England take charge of first Test in SA",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T15:48:04.000Z"
+          "title": "Door 'even more closed' on Endrick exit - Mourinho",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T11:42:40.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-18T16:03:01.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
+      "publishedAt": "2026-12-19T11:55:53.000Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-5wpe4h",
-      "track": "sports",
-      "title": "Australia v New Zealand: second men’s Test, day three – live",
-      "hook": "1 outlet on this sports story",
+      "id": "finance-vhtx5j",
+      "track": "finance",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "hook": "5 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a sports story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Australia v New Zealand: second men’s Test, day three – live.",
+          "text": "The topic, in the outlets' own headline: Lutnick stands by embattled Nvidia CEO Jensen Huang.",
           "visual": {
             "kind": "headline",
-            "text": "Australia v New Zealand: second men’s Test, day three – live"
+            "text": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
           }
         },
         {
-          "text": "It's being reported by The Guardian.",
+          "text": "5 outlets are covering it, including Fox News, The Guardian, BBC News.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "5",
+            "label": "outlets covering this"
           }
         },
         {
@@ -379,16 +410,107 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "Fox News",
+          "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+          "url": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+          "publishedAt": "2026-12-18T23:07:46.000Z"
+        },
+        {
           "outlet": "The Guardian",
-          "title": "Australia v New Zealand: second men’s Test, day three – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-          "publishedAt": "2026-12-19T05:19:11.000Z"
+          "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+          "publishedAt": "2026-12-18T21:54:43.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17T23:22:33.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "publishedAt": "2026-12-17T20:52:29.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+          "publishedAt": "2026-12-17T18:25:13.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T05:19:11.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-18T23:07:46.000Z",
+      "generatedAt": "2026-12-19T14:18:42.383Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-11kqsgl",
+      "track": "finance",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "hook": "3 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: TikTok fined €1.9bn and told to stop 'addictive features'.",
+          "visual": {
+            "kind": "headline",
+            "text": "TikTok fined €1.9bn and told to stop 'addictive features'"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including NPR, BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "publishedAt": "2026-12-17T22:09:22.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17T14:03:48.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+          "publishedAt": "2026-12-17T13:16:11.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-17T22:09:22.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -448,129 +570,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-18T23:43:27.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1u0v7ay",
-      "track": "finance",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Britain hit by more than 100 cyber-attacks a week, watchdog says.",
-          "visual": {
-            "kind": "headline",
-            "text": "Britain hit by more than 100 cyber-attacks a week, watchdog says"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T16:25:48.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-          "publishedAt": "2026-12-18T08:22:11.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-18T16:25:48.000Z",
-      "generatedAt": "2026-12-19T05:25:57.454Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1ea88fc",
-      "track": "finance",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed.",
-          "visual": {
-            "kind": "headline",
-            "text": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T07:48:21.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
-          "publishedAt": "2026-12-18T03:04:26.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-18T07:48:21.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -578,7 +578,7 @@
     {
       "id": "politics-og1lca",
       "track": "politics",
-      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
       "hook": "3 outlets on this politics story",
       "segments": [
         {
@@ -589,10 +589,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Britain's prime minister proposes abolishing the unelected House of Lords.",
+          "text": "The topic, in the outlets' own headline: Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords.",
           "visual": {
             "kind": "headline",
-            "text": "Britain's prime minister proposes abolishing the unelected House of Lords"
+            "text": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords"
           }
         },
         {
@@ -618,9 +618,9 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-          "publishedAt": "2026-12-18T17:56:38.000Z"
+          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+          "publishedAt": "2026-12-19T10:12:25.000Z"
         },
         {
           "outlet": "NPR",
@@ -636,8 +636,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-18T17:56:38.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "publishedAt": "2026-12-19T10:12:25.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -698,15 +698,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-18T06:00:03.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1em2e8w",
+      "id": "politics-vzb8b5",
       "track": "politics",
-      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -717,14 +717,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Rubio clears way to deport Somali refugees without permanent residence.",
+          "text": "The topic, in the outlets' own headline: Britain can't be a 'museum state', says Burnham on Lords plans.",
           "visual": {
             "kind": "headline",
-            "text": "Rubio clears way to deport Somali refugees without permanent residence"
+            "text": "Britain can't be a 'museum state', says Burnham on Lords plans"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -745,22 +745,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-          "publishedAt": "2026-12-19T04:57:37.000Z"
+          "outlet": "The Guardian",
+          "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+          "publishedAt": "2026-12-18T17:47:02.000Z"
         },
         {
-          "outlet": "Fox News",
-          "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
-          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
-          "publishedAt": "2026-12-18T23:31:11.000Z"
+          "outlet": "BBC News",
+          "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T16:03:19.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T04:57:37.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-18T17:47:02.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -768,7 +768,7 @@
       "id": "world-1bd57lp",
       "track": "world",
       "title": "US Congress overrides Trump's veto of Epstein files bill",
-      "hook": "4 outlets on this world story",
+      "hook": "3 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -785,10 +785,10 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including DW, NPR, Fox News.",
+          "text": "3 outlets are covering it, including NPR, DW, BBC News.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -806,22 +806,16 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "NPR",
+          "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+          "publishedAt": "2026-12-19T12:37:24.000Z"
+        },
+        {
           "outlet": "DW",
           "title": "What will happen to Epstein files after Congress overrides Trump veto?",
           "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
           "publishedAt": "2026-12-18T19:17:00.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-          "publishedAt": "2026-12-18T12:24:39.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "GOP-led Congress deals Trump a defeat not seen since Carter’s presidency",
-          "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency",
-          "publishedAt": "2026-12-17T21:22:30.000Z"
         },
         {
           "outlet": "BBC News",
@@ -831,16 +825,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-18T19:17:00.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "publishedAt": "2026-12-19T12:37:24.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-9k278k",
+      "id": "world-1em2e8w",
       "track": "world",
-      "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+      "title": "US says thousands of Somali refugees could be deported",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -851,14 +845,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Federal judge sentences Luigi Mangione to 35 years in prison.",
+          "text": "The topic, in the outlets' own headline: US says thousands of Somali refugees could be deported.",
           "visual": {
             "kind": "headline",
-            "text": "Federal judge sentences Luigi Mangione to 35 years in prison"
+            "text": "US says thousands of Somali refugees could be deported"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, Fox News.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -880,35 +874,35 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-          "publishedAt": "2026-12-19T00:22:17.000Z"
+          "title": "Somali refugees in the US face deportation under new plans",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+          "publishedAt": "2026-12-19T08:27:11.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T00:16:22.000Z"
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T07:27:23.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
+          "outlet": "Fox News",
+          "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+          "publishedAt": "2026-12-18T23:31:11.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T00:22:17.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "publishedAt": "2026-12-19T08:27:11.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-1y9nqfp",
+      "id": "world-1qef02z",
       "track": "world",
-      "title": "What Sara Duterte's ouster means for Philippine politics",
-      "hook": "3 outlets on this world story",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -918,17 +912,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What Sara Duterte's ouster means for Philippine politics.",
+          "text": "The topic, in the outlets' own headline: Dune apologises for costume designer's comments after China premiere cancelled.",
           "visual": {
             "kind": "headline",
-            "text": "What Sara Duterte's ouster means for Philippine politics"
+            "text": "Dune apologises for costume designer's comments after China premiere cancelled"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, DW, NPR.",
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -946,35 +940,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-          "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-          "publishedAt": "2026-12-19T02:44:29.000Z"
+          "outlet": "BBC News",
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T12:37:58.000Z"
         },
         {
-          "outlet": "DW",
-          "title": "What Sara Duterte's ouster means for Philippine politics",
-          "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-18T13:35:00.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-          "publishedAt": "2026-12-17T10:22:33.000Z"
+          "outlet": "The Guardian",
+          "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "publishedAt": "2026-12-18T19:13:43.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T02:44:29.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-19T12:37:58.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-id3tw5",
+      "id": "india-uiz8zk",
       "track": "india",
-      "title": "\"Attention-Seeking\": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes",
+      "title": "Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order",
       "hook": "3 outlets on this india story",
       "segments": [
         {
@@ -985,10 +973,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: \"Attention-Seeking\": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes.",
+          "text": "The topic, in the outlets' own headline: Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order.",
           "visual": {
             "kind": "headline",
-            "text": "\"Attention-Seeking\": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes"
+            "text": "Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order"
           }
         },
         {
@@ -1014,34 +1002,34 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
-          "url": "https://www.thehindu.com/news/national/rahul-gandhi-claims-pm-modi-wore-calf-leather-shoes-during-foreign-trip-asks-mohan-bhagwat-to-answer/article71830794.ece",
-          "publishedAt": "2026-12-19T04:53:41.000Z"
+          "title": "Sonia Gandhi, Rahul should answer on her 'vote chori': BJP on court ordering FIR",
+          "url": "https://www.thehindu.com/news/national/sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-court-ordering-fir/article71834977.ece",
+          "publishedAt": "2026-12-19T13:58:45.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "\"Attention-Seeking\": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes",
-          "url": "https://www.ndtv.com/india-news/pm-modi-us-visit-attention-seeking-bjp-hits-back-at-rahul-gandhi-over-attack-on-pm-modis-shoes-calf-leather-shoes-12485902#publisher=newsstand",
-          "publishedAt": "2026-12-19T04:41:07.000Z"
+          "title": "Voter Before Citizen? FIR Against Sonia Gandhi Case After Delhi Court Order",
+          "url": "https://www.ndtv.com/india-news/sonia-gandhi-voter-list-case-delhi-court-orders-fir-against-sonia-gandhi-in-voter-list-case-12486619#publisher=newsstand",
+          "publishedAt": "2026-12-19T13:24:06.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "Rahul Gandhi targets PM Modi for his shoes, BJP slams him for irrelevant comments",
-          "url": "https://timesofindia.indiatimes.com/india/rahul-gandhi-targets-pm-modi-for-his-shoes-bjp-slams-him-for-irrelevant-comments/articleshow/136863323.cms",
-          "publishedAt": "2026-12-18T21:19:01.000Z"
+          "title": "Voter list row: Delhi Police files FIR against Sonia Gandhi after court order",
+          "url": "https://timesofindia.indiatimes.com/india/voter-list-row-delhi-police-files-fir-against-sonia-gandhi-after-court-order/articleshow/136875462.cms",
+          "publishedAt": "2026-12-19T13:00:02.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T04:53:41.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "publishedAt": "2026-12-19T13:58:45.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1gga2db",
+      "id": "india-wm2obg",
       "track": "india",
-      "title": "Girl, 9, Dies After Neighbour Strikes Her Head On Ground In Gurugram",
+      "title": "Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1052,10 +1040,71 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Girl, 9, Dies After Neighbour Strikes Her Head On Ground In Gurugram.",
+          "text": "The topic, in the outlets' own headline: Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations.",
           "visual": {
             "kind": "headline",
-            "text": "Girl, 9, Dies After Neighbour Strikes Her Head On Ground In Gurugram"
+            "text": "Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "West Bengal mine explosion LIVE: Rescuers reach areas where miners feared trapped, operation enters final stages",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+          "publishedAt": "2026-12-19T14:13:23.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "Bengal mine blast: 7 days on, what's causing delays in Asansol rescue operations",
+          "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-7-days-on-whats-causing-delays-in-asansol-rescue-operations/articleshow/136876932.cms",
+          "publishedAt": "2026-12-19T13:00:54.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-19T14:13:23.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-18xctr8",
+      "track": "india",
+      "title": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation S",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation Support.",
+          "visual": {
+            "kind": "headline",
+            "text": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation"
           }
         },
         {
@@ -1081,46 +1130,46 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Nine-year-old girl killed after being assaulted by drunk man in Gurugram; accused arrested",
-          "url": "https://www.thehindu.com/news/national/haryana/nine-year-old-girl-killed-after-being-assaulted-by-drunk-man-in-gurugram-accused-arrested/article71834114.ece",
-          "publishedAt": "2026-12-19T05:06:44.000Z"
+          "title": "Bihar Youth Congress targets Tejashwi, sends ₹101 money orders over RJD's stand on delimitation Bill",
+          "url": "https://www.thehindu.com/news/national/bihar/bihar-youth-congress-targets-tejashwi-sends-101-money-orders-over-rjds-stand-on-delimitation-bill/article71834846.ece",
+          "publishedAt": "2026-12-19T13:53:46.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "Girl, 9, Dies After Neighbour Strikes Her Head On Ground In Gurugram",
-          "url": "https://www.ndtv.com/india-news/girl-9-dies-after-neighbour-strikes-her-head-on-ground-in-gurugram-12485736#publisher=newsstand",
-          "publishedAt": "2026-12-19T03:50:22.000Z"
+          "title": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation Support",
+          "url": "https://www.ndtv.com/india-news/with-rs-101-money-orders-congress-deal-dig-at-tejashwi-yadav-over-delimitation-support-12487613#publisher=newsstand",
+          "publishedAt": "2026-12-19T13:20:46.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T05:06:44.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-19T13:53:46.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-r96e9g",
-      "track": "india",
-      "title": "Bihar Judge Defies Top Court Bail Order, Told To Pay Rs 1 Lakh From Salary",
-      "hook": "2 outlets on this india story",
+      "id": "science-1hmn179",
+      "track": "science",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "hook": "2 outlets on this science story",
       "segments": [
         {
-          "text": "Here's a india story worth a minute of your time.",
+          "text": "Here's a science story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Bihar Judge Defies Top Court Bail Order, Told To Pay Rs 1 Lakh From Salary.",
+          "text": "The topic, in the outlets' own headline: At least 21 killed by mudslide in Peruvian Andes.",
           "visual": {
             "kind": "headline",
-            "text": "Bihar Judge Defies Top Court Bail Order, Told To Pay Rs 1 Lakh From Salary"
+            "text": "At least 21 killed by mudslide in Peruvian Andes"
           }
         },
         {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1141,22 +1190,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "Bihar Judge Defies Top Court Bail Order, Told To Pay Rs 1 Lakh From Salary",
-          "url": "https://www.ndtv.com/india-news/bihar-judge-defies-top-court-bail-order-told-to-pay-rs-1-lakh-from-salary-12485921#publisher=newsstand",
-          "publishedAt": "2026-12-19T04:54:18.000Z"
+          "outlet": "The Guardian",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "publishedAt": "2026-12-19T06:49:56.000Z"
         },
         {
-          "outlet": "Times of India",
-          "title": "Bihar judge gets SC rap for ignoring bail order, to pay Rs 1 lakh to jailed man",
-          "url": "https://timesofindia.indiatimes.com/india/bihar-judge-gets-sc-rap-for-ignoring-bail-order-to-pay-rs-1-lakh-to-jailed-man/articleshow/136862897.cms",
-          "publishedAt": "2026-12-18T20:40:06.000Z"
+          "outlet": "BBC News",
+          "title": "At least 21 killed by mudslide in Peruvian Andes",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T17:01:26.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T04:54:18.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-19T06:49:56.000Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -1216,7 +1265,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-17T11:43:09.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -1277,69 +1326,8 @@
       ],
       "location": null,
       "publishedAt": "2026-12-17T08:16:48.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
+      "generatedAt": "2026-12-19T14:18:42.384Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1mrb6hq",
-      "track": "science",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 'Deepfake' among 100 new AI terms developed for BSL users.",
-          "visual": {
-            "kind": "headline",
-            "text": "'Deepfake' among 100 new AI terms developed for BSL users"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-          "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-          "publishedAt": "2026-12-16T11:08:31.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-          "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T06:21:05.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-16T11:08:31.000Z",
-      "generatedAt": "2026-12-19T05:25:57.455Z",
-      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     }
