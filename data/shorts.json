@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:39:43.758Z",
+  "generatedAt": "2026-12-20T20:10:40.360Z",
   "mode": "live",
   "shorts": [
     {
@@ -58,7 +58,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-20T02:27:23.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -119,15 +119,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-18T17:00:22.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-6xesg0",
+      "id": "technology-oxnb8n",
       "track": "technology",
-      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "title": "The underrated pleasures of an internet radio",
       "hook": "1 outlet on this technology story",
       "segments": [
         {
@@ -138,14 +138,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry.",
+          "text": "The topic, in the outlets' own headline: The underrated pleasures of an internet radio.",
           "visual": {
             "kind": "headline",
-            "text": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry"
+            "text": "The underrated pleasures of an internet radio"
           }
         },
         {
-          "text": "It's being reported by The Guardian.",
+          "text": "It's being reported by TechCrunch.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -166,23 +166,23 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-          "publishedAt": "2026-12-20T14:00:07.000Z"
+          "outlet": "TechCrunch",
+          "title": "The underrated pleasures of an internet radio",
+          "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+          "publishedAt": "2026-12-20T18:34:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T14:00:07.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-20T18:34:00.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1shynlx",
+      "id": "sports-1801500",
       "track": "sports",
-      "title": "New Zealand declare to set up thrilling finish v Australia",
+      "title": "England begin Fleming era with statement win in South Africa",
       "hook": "3 outlets on this sports story",
       "segments": [
         {
@@ -193,14 +193,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: New Zealand declare to set up thrilling finish v Australia.",
+          "text": "The topic, in the outlets' own headline: England begin Fleming era with statement win in South Africa.",
           "visual": {
             "kind": "headline",
-            "text": "New Zealand declare to set up thrilling finish v Australia"
+            "text": "England begin Fleming era with statement win in South Africa"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC Sport, The Guardian.",
+          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, BBC Sport.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -222,26 +222,26 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-          "publishedAt": "2026-12-20T10:59:25.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "New Zealand declare to set up thrilling finish v Australia",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T09:05:24.000Z"
+          "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+          "publishedAt": "2026-12-20T15:38:12.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Australia hit by injuries as New Zealand Test heads for grandstand finish",
-          "url": "https://www.theguardian.com/sport/2026/dec/20/australia-new-zealand-second-test-day-four-report",
-          "publishedAt": "2026-12-20T08:47:45.000Z"
+          "title": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
+          "url": "https://www.theguardian.com/sport/2026/dec/20/england-beat-south-africa-first-test-day-four-match-report-cricket",
+          "publishedAt": "2026-12-20T14:58:50.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "England begin Fleming era with statement win in South Africa",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T14:42:37.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T10:59:25.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
+      "publishedAt": "2026-12-20T15:38:12.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -249,7 +249,7 @@
     {
       "id": "sports-jqo5tm",
       "track": "sports",
-      "title": "Arsenal vs Manchester United LIVE: Premier League",
+      "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -260,14 +260,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Arsenal vs Manchester United LIVE: Premier League.",
+          "text": "The topic, in the outlets' own headline: Arsenal sweep past Charlton for third win in a row under Clarke-Reed.",
           "visual": {
             "kind": "headline",
-            "text": "Arsenal vs Manchester United LIVE: Premier League"
+            "text": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
+          "text": "2 outlets are covering it, including BBC Sport, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -288,29 +288,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-          "publishedAt": "2026-12-20T14:33:13.000Z"
+          "outlet": "BBC Sport",
+          "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T20:03:21.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Arsenal vs Manchester United LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-          "publishedAt": "2026-12-20T13:24:25.000Z"
+          "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+          "publishedAt": "2026-12-20T18:33:17.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T14:33:13.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-20T20:03:21.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1669khb",
+      "id": "sports-1ftn3y4",
       "track": "sports",
-      "title": "Bucks fined $15m for Trent Jr salary cap breach",
+      "title": "Ipswich sack manager O'Neil after just six months",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -321,10 +321,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Bucks fined $15m for Trent Jr salary cap breach.",
+          "text": "The topic, in the outlets' own headline: Ipswich sack manager O'Neil after just six months.",
           "visual": {
             "kind": "headline",
-            "text": "Bucks fined $15m for Trent Jr salary cap breach"
+            "text": "Ipswich sack manager O'Neil after just six months"
           }
         },
         {
@@ -350,28 +350,28 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Bucks fined $15m for Trent Jr salary cap breach",
-          "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T09:50:34.000Z"
+          "title": "Ipswich sack manager O'Neil after just six months",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T20:09:38.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Milwaukee Bucks fined $15m and stripped of two first-round picks for NBA salary cap breach",
-          "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
-          "publishedAt": "2026-12-20T02:39:37.000Z"
+          "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
+          "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
+          "publishedAt": "2026-12-20T20:03:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T09:50:34.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-20T20:09:38.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1j6s5xl",
+      "id": "finance-12fr53x",
       "track": "finance",
-      "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -382,14 +382,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony.",
+          "text": "The topic, in the outlets' own headline: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse.",
           "visual": {
             "kind": "headline",
-            "text": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony"
+            "text": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
           }
         },
         {
-          "text": "2 outlets are covering it, including NPR, The Guardian.",
+          "text": "2 outlets are covering it, including MarketWatch, TechCrunch.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -410,21 +410,21 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NPR",
-          "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
-          "publishedAt": "2026-12-19T12:37:34.000Z"
+          "outlet": "MarketWatch",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-20T17:05:00.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
-          "publishedAt": "2026-12-18T21:54:43.000Z"
+          "outlet": "TechCrunch",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "publishedAt": "2026-12-18T23:43:27.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-19T12:37:34.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
+      "publishedAt": "2026-12-20T17:05:00.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -485,15 +485,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-19T19:31:00.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-au0v3f",
+      "id": "finance-na13pr",
       "track": "finance",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I s",
       "hook": "1 outlet on this finance story",
       "segments": [
         {
@@ -504,10 +504,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?.",
+          "text": "The topic, in the outlets' own headline: My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?.",
           "visual": {
             "kind": "headline",
-            "text": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on busines"
+            "text": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I"
           }
         },
         {
@@ -533,15 +533,82 @@
       "sources": [
         {
           "outlet": "MarketWatch",
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-20T14:00:00.000Z"
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-20T16:45:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T14:00:00.000Z",
-      "generatedAt": "2026-12-20T14:39:43.757Z",
+      "publishedAt": "2026-12-20T16:45:00.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-12fxqcz",
+      "track": "politics",
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+      "hook": "3 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Labour peers push back on Burnham plan to scrap House of Lords.",
+          "visual": {
+            "kind": "headline",
+            "text": "Labour peers push back on Burnham plan to scrap House of Lords"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including The Guardian, BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+          "publishedAt": "2026-12-20T19:09:32.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+          "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T16:36:56.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "publishedAt": "2026-12-18T09:06:24.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-20T19:09:32.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -607,16 +674,16 @@
       ],
       "location": null,
       "publishedAt": "2026-12-20T14:00:31.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1em2e8w",
+      "id": "politics-1o7poet",
       "track": "politics",
-      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-      "hook": "3 outlets on this politics story",
+      "title": "Senate extends surveillance power without new safeguards for Americans",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -626,14 +693,75 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Rubio says Somali refugees are a 'threat,' moves to deport thousands.",
+          "text": "The topic, in the outlets' own headline: Senate extends surveillance power without new safeguards for Americans.",
           "visual": {
             "kind": "headline",
-            "text": "Rubio says Somali refugees are a 'threat,' moves to deport thousands"
+            "text": "Senate extends surveillance power without new safeguards for Americans"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, NPR, Fox News.",
+          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+          "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+          "publishedAt": "2026-12-20T17:55:17.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Senate extends surveillance power without new safeguards for Americans",
+          "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+          "publishedAt": "2026-12-20T17:46:44.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-20T17:55:17.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-1q6evfv",
+      "track": "world",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Beirut shooting leaves one person dead after Hezbollah rally.",
+          "visual": {
+            "kind": "headline",
+            "text": "Beirut shooting leaves one person dead after Hezbollah rally"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -655,168 +783,34 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-          "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-          "publishedAt": "2026-12-20T13:13:48.000Z"
+          "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+          "publishedAt": "2026-12-20T19:32:57.000Z"
         },
-        {
-          "outlet": "NPR",
-          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-          "publishedAt": "2026-12-19T21:00:36.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
-          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
-          "publishedAt": "2026-12-18T23:31:11.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-20T13:13:48.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-og1lca",
-      "track": "politics",
-      "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-      "hook": "3 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords.",
-          "visual": {
-            "kind": "headline",
-            "text": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including The Guardian, NPR, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-          "publishedAt": "2026-12-19T10:12:25.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-          "publishedAt": "2026-12-18T09:06:24.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T20:47:12.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-19T10:12:25.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1qaowdv",
-      "track": "world",
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Hezbollah supporters stream into Beirut for anti-government protest.",
-          "visual": {
-            "kind": "headline",
-            "text": "Hezbollah supporters stream into Beirut for anti-government protest"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, NPR, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
         {
           "outlet": "BBC News",
           "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T14:38:23.000Z"
+          "publishedAt": "2026-12-20T17:57:08.000Z"
         },
         {
           "outlet": "NPR",
           "title": "Hezbollah supporters stream into Beirut for anti-government protest",
           "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
           "publishedAt": "2026-12-20T13:41:34.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-          "publishedAt": "2026-12-20T11:22:57.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T14:38:23.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
+      "publishedAt": "2026-12-20T19:32:57.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-14uk6w9",
+      "id": "world-1xl1bxr",
       "track": "world",
-      "title": "JD Vance booed and heckled at Turning Point conference",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -827,14 +821,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: JD Vance booed and heckled at Turning Point conference.",
+          "text": "The topic, in the outlets' own headline: Watch: Why thousands of protesters have taken to streets of Tel Aviv.",
           "visual": {
             "kind": "headline",
-            "text": "JD Vance booed and heckled at Turning Point conference"
+            "text": "Watch: Why thousands of protesters have taken to streets of Tel Aviv"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, Politico.",
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -856,35 +850,35 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "JD Vance booed and heckled at conservative conference in Arizona",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-          "publishedAt": "2026-12-20T10:34:46.000Z"
+          "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+          "publishedAt": "2026-12-20T18:25:29.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T04:15:07.000Z"
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:14:22.000Z"
         },
         {
-          "outlet": "Politico",
-          "title": "JD Vance booed and heckled at Turning Point conference",
-          "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
-          "publishedAt": "2026-12-19T23:00:47.000Z"
+          "outlet": "NPR",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "publishedAt": "2026-12-20T06:27:11.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T10:34:46.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-20T18:25:29.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-1xw6z93",
+      "id": "world-btgz54",
       "track": "world",
-      "title": "Cyberattack hits Australia’s Home Affairs Department",
-      "hook": "3 outlets on this world story",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -894,17 +888,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Cyberattack hits Australia’s Home Affairs Department.",
+          "text": "The topic, in the outlets' own headline: Australia's Home Affairs department hit in latest wave of cyber-attacks.",
           "visual": {
             "kind": "headline",
-            "text": "Cyberattack hits Australia’s Home Affairs Department"
+            "text": "Australia's Home Affairs department hit in latest wave of cyber-attacks"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -922,35 +916,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Cyberattack hits Australia’s Home Affairs Department",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-          "publishedAt": "2026-12-20T09:04:55.000Z"
+          "outlet": "The Guardian",
+          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "publishedAt": "2026-12-20T19:07:28.000Z"
         },
         {
           "outlet": "BBC News",
           "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
           "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-20T05:26:43.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "publishedAt": "2026-12-20T05:14:36.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T09:04:55.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-20T19:07:28.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-z1te6d",
+      "id": "india-ccix2e",
       "track": "india",
-      "title": "Pakistan and India summon diplomats over border incident",
+      "title": "Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi",
       "hook": "3 outlets on this india story",
       "segments": [
         {
@@ -961,14 +949,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Pakistan and India summon diplomats over border incident.",
+          "text": "The topic, in the outlets' own headline: Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi.",
           "visual": {
             "kind": "headline",
-            "text": "Pakistan and India summon diplomats over border incident"
+            "text": "Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, NDTV, Times of India.",
+          "text": "3 outlets are covering it, including Times of India, NDTV, The Hindu.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -989,150 +977,144 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Pakistan and India summon diplomats over border incident",
-          "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-          "publishedAt": "2026-12-20T10:38:22.000Z"
+          "outlet": "Times of India",
+          "title": "Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi",
+          "url": "https://timesofindia.indiatimes.com/india/trade-deals-will-unlock-markets-worth-rs-1500-lakh-crore-for-india-pm-modi/articleshow/136904501.cms",
+          "publishedAt": "2026-12-20T20:05:30.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder",
-          "url": "https://www.ndtv.com/india-news/india-summons-pak-diplomat-after-islamabad-denies-body-of-armed-intruder-12490147#publisher=newsstand",
-          "publishedAt": "2026-12-20T09:59:48.000Z"
+          "title": "PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India",
+          "url": "https://www.ndtv.com/india-news/citing-varanasis-biscuits-pm-modi-explains-what-trade-deals-can-do-for-india-12491446#publisher=newsstand",
+          "publishedAt": "2026-12-20T17:52:20.000Z"
         },
-        {
-          "outlet": "Times of India",
-          "title": "India summons senior Pak diplomat, protests cross-border infiltration attempt",
-          "url": "https://timesofindia.indiatimes.com/india/india-summons-pakistan-diplomat-after-intruder-attacks-bsf-patrol-in-punjab-conveys-strong-demarche/articleshow/136892552.cms",
-          "publishedAt": "2026-12-20T09:04:05.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-20T10:38:22.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-s98zrr",
-      "track": "india",
-      "title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: No loss to BCCI after Bank of Maharashtra cyberattack: Saikia.",
-          "visual": {
-            "kind": "headline",
-            "text": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
         {
           "outlet": "The Hindu",
-          "title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
-          "url": "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece",
-          "publishedAt": "2026-12-20T14:13:34.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "India cricket board says funds recovered after bank cyberattack",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-          "publishedAt": "2026-12-20T13:01:20.000Z"
+          "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+          "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+          "publishedAt": "2026-12-20T17:38:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-20T14:13:34.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1cw2hdq",
-      "track": "india",
-      "title": "Punjab polls: Congress unveils 5 guarantees; promises 400 units free power, 125 days of gu",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Punjab polls: Congress unveils 5 guarantees; promises 400 units free power, 125 days of guaranteed work.",
-          "visual": {
-            "kind": "headline",
-            "text": "Punjab polls: Congress unveils 5 guarantees; promises 400 units free power, 125 days of "
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
-          "url": "https://www.thehindu.com/news/national/punjab/400-units-of-free-power-up-to-3100-for-women-among-congresss-five-poll-guarantees-in-punjab/article71837845.ece",
-          "publishedAt": "2026-12-20T14:07:51.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Punjab polls: Congress unveils 5 guarantees; promises 400 units free power, 125 days of guaranteed work",
-          "url": "https://timesofindia.indiatimes.com/india/punjab-polls-congress-unveils-5-guarantees-promises-400-units-free-power-125-days-of-guaranteed-work/articleshow/136892715.cms",
-          "publishedAt": "2026-12-20T09:09:38.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-20T14:07:51.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
+      "publishedAt": "2026-12-20T20:05:30.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 30,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1x77rsq",
+      "track": "india",
+      "title": "21 injured in road accident near J-K's Sonamarg, tourists among victims",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: 21 injured in road accident near J-K's Sonamarg, tourists among victims.",
+          "visual": {
+            "kind": "headline",
+            "text": "21 injured in road accident near J-K's Sonamarg, tourists among victims"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Times of India, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "title": "21 injured in road accident near J-K's Sonamarg, tourists among victims",
+          "url": "https://timesofindia.indiatimes.com/india/21-injured-in-road-accident-near-j-ks-sonamarg-tourists-among-victims/articleshow/136897151.cms",
+          "publishedAt": "2026-12-20T17:37:40.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "15 Injured As Tourist Bus Skids Off Snow-Covered Road In J&K's Sonamarg",
+          "url": "https://www.ndtv.com/india-news/15-injured-as-tourist-bus-skids-off-snow-covered-road-in-j-ks-sonamarg-12491154#publisher=newsstand",
+          "publishedAt": "2026-12-20T15:11:57.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-20T17:37:40.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-cab1x2",
+      "track": "india",
+      "title": "Chhattisgarh assembly protest: What triggered thousands to storm the House?",
+      "hook": "1 outlet on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Chhattisgarh assembly protest: What triggered thousands to storm the House?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Chhattisgarh assembly protest: What triggered thousands to storm the House?"
+          }
+        },
+        {
+          "text": "It's being reported by Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "title": "Chhattisgarh tribal protest: 15-point charter seeks 32% reservation, protection of land rights and tribal identity",
+          "url": "https://timesofindia.indiatimes.com/india/chhattisgarh-tribal-protest-15-point-charter-seeks-32-reservation-protection-of-land-rights-and-tribal-identity/articleshow/136894407.cms",
+          "publishedAt": "2026-12-20T15:43:20.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-20T15:43:20.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -1192,8 +1174,63 @@
       ],
       "location": null,
       "publishedAt": "2026-12-20T03:07:36.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-s0bh0f",
+      "track": "science",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Storm to cause 'problems with Christmas travel' in the US.",
+          "visual": {
+            "kind": "headline",
+            "text": "Storm to cause 'problems with Christmas travel' in the US"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T18:20:30.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-20T18:20:30.000Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -1247,62 +1284,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-20T13:10:23.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-141e3gw",
-      "track": "science",
-      "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: ‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?.",
-          "visual": {
-            "kind": "headline",
-            "text": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?"
-          }
-        },
-        {
-          "text": "It's being reported by The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
-          "publishedAt": "2026-12-20T13:00:07.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-20T13:00:07.000Z",
-      "generatedAt": "2026-12-20T14:39:43.758Z",
+      "generatedAt": "2026-12-20T20:10:40.360Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
