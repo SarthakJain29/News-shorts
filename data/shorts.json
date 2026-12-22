@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T06:51:41.926Z",
+  "generatedAt": "2026-12-22T15:57:43.459Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-1ipoydd",
+      "id": "technology-1cf48vx",
       "track": "technology",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "title": "Meta Muses can now talk to each other",
       "hook": "2 outlets on this technology story",
       "segments": [
         {
@@ -16,14 +16,75 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Anthropic releases new Sonnet and Opus models with enhanced 3D skills.",
+          "text": "The topic, in the outlets' own headline: Meta Muses can now talk to each other.",
           "visual": {
             "kind": "headline",
-            "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+            "text": "Meta Muses can now talk to each other"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Verge, TechCrunch.",
+          "text": "2 outlets are covering it, including TechCrunch, The Verge.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "publishedAt": "2026-12-22T15:45:15.000Z"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Meta Muses can now talk to each other",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "publishedAt": "2026-12-22T10:41:22.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-1dsdoop",
+      "track": "technology",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: FTC sues Roblox for allegedly misleading parents about child safety.",
+          "visual": {
+            "kind": "headline",
+            "text": "FTC sues Roblox for allegedly misleading parents about child safety"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Verge, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -45,28 +106,28 @@
       "sources": [
         {
           "outlet": "The Verge",
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "publishedAt": "2026-12-21T20:35:21.000Z"
+          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+          "publishedAt": "2026-12-22T15:19:40.000Z"
         },
         {
-          "outlet": "TechCrunch",
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "publishedAt": "2026-12-21T19:30:00.000Z"
+          "outlet": "BBC News",
+          "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T11:56:42.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-21T20:35:21.000Z",
-      "generatedAt": "2026-12-22T06:51:41.924Z",
+      "publishedAt": "2026-12-22T15:19:40.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-1nwmd2t",
+      "id": "technology-w0alf8",
       "track": "technology",
-      "title": "US Senate passes new chip export controls",
+      "title": "Xbox is down, stopping users from signing in and playing games",
       "hook": "2 outlets on this technology story",
       "segments": [
         {
@@ -77,14 +138,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US Senate passes new chip export controls.",
+          "text": "The topic, in the outlets' own headline: Xbox is down, stopping users from signing in and playing games.",
           "visual": {
             "kind": "headline",
-            "text": "US Senate passes new chip export controls"
+            "text": "Xbox is down, stopping users from signing in and playing games"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
+          "text": "2 outlets are covering it, including BBC News, The Verge.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -105,84 +166,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "publishedAt": "2026-12-21T00:19:42.000Z"
+          "outlet": "BBC News",
+          "title": "Major Xbox outage stops some gamers from logging in and playing games",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T15:01:38.000Z"
         },
         {
-          "outlet": "TechCrunch",
-          "title": "US Senate passes new chip export controls",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-          "publishedAt": "2026-12-20T21:05:06.000Z"
+          "outlet": "The Verge",
+          "title": "Xbox is down, stopping users from signing in and playing games",
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+          "publishedAt": "2026-12-22T14:53:57.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-21T00:19:42.000Z",
-      "generatedAt": "2026-12-22T06:51:41.924Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-22T15:01:38.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-1dwwhek",
-      "track": "technology",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "hook": "1 outlet on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats..",
-          "visual": {
-            "kind": "headline",
-            "text": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats."
-          }
-        },
-        {
-          "text": "It's being reported by Ars Technica.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-          "publishedAt": "2026-12-22T03:49:39.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T03:49:39.000Z",
-      "generatedAt": "2026-12-22T06:51:41.924Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-10wgv75",
+      "id": "sports-127c6q5",
       "track": "sports",
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -193,14 +199,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Alysson outshines Estevao as Villa's £10m Brazilian find impresses again.",
+          "text": "The topic, in the outlets' own headline: Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction.",
           "visual": {
             "kind": "headline",
-            "text": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again"
+            "text": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -221,29 +227,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC Sport",
-          "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T00:07:19.000Z"
+          "outlet": "The Guardian",
+          "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+          "publishedAt": "2026-12-22T15:47:35.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-          "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-          "publishedAt": "2026-12-21T22:00:56.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+          "publishedAt": "2026-12-22T14:54:23.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T00:07:19.000Z",
-      "generatedAt": "2026-12-22T06:51:41.924Z",
+      "publishedAt": "2026-12-22T15:47:35.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-jpfdwu",
+      "id": "sports-i603bw",
       "track": "sports",
-      "title": "Martinez confirmed as new USA manager",
+      "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -254,10 +260,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Martinez confirmed as new USA manager.",
+          "text": "The topic, in the outlets' own headline: Southampton fined £80,000 over provocative ‘Spygate’ celebrations.",
           "visual": {
             "kind": "headline",
-            "text": "Martinez confirmed as new USA manager"
+            "text": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations"
           }
         },
         {
@@ -283,29 +289,29 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-          "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-          "publishedAt": "2026-12-21T17:20:40.000Z"
+          "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
+          "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
+          "publishedAt": "2026-12-22T15:14:24.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Martinez confirmed as new USA manager",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T14:52:15.000Z"
+          "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T14:26:55.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-21T17:20:40.000Z",
-      "generatedAt": "2026-12-22T06:51:41.924Z",
+      "publishedAt": "2026-12-22T15:14:24.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-qxlozz",
+      "id": "sports-1xwgb6i",
       "track": "sports",
-      "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Da",
-      "hook": "1 outlet on this sports story",
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "hook": "2 outlets on this sports story",
       "segments": [
         {
           "text": "Here's a sports story worth a minute of your time.",
@@ -315,18 +321,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test.",
+          "text": "The topic, in the outlets' own headline: Man Utd target Watkins has 'no interest' in Premier League return.",
           "visual": {
             "kind": "headline",
-            "text": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing "
+            "text": "Man Utd target Watkins has 'no interest' in Premier League return"
           }
         },
         {
-          "text": "It's being reported by The Guardian.",
+          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "2",
+            "label": "outlets covering this"
           }
         },
         {
@@ -343,23 +349,96 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
-          "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
-          "publishedAt": "2026-12-22T01:10:02.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+          "publishedAt": "2026-12-22T12:46:51.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T10:12:36.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T01:10:02.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
+      "publishedAt": "2026-12-22T12:46:51.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-12lpeo7",
+      "id": "finance-mswspn",
       "track": "finance",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "hook": "3 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: 2 SpaceX shares arrive in millions of Trump Accounts for children.",
+          "visual": {
+            "kind": "headline",
+            "text": "2 SpaceX shares arrive in millions of Trump Accounts for children"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including NPR, BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+          "publishedAt": "2026-12-22T07:19:02.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T03:30:59.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+          "publishedAt": "2026-12-21T21:34:35.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T07:19:02.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-1r2wpji",
+      "track": "finance",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existenc",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -370,14 +449,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: OpenAI shuts down AI model after it created virtual world for 'wedding'.",
+          "text": "The topic, in the outlets' own headline: OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence.",
           "visual": {
             "kind": "headline",
-            "text": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+            "text": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existe"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "text": "2 outlets are covering it, including MarketWatch, TechCrunch.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -398,85 +477,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T22:46:57.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-          "publishedAt": "2026-12-21T12:35:50.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-na13pr",
-      "track": "finance",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I s",
-      "hook": "1 outlet on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?.",
-          "visual": {
-            "kind": "headline",
-            "text": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I"
-          }
-        },
-        {
-          "text": "It's being reported by MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
           "outlet": "MarketWatch",
-          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-          "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-22T05:35:00.000Z"
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-22T14:45:00.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "publishedAt": "2026-12-21T16:42:11.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T05:35:00.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
+      "publishedAt": "2026-12-22T14:45:00.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-5b6x76",
+      "id": "finance-ecnwtx",
       "track": "finance",
-      "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
-      "hook": "1 outlet on this finance story",
+      "title": "UK government borrows less than expected in November",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -486,18 +510,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What is Yotpo? The third-party company in so many cyber-attack email notices.",
+          "text": "The topic, in the outlets' own headline: UK government borrows less than expected in November.",
           "visual": {
             "kind": "headline",
-            "text": "What is Yotpo? The third-party company in so many cyber-attack email notices"
+            "text": "UK government borrows less than expected in November"
           }
         },
         {
-          "text": "It's being reported by The Guardian.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "2",
+            "label": "outlets covering this"
           }
         },
         {
@@ -515,168 +539,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-          "publishedAt": "2026-12-22T03:39:08.000Z"
+          "title": "UK borrows less than expected in November as debt interest rates fall",
+          "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+          "publishedAt": "2026-12-22T11:53:39.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "UK government borrows less than expected in November",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T10:32:49.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T03:39:08.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
+      "publishedAt": "2026-12-22T11:53:39.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1f1wdut",
+      "id": "politics-uv1guf",
       "track": "politics",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "hook": "5 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: China vows measures against US laws to restrict AI chip exports.",
-          "visual": {
-            "kind": "headline",
-            "text": "China vows measures against US laws to restrict AI chip exports"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including BBC News, NPR, MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T06:38:41.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-          "publishedAt": "2026-12-21T22:29:58.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-21T22:07:00.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-          "publishedAt": "2026-12-21T21:55:59.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-          "publishedAt": "2026-12-21T21:35:01.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T06:38:41.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-14uk6w9",
-      "track": "politics",
-      "title": "JD Vance booed and heckled at Turning Point conference",
-      "hook": "3 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: JD Vance booed and heckled at Turning Point conference.",
-          "visual": {
-            "kind": "headline",
-            "text": "JD Vance booed and heckled at Turning Point conference"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Fox News, NPR, Politico.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
-          "url": "https://www.foxnews.com/politics/vance-wins-turning-point-usa-americafest-2028-straw-poll-another-name-surges-since-last-year",
-          "publishedAt": "2026-12-21T19:18:52.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Turning Point USA event reveals division over the GOP's future",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
-          "publishedAt": "2026-12-21T12:10:05.000Z"
-        },
-        {
-          "outlet": "Politico",
-          "title": "JD Vance booed and heckled at Turning Point conference",
-          "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
-          "publishedAt": "2026-12-19T23:00:47.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-21T19:18:52.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1owdhux",
-      "track": "politics",
-      "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -687,14 +571,197 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Mahmood's immigration rules threaten future of science in UK, academics warn.",
+          "text": "The topic, in the outlets' own headline: Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation.",
           "visual": {
             "kind": "headline",
-            "text": "Mahmood's immigration rules threaten future of science in UK, academics warn"
+            "text": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "text": "2 outlets are covering it, including NPR, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "publishedAt": "2026-12-22T15:48:40.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T12:42:34.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T15:48:40.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-qcnq6r",
+      "track": "politics",
+      "title": "AI changed work in 2026 – just not how most predicted",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: AI changed work in 2026 – just not how most predicted.",
+          "visual": {
+            "kind": "headline",
+            "text": "AI changed work in 2026 – just not how most predicted"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "AI changed work in 2026 – just not how most predicted",
+          "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+          "publishedAt": "2026-12-22T14:33:22.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+          "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+          "publishedAt": "2026-12-22T11:00:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T14:33:22.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1lm1x0k",
+      "track": "politics",
+      "title": "PM says smartphones for young children like giving them cigarettes",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: PM says smartphones for young children like giving them cigarettes.",
+          "visual": {
+            "kind": "headline",
+            "text": "PM says smartphones for young children like giving them cigarettes"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Burnham: allowing children to have mobile phones is like giving them cigarettes",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
+          "publishedAt": "2026-12-22T12:21:49.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "PM says smartphones for young children like giving them cigarettes",
+          "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T11:33:04.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T12:21:49.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-sael9c",
+      "track": "world",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: China and EU criticise US move to restrict AI chip exports.",
+          "visual": {
+            "kind": "headline",
+            "text": "China and EU criticise US move to restrict AI chip exports"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, NPR.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -716,29 +783,90 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-          "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T05:06:48.000Z"
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T14:38:28.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-          "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-          "publishedAt": "2026-12-21T05:00:26.000Z"
+          "outlet": "NPR",
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+          "publishedAt": "2026-12-22T13:30:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T05:06:48.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
+      "publishedAt": "2026-12-22T14:38:28.000Z",
+      "generatedAt": "2026-12-22T15:57:43.458Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-16zhymo",
+      "track": "world",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Australia says criminal groups, not state actors, are behind a wave of cyberattacks.",
+          "visual": {
+            "kind": "headline",
+            "text": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NPR, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+          "publishedAt": "2026-12-22T13:10:33.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+          "publishedAt": "2026-12-22T07:12:12.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T13:10:33.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-rnbbgq",
+      "id": "world-1aexpbv",
       "track": "world",
-      "title": "UN Security Council backs interim secretary-general",
-      "hook": "3 outlets on this world story",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -748,151 +876,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: UN Security Council backs interim secretary-general.",
+          "text": "The topic, in the outlets' own headline: Ukraine says fresh strikes on Crimean Bridge have fully cut transport.",
           "visual": {
             "kind": "headline",
-            "text": "UN Security Council backs interim secretary-general"
+            "text": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, NPR, The Guardian.",
+          "text": "2 outlets are covering it, including BBC News, DW.",
           "visual": {
             "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-          "publishedAt": "2026-12-22T05:11:45.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "UN Security Council backs interim secretary-general",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-          "publishedAt": "2026-12-22T04:12:42.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-          "publishedAt": "2026-12-21T21:56:46.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T05:11:45.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-18nrz9i",
-      "track": "world",
-      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Death toll rises to 19 as search for Ecuador flood victims continues.",
-          "visual": {
-            "kind": "headline",
-            "text": "Death toll rises to 19 as search for Ecuador flood victims continues"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-          "publishedAt": "2026-12-22T05:05:02.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T12:47:35.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "publishedAt": "2026-12-19T18:33:08.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T05:05:02.000Z",
-      "generatedAt": "2026-12-22T06:51:41.925Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-uojr39",
-      "track": "world",
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique.",
-          "visual": {
-            "kind": "headline",
-            "text": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, The Guardian, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -911,34 +905,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T15:23:05.000Z"
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T15:18:27.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-          "publishedAt": "2026-12-20T23:07:02.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
-          "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
-          "publishedAt": "2026-12-20T16:23:23.000Z"
+          "outlet": "DW",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-20T19:04:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-21T15:23:05.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-22T15:18:27.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1k6mw6w",
+      "id": "india-gppnyg",
       "track": "india",
-      "title": "'Asking questions is a crime now': Rahul Gandhi slams Centre after Lok Sabha blocks notice",
+      "title": "Coal Minister promises strict action against guilty for Chinakuri mine blast",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -949,10 +937,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: 'Asking questions is a crime now': Rahul Gandhi slams Centre after Lok Sabha blocks notices.",
+          "text": "The topic, in the outlets' own headline: Coal Minister promises strict action against guilty for Chinakuri mine blast.",
           "visual": {
             "kind": "headline",
-            "text": "'Asking questions is a crime now': Rahul Gandhi slams Centre after Lok Sabha blocks noti"
+            "text": "Coal Minister promises strict action against guilty for Chinakuri mine blast"
           }
         },
         {
@@ -978,84 +966,29 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’",
-          "url": "https://www.thehindu.com/news/national/asking-questions-in-parliament-a-crime-rahul-gandhi-says-two-of-his-posers-to-govt-blocked/article71844041.ece",
-          "publishedAt": "2026-12-22T06:32:46.000Z"
+          "title": "Coal Minister promises strict action against guilty for Chinakuri mine blast",
+          "url": "https://www.thehindu.com/news/national/coal-minister-promises-strict-action-against-guilty-for-chinakuri-mine-blast/article71845447.ece",
+          "publishedAt": "2026-12-22T15:18:35.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'Asking questions is a crime now': Rahul Gandhi slams Centre after Lok Sabha blocks notices",
-          "url": "https://timesofindia.indiatimes.com/india/asking-questions-is-a-crime-now-rahul-gandhi-slams-centre-after-lok-sabha-blocks-notices/articleshow/136939905.cms",
-          "publishedAt": "2026-12-22T05:19:03.000Z"
+          "title": "‘Accountability will be fixed at all levels’: Mines minister Kishan Reddy on Asansol mine accident in RS",
+          "url": "https://timesofindia.indiatimes.com/india/accountability-will-be-fixed-at-all-levels-mines-minister-kishan-reddy-on-asansol-mine-accident-in-rs/articleshow/136949747.cms",
+          "publishedAt": "2026-12-22T11:33:25.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T06:32:46.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
-      "estDurationSec": 30,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1a8gt48",
-      "track": "india",
-      "title": "Opposition protests on tribal rights disrupt both Houses on the first day of the Winter Se",
-      "hook": "1 outlet on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Opposition protests on tribal rights disrupt both Houses on the first day of the Winter Session.",
-          "visual": {
-            "kind": "headline",
-            "text": "Opposition protests on tribal rights disrupt both Houses on the first day of the Winter "
-          }
-        },
-        {
-          "text": "It's being reported by The Hindu.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-          "publishedAt": "2026-12-22T06:48:51.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T06:48:51.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
+      "publishedAt": "2026-12-22T15:18:35.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1sgbq00",
+      "id": "india-xkntcg",
       "track": "india",
-      "title": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
-      "hook": "1 outlet on this india story",
+      "title": "Stokes named Kolkata Knight Riders captain",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -1065,126 +998,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills.",
+          "text": "The topic, in the outlets' own headline: Stokes named Kolkata Knight Riders captain.",
           "visual": {
             "kind": "headline",
-            "text": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills"
-          }
-        },
-        {
-          "text": "It's being reported by The Hindu.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Bihar’s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker’s queries",
-          "url": "https://www.thehindu.com/news/national/bihar/bihars-expelled-bahubali-jdu-mla-granted-10-day-fresh-time-to-respond-state-assembly-speakers-queries/article71841112.ece",
-          "publishedAt": "2026-12-22T06:30:37.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T06:30:37.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-zqljvk",
-      "track": "science",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids.",
-          "visual": {
-            "kind": "headline",
-            "text": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T03:30:59.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-          "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-21T23:25:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T03:30:59.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1p3v7bs",
-      "track": "science",
-      "title": "SpaceX catches Starship booster, part one of double catch",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: SpaceX catches Starship booster, part one of double catch.",
-          "visual": {
-            "kind": "headline",
-            "text": "SpaceX catches Starship booster, part one of double catch"
+            "text": "Stokes named Kolkata Knight Riders captain"
           }
         },
         {
@@ -1210,28 +1027,83 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "SpaceX catches Starship booster, part one of double catch",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-          "publishedAt": "2026-12-22T02:33:04.000Z"
+          "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+          "publishedAt": "2026-12-22T12:15:24.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "SpaceX successfully catches booster after Starship rocket launch",
-          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T22:13:31.000Z"
+          "title": "Stokes named Kolkata Knight Riders captain",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T15:34:29.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T02:33:04.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-22T12:15:24.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-9tt3dm",
+      "id": "india-1ho74eg",
+      "track": "india",
+      "title": "Suvendu Adhikari says Rahul Gandhi 'welcome to visit' Asansol, not allowed at Chinakuri' m",
+      "hook": "1 outlet on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Suvendu Adhikari says Rahul Gandhi 'welcome to visit' Asansol, not allowed at Chinakuri' mine site.",
+          "visual": {
+            "kind": "headline",
+            "text": "Suvendu Adhikari says Rahul Gandhi 'welcome to visit' Asansol, not allowed at Chinakuri'"
+          }
+        },
+        {
+          "text": "It's being reported by Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "title": "'I will go to Asansol': Rahul Gandhi reiterates visit plan after CM Adhikari bars entry to tragedy site",
+          "url": "https://timesofindia.indiatimes.com/india/i-will-go-to-asansol-rahul-gandhi-reiterates-visit-plan-after-cm-adhikari-bars-entry-to-tragedy-site/articleshow/136955365.cms",
+          "publishedAt": "2026-12-22T14:55:42.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T14:55:42.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1p3v7bs",
       "track": "science",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
       "hook": "2 outlets on this science story",
       "segments": [
         {
@@ -1242,14 +1114,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: NASA Odyssey’s Final Images of Mars Show Cratered Landscape.",
+          "text": "The topic, in the outlets' own headline: SpaceX successfully catches booster after Starship rocket launch.",
           "visual": {
             "kind": "headline",
-            "text": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape"
+            "text": "SpaceX successfully catches booster after Starship rocket launch"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Verge, NASA.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1270,22 +1142,138 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Verge",
-          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-          "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-          "publishedAt": "2026-12-21T21:22:53.000Z"
+          "outlet": "The Guardian",
+          "title": "Moment Space X launches and catches rocket booster from mid-air - video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
+          "publishedAt": "2026-12-22T13:43:20.000Z"
         },
         {
-          "outlet": "NASA",
-          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-          "publishedAt": "2026-12-21T16:36:57.000Z"
+          "outlet": "BBC News",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T22:13:31.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-21T21:22:53.000Z",
-      "generatedAt": "2026-12-22T06:51:41.926Z",
+      "publishedAt": "2026-12-22T13:43:20.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-75i3di",
+      "track": "science",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: NASA Looks Ahead to Moon Base Mission Control.",
+          "visual": {
+            "kind": "headline",
+            "text": "NASA Looks Ahead to Moon Base Mission Control"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NASA, Ars Technica.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NASA",
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "publishedAt": "2026-12-21T21:05:16.000Z"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+          "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+          "publishedAt": "2026-12-21T19:11:18.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-21T21:05:16.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-o6r875",
+      "track": "science",
+      "title": "How to watch the Ursid meteor shower",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: How to watch the Ursid meteor shower.",
+          "visual": {
+            "kind": "headline",
+            "text": "How to watch the Ursid meteor shower"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "How to watch the Ursid meteor shower",
+          "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T10:47:39.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T10:47:39.000Z",
+      "generatedAt": "2026-12-22T15:57:43.459Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     }
