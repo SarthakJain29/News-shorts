@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:33:35.911Z",
+  "generatedAt": "2026-12-23T06:13:55.692Z",
   "mode": "live",
   "shorts": [
     {
@@ -64,7 +64,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-22T21:27:12.000Z",
-      "generatedAt": "2026-12-22T21:33:35.910Z",
+      "generatedAt": "2026-12-23T06:13:55.690Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -125,7 +125,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-22T19:33:58.000Z",
-      "generatedAt": "2026-12-22T21:33:35.910Z",
+      "generatedAt": "2026-12-23T06:13:55.690Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -186,15 +186,82 @@
       ],
       "location": null,
       "publishedAt": "2026-12-22T19:30:18.000Z",
-      "generatedAt": "2026-12-22T21:33:35.910Z",
+      "generatedAt": "2026-12-23T06:13:55.690Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-8pt17u",
+      "id": "sports-1ioxf3k",
       "track": "sports",
-      "title": "Ipswich close to appointing England assistant Barry",
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "hook": "3 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Maradona’s medical team sentenced over football legend’s death.",
+          "visual": {
+            "kind": "headline",
+            "text": "Maradona’s medical team sentenced over football legend’s death"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Maradona’s medical team sentenced over football legend’s death",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+          "publishedAt": "2026-12-22T21:34:26.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T17:58:06.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "publishedAt": "2026-12-22T15:57:53.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T21:34:26.000Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-ntvxgy",
+      "track": "sports",
+      "title": "NBA approves new franchise in Las Vegas",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -205,10 +272,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Ipswich close to appointing England assistant Barry.",
+          "text": "The topic, in the outlets' own headline: NBA approves new franchise in Las Vegas.",
           "visual": {
             "kind": "headline",
-            "text": "Ipswich close to appointing England assistant Barry"
+            "text": "NBA approves new franchise in Las Vegas"
           }
         },
         {
@@ -234,28 +301,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-          "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-          "publishedAt": "2026-12-22T20:58:10.000Z"
+          "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+          "publishedAt": "2026-12-23T01:09:34.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Ipswich close to appointing England assistant Barry",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T20:19:51.000Z"
+          "title": "NBA approves new franchise in Las Vegas",
+          "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T23:50:17.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T20:58:10.000Z",
-      "generatedAt": "2026-12-22T21:33:35.910Z",
+      "publishedAt": "2026-12-23T01:09:34.000Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-tlk6db",
+      "id": "sports-mep8n0",
       "track": "sports",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "title": "Anderson celebrates birthday with win over Smith",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -266,14 +333,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Kerr to rejoin Chelsea - just six months after leaving.",
+          "text": "The topic, in the outlets' own headline: Anderson celebrates birthday with win over Smith.",
           "visual": {
             "kind": "headline",
-            "text": "Kerr to rejoin Chelsea - just six months after leaving"
+            "text": "Anderson celebrates birthday with win over Smith"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -294,150 +361,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC Sport",
-          "title": "Kerr to rejoin Chelsea - just six months after leaving",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T19:28:20.000Z"
+          "outlet": "The Guardian",
+          "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
+          "publishedAt": "2026-12-22T23:09:42.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-          "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-          "publishedAt": "2026-12-22T16:32:04.000Z"
+          "outlet": "BBC Sport",
+          "title": "Anderson celebrates birthday with win over Smith",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T22:59:36.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T19:28:20.000Z",
-      "generatedAt": "2026-12-22T21:33:35.910Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1lthj5r",
-      "track": "sports",
-      "title": "Court upholds Rubiales conviction over World Cup kiss",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Court upholds Rubiales conviction over World Cup kiss.",
-          "visual": {
-            "kind": "headline",
-            "text": "Court upholds Rubiales conviction over World Cup kiss"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Court upholds Rubiales conviction over World Cup kiss",
-          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T16:41:08.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-          "publishedAt": "2026-12-22T15:47:35.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T16:41:08.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "publishedAt": "2026-12-22T23:09:42.000Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-mswspn",
-      "track": "finance",
-      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-      "hook": "3 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 2 SpaceX shares arrive in millions of Trump Accounts for children.",
-          "visual": {
-            "kind": "headline",
-            "text": "2 SpaceX shares arrive in millions of Trump Accounts for children"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including NPR, BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-          "publishedAt": "2026-12-22T07:19:02.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T03:30:59.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-          "publishedAt": "2026-12-21T21:34:35.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T07:19:02.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -497,7 +436,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-22T21:00:00.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
       "estDurationSec": 30,
       "audio": null,
       "provider": "mock"
@@ -558,8 +497,130 @@
       ],
       "location": null,
       "publishedAt": "2026-12-22T11:53:39.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-mp2vz8",
+      "track": "finance",
+      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: HMRC failed to tell 8.5m taxpayers that hackers stole their data.",
+          "visual": {
+            "kind": "headline",
+            "text": "HMRC failed to tell 8.5m taxpayers that hackers stole their data"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T10:12:07.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+          "publishedAt": "2026-12-22T08:35:26.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T10:12:07.000Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1f1wdut",
+      "track": "politics",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: China and EU criticise US move to restrict AI chip exports.",
+          "visual": {
+            "kind": "headline",
+            "text": "China and EU criticise US move to restrict AI chip exports"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T14:38:28.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+          "publishedAt": "2026-12-22T13:30:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T14:38:28.000Z",
+      "generatedAt": "2026-12-23T06:13:55.691Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -619,15 +680,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-22T14:33:22.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1lm1x0k",
+      "id": "politics-1owdhux",
       "track": "politics",
-      "title": "PM says smartphones for young children like giving them cigarettes",
+      "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -638,71 +699,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: PM says smartphones for young children like giving them cigarettes.",
+          "text": "The topic, in the outlets' own headline: Mahmood's immigration rules threaten future of science in UK, academics warn.",
           "visual": {
             "kind": "headline",
-            "text": "PM says smartphones for young children like giving them cigarettes"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Burnham: letting children have mobile phones is like giving them cigarettes",
-          "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
-          "publishedAt": "2026-12-22T12:21:49.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "PM says smartphones for young children like giving them cigarettes",
-          "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T11:33:04.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T12:21:49.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-mp2vz8",
-      "track": "politics",
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: HMRC failed to tell 8.5m taxpayers that hackers stole their data.",
-          "visual": {
-            "kind": "headline",
-            "text": "HMRC failed to tell 8.5m taxpayers that hackers stole their data"
+            "text": "Mahmood's immigration rules threaten future of science in UK, academics warn"
           }
         },
         {
@@ -728,28 +728,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T10:12:07.000Z"
+          "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+          "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T08:59:04.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-          "publishedAt": "2026-12-22T08:35:26.000Z"
+          "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+          "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+          "publishedAt": "2026-12-21T05:00:26.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T10:12:07.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "publishedAt": "2026-12-22T08:59:04.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-vm1yqz",
+      "id": "world-1794cae",
       "track": "world",
-      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+      "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -760,14 +760,81 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US Red Cross decries $25m sale of historic headquarters to Trump family org.",
+          "text": "The topic, in the outlets' own headline: DHS Secretary Mullin sets self-deportation deadline for Somali refugees.",
           "visual": {
             "kind": "headline",
-            "text": "US Red Cross decries $25m sale of historic headquarters to Trump family org"
+            "text": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, Al Jazeera, Fox News.",
+          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+          "publishedAt": "2026-12-23T04:54:18.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "publishedAt": "2026-12-23T00:55:17.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+          "publishedAt": "2026-12-22T20:48:42.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-23T04:54:18.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-1vifoai",
+      "track": "world",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire.",
+          "visual": {
+            "kind": "headline",
+            "text": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -789,101 +856,34 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T21:08:21.000Z"
+          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T03:54:52.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-          "publishedAt": "2026-12-22T18:34:17.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-          "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-          "publishedAt": "2026-12-22T18:07:16.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T21:08:21.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1ioxf3k",
-      "track": "world",
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Maradona doctors given prison terms of up to 10 years over his death.",
-          "visual": {
-            "kind": "headline",
-            "text": "Maradona doctors given prison terms of up to 10 years over his death"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC Sport, Al Jazeera, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T17:58:06.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Maradona doctors given prison terms of up to 10 years over his death",
-          "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-          "publishedAt": "2026-12-22T16:40:36.000Z"
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "publishedAt": "2026-12-23T00:18:25.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-          "publishedAt": "2026-12-22T15:57:53.000Z"
+          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "publishedAt": "2026-12-22T21:33:45.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T17:58:06.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-23T03:54:52.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "world-1q6evfv",
       "track": "world",
-      "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+      "title": "Are Hezbollah protests an existential fight?",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -894,14 +894,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Hezbollah's protests grow as Lebanon, Israel push disarmament.",
+          "text": "The topic, in the outlets' own headline: Are Hezbollah protests an existential fight?.",
           "visual": {
             "kind": "headline",
-            "text": "Hezbollah's protests grow as Lebanon, Israel push disarmament"
+            "text": "Are Hezbollah protests an existential fight?"
           }
         },
         {
-          "text": "3 outlets are covering it, including DW, BBC News, NPR.",
+          "text": "3 outlets are covering it, including Al Jazeera, DW, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -922,16 +922,16 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "Al Jazeera",
+          "title": "Are Hezbollah protests an existential fight?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+          "publishedAt": "2026-12-22T21:26:19.000Z"
+        },
+        {
           "outlet": "DW",
           "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
           "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
           "publishedAt": "2026-12-22T17:11:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T16:23:27.000Z"
         },
         {
           "outlet": "NPR",
@@ -941,16 +941,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T17:11:00.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "publishedAt": "2026-12-22T21:26:19.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-6oh413",
+      "id": "india-ioaoq1",
       "track": "india",
-      "title": "'Security Concern': Row Over Mehbooba Mufti's Outreach To Separatists' Families",
+      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Take Up 3 GST Amendment Bills, D",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -961,10 +961,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: 'Security Concern': Row Over Mehbooba Mufti's Outreach To Separatists' Families.",
+          "text": "The topic, in the outlets' own headline: Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Take Up 3 GST Amendment Bills, Delhi Laws Bill Today.",
           "visual": {
             "kind": "headline",
-            "text": "'Security Concern': Row Over Mehbooba Mufti's Outreach To Separatists' Families"
+            "text": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Take Up 3 GST Amendment Bills,"
           }
         },
         {
@@ -990,28 +990,28 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
-          "publishedAt": "2026-12-22T20:36:50.000Z"
+          "title": "Parliament Winter Session Day 3 LIVE updates: Both Houses begin proceedings, Question Hour under way in Lok Sabha",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+          "publishedAt": "2026-12-23T06:06:05.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "'Security Concern': Row Over Mehbooba Mufti's Outreach To Separatists' Families",
-          "url": "https://www.ndtv.com/india-news/security-concern-row-over-mehbooba-muftis-outreach-to-separatists-families-12501207#publisher=newsstand",
-          "publishedAt": "2026-12-22T18:25:43.000Z"
+          "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Take Up 3 GST Amendment Bills, Delhi Laws Bill Today",
+          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-gst-bills-corporate-laws-bill-lok-sabha-rajya-sabha-lok-sabha-to-take-up-3-gst-amendment-bills-delhi-laws-bill-today-12502115#publisher=newsstand",
+          "publishedAt": "2026-12-23T04:07:57.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T20:36:50.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-23T06:06:05.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
+      "estDurationSec": 30,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-fkpojb",
+      "id": "india-19fdltq",
       "track": "india",
-      "title": "Ladakh Police Seeks Tax Probe Into Sonam Wangchuk-Linked Firm's Donations",
+      "title": "After 16 yrs, CBI brings back fugitive from Philippines in Rs 239-crore NAFED scam",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1022,71 +1022,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Ladakh Police Seeks Tax Probe Into Sonam Wangchuk-Linked Firm's Donations.",
+          "text": "The topic, in the outlets' own headline: After 16 yrs, CBI brings back fugitive from Philippines in Rs 239-crore NAFED scam.",
           "visual": {
             "kind": "headline",
-            "text": "Ladakh Police Seeks Tax Probe Into Sonam Wangchuk-Linked Firm's Donations"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations",
-          "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
-          "publishedAt": "2026-12-22T20:27:02.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Ladakh Police Seeks Tax Probe Into Sonam Wangchuk-Linked Firm's Donations",
-          "url": "https://www.ndtv.com/india-news/ladakh-police-seeks-tax-probe-into-sonam-wangchuk-linked-firms-donations-12501291#publisher=newsstand",
-          "publishedAt": "2026-12-22T18:48:03.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T20:27:02.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-td0ymy",
-      "track": "india",
-      "title": "Development should not come at the expense of tribals’ rights: Kharge",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Development should not come at the expense of tribals’ rights: Kharge.",
-          "visual": {
-            "kind": "headline",
-            "text": "Development should not come at the expense of tribals’ rights: Kharge"
+            "text": "After 16 yrs, CBI brings back fugitive from Philippines in Rs 239-crore NAFED scam"
           }
         },
         {
@@ -1112,113 +1051,46 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Development should not come at the expense of tribals’ rights: Kharge",
-          "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
-          "publishedAt": "2026-12-22T19:32:11.000Z"
+          "title": "Australian national wanted in ₹239-crore bank fraud case extradited from Philippines: CBI",
+          "url": "https://www.thehindu.com/news/national/australian-national-wanted-in-239-crore-bank-fraud-case-extradited-from-philippines-cbi/article71847815.ece",
+          "publishedAt": "2026-12-23T05:50:24.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'PM will be forced to flee his own home': Rahul warns of tribal unrest, alleges Adivasi land grab",
-          "url": "https://timesofindia.indiatimes.com/india/pm-will-be-forced-to-flee-his-own-home-rahul-warns-of-tribal-unrest-alleges-adivasi-land-grab/articleshow/136958141.cms",
-          "publishedAt": "2026-12-22T17:04:35.000Z"
+          "title": "After 16 yrs, CBI brings back fugitive from Philippines in Rs 239-crore NAFED scam",
+          "url": "https://timesofindia.indiatimes.com/india/after-16-yrs-cbi-brings-back-fugitive-from-philippines-in-rs-239-crore-nafed-scam/articleshow/136969529.cms",
+          "publishedAt": "2026-12-23T04:41:58.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T19:32:11.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-23T05:50:24.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-1p3v7bs",
-      "track": "science",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "hook": "3 outlets on this science story",
+      "id": "india-1wzx41v",
+      "track": "india",
+      "title": "SP-Congress tie-up for UP polls: Ram Gopal Yadav says discussions still underway",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
-          "text": "Here's a science story worth a minute of your time.",
+          "text": "Here's a india story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: SpaceX makes historic double catch of Starship rocket.",
+          "text": "The topic, in the outlets' own headline: SP-Congress tie-up for UP polls: Ram Gopal Yadav says discussions still underway.",
           "visual": {
             "kind": "headline",
-            "text": "SpaceX makes historic double catch of Starship rocket"
+            "text": "SP-Congress tie-up for UP polls: Ram Gopal Yadav says discussions still underway"
           }
         },
         {
-          "text": "3 outlets are covering it, including TechCrunch, BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "SpaceX recovered Starship and its booster together for the first time",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-          "publishedAt": "2026-12-22T20:30:12.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "SpaceX makes historic double catch of Starship rocket",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T20:13:34.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Moment Space X launches and catches rocket booster from mid-air - video",
-          "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
-          "publishedAt": "2026-12-22T13:43:20.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T20:30:12.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-kr09zd",
-      "track": "science",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: At least 23 killed in second deadly mudslide in Peru.",
-          "visual": {
-            "kind": "headline",
-            "text": "At least 23 killed in second deadly mudslide in Peru"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, BBC News.",
+          "text": "2 outlets are covering it, including Times of India, NDTV.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1239,22 +1111,156 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-          "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-          "publishedAt": "2026-12-22T19:57:51.000Z"
+          "outlet": "Times of India",
+          "title": "SP-Congress tie-up for UP polls: Ram Gopal Yadav says discussions still underway",
+          "url": "https://timesofindia.indiatimes.com/india/sp-congress-tie-up-for-up-polls-ram-gopal-yadav-says-discussions-still-underway/articleshow/136970036.cms",
+          "publishedAt": "2026-12-23T05:37:58.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "At least 23 killed in second deadly mudslide in Peru",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T18:26:43.000Z"
+          "outlet": "NDTV",
+          "title": "Congress' UP Wishlist Of 90 Has Seats Where Samajwadi Party Also Named Candidates",
+          "url": "https://www.ndtv.com/india-news/congress-sp-seat-sharing-talks-congress-up-list-of-90-has-seats-where-samajwadi-party-also-named-candidates-12502169#publisher=newsstand",
+          "publishedAt": "2026-12-23T04:17:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-22T19:57:51.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "publishedAt": "2026-12-23T05:37:58.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1p3v7bs",
+      "track": "science",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "hook": "4 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: SpaceX makes historic double catch of Starship rocket.",
+          "visual": {
+            "kind": "headline",
+            "text": "SpaceX makes historic double catch of Starship rocket"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "SpaceX completes first full recovery of Starship rocket",
+          "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T01:19:18.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "SpaceX completes historic double-catch of orbital rocket",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+          "publishedAt": "2026-12-23T00:47:26.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
+          "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+          "publishedAt": "2026-12-22T23:26:03.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "publishedAt": "2026-12-22T20:30:12.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-23T01:19:18.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
       "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-75sw2j",
+      "track": "science",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module.",
+          "visual": {
+            "kind": "headline",
+            "text": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Ars Technica, NASA.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "publishedAt": "2026-12-22T23:14:44.000Z"
+        },
+        {
+          "outlet": "NASA",
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "publishedAt": "2026-12-22T21:57:06.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T23:14:44.000Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -1314,7 +1320,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-21T21:05:16.000Z",
-      "generatedAt": "2026-12-22T21:33:35.911Z",
+      "generatedAt": "2026-12-23T06:13:55.692Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
