@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T06:20:40.061Z",
+  "generatedAt": "2026-12-24T15:46:42.521Z",
   "mode": "live",
   "shorts": [
     {
       "id": "technology-19rhiwg",
       "track": "technology",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
       "hook": "5 outlets on this technology story",
       "segments": [
         {
@@ -16,14 +16,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Musk's SpaceX says it restricted Starlink in Ukraine over drone use.",
+          "text": "The topic, in the outlets' own headline: SpaceX says it slowed Starlink in Ukraine over unauthorised drone use.",
           "visual": {
             "kind": "headline",
-            "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+            "text": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use"
           }
         },
         {
-          "text": "5 outlets are covering it, including The Guardian, Al Jazeera, BBC News.",
+          "text": "5 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "5",
@@ -44,22 +44,22 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "Al Jazeera",
+          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "publishedAt": "2026-12-24T14:36:36.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T12:52:12.000Z"
+        },
+        {
           "outlet": "The Guardian",
           "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
           "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
           "publishedAt": "2026-12-24T05:02:56.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-          "publishedAt": "2026-12-24T02:10:17.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T23:54:02.000Z"
         },
         {
           "outlet": "The Verge",
@@ -75,331 +75,20 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T05:02:56.000Z",
-      "generatedAt": "2026-12-24T06:20:40.059Z",
+      "publishedAt": "2026-12-24T14:36:36.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-rwdx17",
+      "id": "technology-1f1wdut",
       "track": "technology",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "hook": "4 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Inside Anthropic, AI agents run the show and humans try to catch up.",
-          "visual": {
-            "kind": "headline",
-            "text": "Inside Anthropic, AI agents run the show and humans try to catch up"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including TechCrunch, The Verge, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-          "publishedAt": "2026-12-23T18:51:10.000Z"
-        },
-        {
-          "outlet": "The Verge",
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "publishedAt": "2026-12-23T16:24:01.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T12:36:17.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-          "publishedAt": "2026-12-23T10:03:28.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-23T18:51:10.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-det6qe",
-      "track": "technology",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Tesla delivers its first Cybercab to a private customer.",
-          "visual": {
-            "kind": "headline",
-            "text": "Tesla delivers its first Cybercab to a private customer"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Verge, TechCrunch.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-          "publishedAt": "2026-12-23T21:15:48.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "Tesla delivers its first Cybercab to a private customer",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-          "publishedAt": "2026-12-23T19:27:01.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-23T21:15:48.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1i6ux77",
-      "track": "sports",
-      "title": "West Brom 'great escape' hero Hoult dies aged 54",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: West Brom 'great escape' hero Hoult dies aged 54.",
-          "visual": {
-            "kind": "headline",
-            "text": "West Brom 'great escape' hero Hoult dies aged 54"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-          "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-          "publishedAt": "2026-12-23T23:26:01.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "West Brom 'great escape' hero Hoult dies aged 54",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T21:14:42.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-23T23:26:01.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1r7lbij",
-      "track": "sports",
-      "title": "Van Gerwen through but seeds tumble at Ally Pally",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Van Gerwen through but seeds tumble at Ally Pally.",
-          "visual": {
-            "kind": "headline",
-            "text": "Van Gerwen through but seeds tumble at Ally Pally"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
-          "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
-          "publishedAt": "2026-12-23T23:14:57.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Van Gerwen through but seeds tumble at Ally Pally",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T21:57:25.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-23T23:14:57.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1gva1wj",
-      "track": "sports",
-      "title": "Are female athletes being left behind in battle for brand power?",
-      "hook": "1 outlet on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Are female athletes being left behind in battle for brand power?.",
-          "visual": {
-            "kind": "headline",
-            "text": "Are female athletes being left behind in battle for brand power?"
-          }
-        },
-        {
-          "text": "It's being reported by BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Are female athletes being left behind in battle for brand power?",
-          "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T06:15:01.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T06:15:01.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1f1wdut",
-      "track": "finance",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "hook": "4 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
@@ -413,7 +102,7 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including Fox News, The Guardian, BBC News.",
+          "text": "4 outlets are covering it, including NPR, Fox News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -433,6 +122,12 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+          "publishedAt": "2026-12-24T09:46:32.000Z"
+        },
         {
           "outlet": "Fox News",
           "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
@@ -450,25 +145,275 @@
           "title": "Why new US chip controls will be all but impossible to enforce",
           "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-23T09:57:01.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-          "publishedAt": "2026-12-22T13:19:50.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-23T19:30:36.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
+      "publishedAt": "2026-12-24T09:46:32.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-12fl3ie",
+      "id": "technology-ods0tz",
+      "track": "technology",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "hook": "4 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Sale of Meta smart glasses banned in Netherlands.",
+          "visual": {
+            "kind": "headline",
+            "text": "Sale of Meta smart glasses banned in Netherlands"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including The Guardian, TechCrunch, The Verge.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "publishedAt": "2026-12-24T14:01:14.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "publishedAt": "2026-12-24T13:45:26.000Z"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "publishedAt": "2026-12-24T12:34:55.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T12:32:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T14:01:14.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-14vidu7",
+      "track": "sports",
+      "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: LeBron James sells stake in youth league, retains Nike ‘lifetime’ status.",
+          "visual": {
+            "kind": "headline",
+            "text": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including ESPN, Al Jazeera.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "ESPN",
+          "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+          "url": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
+          "publishedAt": "2026-12-24T15:32:28.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+          "publishedAt": "2026-12-24T11:27:19.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T15:32:28.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-5cjuuf",
+      "track": "sports",
+      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: How England might reshuffle with Tribe 'in isolation' after illness.",
+          "visual": {
+            "kind": "headline",
+            "text": "How England might reshuffle with Tribe 'in isolation' after illness"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+          "publishedAt": "2026-12-24T13:48:25.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "How England might reshuffle with Tribe 'in isolation' after illness",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T13:26:21.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T13:48:25.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-15yvfhb",
+      "track": "sports",
+      "title": "Barry to remain with England as Ipswich move off",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Barry to remain with England as Ipswich move off.",
+          "visual": {
+            "kind": "headline",
+            "text": "Barry to remain with England as Ipswich move off"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Barry to remain with England as Ipswich move off",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T12:59:24.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+          "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+          "publishedAt": "2026-12-24T11:51:43.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T12:59:24.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-12pbgnw",
       "track": "finance",
-      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "title": "US and China agree to extend trade truce by six months",
       "hook": "3 outlets on this finance story",
       "segments": [
         {
@@ -479,14 +424,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails.",
+          "text": "The topic, in the outlets' own headline: US and China agree to extend trade truce by six months.",
           "visual": {
             "kind": "headline",
-            "text": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrai"
+            "text": "US and China agree to extend trade truce by six months"
           }
         },
         {
-          "text": "3 outlets are covering it, including MarketWatch, TechCrunch, The Guardian.",
+          "text": "3 outlets are covering it, including BBC News, NPR, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -507,28 +452,28 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "MarketWatch",
-          "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-          "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-24T02:52:00.000Z"
+          "outlet": "BBC News",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T14:25:11.000Z"
         },
         {
-          "outlet": "TechCrunch",
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "publishedAt": "2026-12-23T22:19:38.000Z"
+          "outlet": "NPR",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "publishedAt": "2026-12-24T06:33:05.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-          "publishedAt": "2026-12-22T18:30:10.000Z"
+          "title": "US and China agree to extend trade truce for another six months",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "publishedAt": "2026-12-23T22:48:12.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T02:52:00.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 30,
+      "publishedAt": "2026-12-24T14:25:11.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -594,36 +539,36 @@
       ],
       "location": null,
       "publishedAt": "2026-12-23T19:39:58.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-c6jqxb",
-      "track": "politics",
-      "title": "Democrats plan to fight Red Cross building sale",
-      "hook": "3 outlets on this politics story",
+      "id": "finance-123gnj",
+      "track": "finance",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Democrats plan to fight Red Cross building sale.",
+          "text": "The topic, in the outlets' own headline: Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover.",
           "visual": {
             "kind": "headline",
-            "text": "Democrats plan to fight Red Cross building sale"
+            "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover"
           }
         },
         {
-          "text": "3 outlets are covering it, including NPR, Al Jazeera, BBC News.",
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -641,33 +586,149 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NPR",
-          "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
-          "publishedAt": "2026-12-23T23:36:02.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-          "publishedAt": "2026-12-23T21:54:24.000Z"
-        },
-        {
           "outlet": "BBC News",
-          "title": "Inside Trump's $25m deal to buy American Red Cross building",
-          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T23:17:10.000Z"
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T15:28:06.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+          "publishedAt": "2026-12-24T13:33:50.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-23T23:36:02.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-24T15:28:06.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1yr72d7",
+      "id": "politics-h3zopf",
+      "track": "politics",
+      "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+          "publishedAt": "2026-12-24T11:00:05.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+          "publishedAt": "2026-12-23T23:36:02.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T11:00:05.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-esx3uw",
+      "track": "politics",
+      "title": "Nigel Farage to be given taxpayer-funded armed security",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Nigel Farage to be given taxpayer-funded armed security.",
+          "visual": {
+            "kind": "headline",
+            "text": "Nigel Farage to be given taxpayer-funded armed security"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Nigel Farage to be given taxpayer-funded armed security",
+          "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+          "publishedAt": "2026-12-24T12:02:41.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Farage to receive state-funded armed security after increase in threats",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T16:53:24.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T12:02:41.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1aile3c",
       "track": "politics",
       "title": "Farage taxes not being investigated by HMRC, Reform UK says",
       "hook": "2 outlets on this politics story",
@@ -687,7 +748,7 @@
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -707,91 +768,30 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+          "publishedAt": "2026-12-24T09:26:38.000Z"
+        },
         {
           "outlet": "BBC News",
           "title": "Farage taxes not being investigated by HMRC, Reform UK says",
           "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-24T01:50:32.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
-          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-          "publishedAt": "2026-12-23T20:00:41.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T01:50:32.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
+      "publishedAt": "2026-12-24T09:26:38.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-mp2vz8",
-      "track": "politics",
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: HMRC failed to tell 8.5m taxpayers that hackers stole their data.",
-          "visual": {
-            "kind": "headline",
-            "text": "HMRC failed to tell 8.5m taxpayers that hackers stole their data"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T10:12:07.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-          "publishedAt": "2026-12-22T08:35:26.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T10:12:07.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-10t4eft",
+      "id": "world-2q07v8",
       "track": "world",
-      "title": "US and China agree to extend trade truce by six months",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
       "hook": "5 outlets on this world story",
       "segments": [
         {
@@ -802,14 +802,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US and China agree to extend trade truce by six months.",
+          "text": "The topic, in the outlets' own headline: Kremlin dismisses calls to extend 48-hour Ukraine truce.",
           "visual": {
             "kind": "headline",
-            "text": "US and China agree to extend trade truce by six months"
+            "text": "Kremlin dismisses calls to extend 48-hour Ukraine truce"
           }
         },
         {
-          "text": "5 outlets are covering it, including BBC News, Al Jazeera, MarketWatch.",
+          "text": "5 outlets are covering it, including NPR, The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "5",
@@ -830,47 +830,47 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "publishedAt": "2026-12-24T14:40:34.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "publishedAt": "2026-12-24T14:06:53.000Z"
+        },
+        {
           "outlet": "BBC News",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T04:50:47.000Z"
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T13:27:00.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "US and China extend trade truce by 6 months, Trump administration says",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "publishedAt": "2026-12-24T00:30:20.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-23T22:03:00.000Z"
+          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+          "publishedAt": "2026-12-24T10:34:32.000Z"
         },
         {
           "outlet": "DW",
-          "title": "Can the US and China preserve their brittle truce in 2027?",
-          "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-23T12:09:00.000Z"
-        },
-        {
-          "outlet": "Ars Technica",
-          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-          "publishedAt": "2026-12-22T17:20:26.000Z"
+          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-23T13:17:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T04:50:47.000Z",
-      "generatedAt": "2026-12-24T06:20:40.060Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-24T14:40:34.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-2q07v8",
+      "id": "world-1okfh0b",
       "track": "world",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "title": "Suicide attack kills several at funeral in Pakistan",
       "hook": "4 outlets on this world story",
       "segments": [
         {
@@ -881,14 +881,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Could Russia-Ukraine Christmas truce lead to a longer ceasefire?.",
+          "text": "The topic, in the outlets' own headline: Suicide attack kills several at funeral in Pakistan.",
           "visual": {
             "kind": "headline",
-            "text": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
+            "text": "Suicide attack kills several at funeral in Pakistan"
           }
         },
         {
-          "text": "4 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
+          "text": "4 outlets are covering it, including BBC News, Times of India, NPR.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -909,42 +909,42 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "publishedAt": "2026-12-24T05:45:04.000Z"
-        },
-        {
           "outlet": "BBC News",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T05:21:40.000Z"
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T15:31:12.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-          "publishedAt": "2026-12-23T17:21:09.000Z"
+          "outlet": "Times of India",
+          "title": "Evening news wrap: PM Modi takes swipe at Rahul over 'gaddar' remark; 27 killed in Pakistan 'suicide attack' & more",
+          "url": "https://timesofindia.indiatimes.com/india/evening-news-wrap-pm-modi-takes-swipe-at-rahul-over-gaddar-remark-27-killed-in-pakistan-suicide-attack-more/articleshow/137016064.cms",
+          "publishedAt": "2026-12-24T13:00:34.000Z"
         },
         {
-          "outlet": "DW",
-          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-23T13:17:00.000Z"
+          "outlet": "NPR",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "publishedAt": "2026-12-24T11:13:06.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Suicide attack kills several at funeral in Pakistan",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+          "publishedAt": "2026-12-24T08:46:50.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T05:45:04.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-24T15:31:12.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-kr09zd",
+      "id": "world-c9oi7q",
       "track": "world",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "hook": "3 outlets on this world story",
+      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -954,14 +954,75 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Dozens killed in second deadly mudslide in Peru in a week.",
+          "text": "The topic, in the outlets' own headline: DR Congo: Fighting threatens efforts to contain Ebola.",
           "visual": {
             "kind": "headline",
-            "text": "Dozens killed in second deadly mudslide in Peru in a week"
+            "text": "DR Congo: Fighting threatens efforts to contain Ebola"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "text": "2 outlets are covering it, including Al Jazeera, DW.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+          "publishedAt": "2026-12-24T14:19:26.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+          "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-23T13:41:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T14:19:26.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-aj3hxv",
+      "track": "india",
+      "title": "Rahul calling everyone traitor out of frustration, says Amit Shah",
+      "hook": "3 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Rahul calling everyone traitor out of frustration, says Amit Shah.",
+          "visual": {
+            "kind": "headline",
+            "text": "Rahul calling everyone traitor out of frustration, says Amit Shah"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -982,157 +1043,102 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Peru landslide death toll jumps as rescue efforts continue",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T03:38:18.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-          "publishedAt": "2026-12-24T03:25:47.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "publishedAt": "2026-12-23T22:46:32.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T03:38:18.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-18u7hx5",
-      "track": "india",
-      "title": "'Colourable exercise of power': NC moves J&K HC against LG's nomination of 5 assembly memb",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 'Colourable exercise of power': NC moves J&K HC against LG's nomination of 5 assembly members.",
-          "visual": {
-            "kind": "headline",
-            "text": "'Colourable exercise of power': NC moves J&K HC against LG's nomination of 5 assembly me"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
           "outlet": "The Hindu",
-          "title": "NC moves HC against Lieutenant Governor’s nomination of five MLAs, calls it ‘colourable exercise of power’",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece",
-          "publishedAt": "2026-12-24T05:47:37.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "'Colourable exercise of power': NC moves J&K HC against LG's nomination of 5 assembly members",
-          "url": "https://timesofindia.indiatimes.com/india/colourable-exercise-of-power-nc-moves-jk-hc-against-lgs-nomination-of-5-assembly-members/articleshow/137003907.cms",
-          "publishedAt": "2026-12-24T05:28:42.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T05:47:37.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
-      "estDurationSec": 30,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1fpvs9j",
-      "track": "india",
-      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate 3 GST Amendment Bills",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate 3 GST Amendment Bills.",
-          "visual": {
-            "kind": "headline",
-            "text": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate 3 GST Amendment Bills"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha takes up Question Hour amid Opposition protest, sloganeering",
-          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-          "publishedAt": "2026-12-24T05:47:31.000Z"
+          "title": "Rahul calling everyone traitor out of frustration, says Amit Shah",
+          "url": "https://www.thehindu.com/news/national/rahul-calling-everyone-traitor-out-of-frustration-says-amit-shah/article71853402.ece",
+          "publishedAt": "2026-12-24T15:36:52.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate 3 GST Amendment Bills",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-2026-lok-sabha-rajya-sabha-banking-reforms-bill-gst-bills-nirmala-sitharaman-rahul-gandhi-adjourn-early-on-chri-12506803#publisher=newsstand",
-          "publishedAt": "2026-12-24T04:10:53.000Z"
+          "title": "Rahul Gandhi vs Akhilesh Yadav On 'Gaddar': Why Congress-Samajwadi Pact May Still Hold",
+          "url": "https://www.ndtv.com/india-news/rahul-gandhi-vs-akhilesh-yadav-on-gaddar-why-congress-samajwadi-pact-may-still-hold-12509379#publisher=newsstand",
+          "publishedAt": "2026-12-24T14:37:45.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'You might end up all alone': Amit Shah's warning to Rahul Gandhi over branding allies 'traitors'",
+          "url": "https://timesofindia.indiatimes.com/india/you-might-end-up-all-alone-amit-shahs-warning-to-rahul-gandhi-over-branding-allies-traitors/articleshow/137016094.cms",
+          "publishedAt": "2026-12-24T13:50:58.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T05:47:31.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
+      "publishedAt": "2026-12-24T15:36:52.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1695cf8",
+      "id": "india-1n3pdug",
       "track": "india",
-      "title": "35 flights cancelled, over 60 trains delayed as dense fog engulfs north India - top develo",
+      "title": "Akhilesh Yadav's Cryptic \"Villain\" Remark Amid Rahul Gandhi's \"Gaddar\" Jibes",
+      "hook": "3 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Akhilesh Yadav's Cryptic \"Villain\" Remark Amid Rahul Gandhi's \"Gaddar\" Jibes.",
+          "visual": {
+            "kind": "headline",
+            "text": "Akhilesh Yadav's Cryptic \"Villain\" Remark Amid Rahul Gandhi's \"Gaddar\" Jibes"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including NDTV, Times of India, The Indian Express.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "Akhilesh Yadav's Cryptic \"Villain\" Remark Amid Rahul Gandhi's \"Gaddar\" Jibes",
+          "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-cryptic-villain-remark-amid-rahul-gandhis-gaddar-jibes-12509563#publisher=newsstand",
+          "publishedAt": "2026-12-24T14:57:34.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'Circumstances are greatest villains': Akhilesh's message after Rahul Gandhi stands by 'gaddar' remark",
+          "url": "https://timesofindia.indiatimes.com/india/circumstances-are-greatest-villains-akhileshs-message-after-rahul-gandhi-stands-by-gaddar-remark/articleshow/137017622.cms",
+          "publishedAt": "2026-12-24T13:58:17.000Z"
+        },
+        {
+          "outlet": "The Indian Express",
+          "title": "‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark",
+          "url": "https://indianexpress.com/article/india/rahul-gandhi-gaddar-remark-akhilesh-yadav-war-of-words-priyanka-gandhi-india-bloc-11019948/",
+          "publishedAt": "2026-12-24T13:24:49.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T14:57:34.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-15okzgi",
+      "track": "india",
+      "title": "2 Indian seafarers missing after oil tanker struck by projectile off Oman coast",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1143,10 +1149,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: 35 flights cancelled, over 60 trains delayed as dense fog engulfs north India - top developments.",
+          "text": "The topic, in the outlets' own headline: 2 Indian seafarers missing after oil tanker struck by projectile off Oman coast.",
           "visual": {
             "kind": "headline",
-            "text": "35 flights cancelled, over 60 trains delayed as dense fog engulfs north India - top deve"
+            "text": "2 Indian seafarers missing after oil tanker struck by projectile off Oman coast"
           }
         },
         {
@@ -1172,21 +1178,82 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Dense fog blankets Delhi, orange alert issued; flight operations disrupted, office goers struggle",
-          "url": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece",
-          "publishedAt": "2026-12-24T04:12:17.000Z"
+          "title": "2 Indian seafarers missing after oil tanker struck by projectile off Oman coast",
+          "url": "https://www.thehindu.com/news/national/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast/article71853757.ece",
+          "publishedAt": "2026-12-24T15:17:16.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "35 flights cancelled, over 60 trains delayed as dense fog engulfs north India - top developments",
-          "url": "https://timesofindia.indiatimes.com/india/dense-fog-over-north-india-imd-issues-red-alert-several-flights-disrupted-airlines-issue-advisories-flights-cancelled-trains-delayed/articleshow/137000624.cms",
-          "publishedAt": "2026-12-24T02:29:40.000Z"
+          "title": "Oil tanker hit by projectile off Oman coast; 2 Indian seafarers missing; MEA condemns attack",
+          "url": "https://timesofindia.indiatimes.com/india/oil-tanker-hit-by-projectile-off-oman-coast-2-indian-seafarers-missing-mea-condemns-attack/articleshow/137016832.cms",
+          "publishedAt": "2026-12-24T13:30:33.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T04:12:17.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
-      "estDurationSec": 30,
+      "publishedAt": "2026-12-24T15:17:16.000Z",
+      "generatedAt": "2026-12-24T15:46:42.520Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1f9v7yn",
+      "track": "science",
+      "title": "Christmas supermoon shines in festive skies",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Christmas supermoon shines in festive skies.",
+          "visual": {
+            "kind": "headline",
+            "text": "Christmas supermoon shines in festive skies"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Stunning supermoon lights up Christmas Eve sky",
+          "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
+          "publishedAt": "2026-12-24T13:51:01.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Christmas supermoon shines in festive skies",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T11:39:33.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T13:51:01.000Z",
+      "generatedAt": "2026-12-24T15:46:42.521Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -1239,9 +1306,9 @@
         },
         {
           "outlet": "The Guardian",
-          "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
-          "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
-          "publishedAt": "2026-12-22T23:26:03.000Z"
+          "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+          "publishedAt": "2026-12-22T21:31:11.000Z"
         },
         {
           "outlet": "TechCrunch",
@@ -1252,15 +1319,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-23T01:19:18.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
+      "generatedAt": "2026-12-24T15:46:42.521Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-17oy6ur",
+      "id": "science-1vn0wq9",
       "track": "science",
-      "title": "Mistletoe claims world record for its super-sized genome",
+      "title": "Severe weather threatens busy US holiday travel",
       "hook": "2 outlets on this science story",
       "segments": [
         {
@@ -1271,14 +1338,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Mistletoe claims world record for its super-sized genome.",
+          "text": "The topic, in the outlets' own headline: Severe weather threatens busy US holiday travel.",
           "visual": {
             "kind": "headline",
-            "text": "Mistletoe claims world record for its super-sized genome"
+            "text": "Severe weather threatens busy US holiday travel"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including BBC News, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1298,84 +1365,23 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Mistletoe claims world record for largest genome ever assembled",
-          "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-          "publishedAt": "2026-12-23T13:20:10.000Z"
-        },
         {
           "outlet": "BBC News",
-          "title": "Mistletoe claims world record for its super-sized genome",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T06:00:05.000Z"
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T14:53:43.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Holiday travellers face delays as storms sweep across US",
+          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+          "publishedAt": "2026-12-24T09:59:33.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-23T13:20:10.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
+      "publishedAt": "2026-12-24T14:53:43.000Z",
+      "generatedAt": "2026-12-24T15:46:42.521Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-75sw2j",
-      "track": "science",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module.",
-          "visual": {
-            "kind": "headline",
-            "text": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Ars Technica, NASA.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-          "publishedAt": "2026-12-22T23:14:44.000Z"
-        },
-        {
-          "outlet": "NASA",
-          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-          "publishedAt": "2026-12-22T21:57:06.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-22T23:14:44.000Z",
-      "generatedAt": "2026-12-24T06:20:40.061Z",
-      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     }
