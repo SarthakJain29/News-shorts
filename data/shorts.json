@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:31:38.786Z",
+  "generatedAt": "2026-12-25T15:49:51.932Z",
   "mode": "live",
   "shorts": [
     {
@@ -70,8 +70,75 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T16:40:54.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
+      "generatedAt": "2026-12-25T15:49:51.929Z",
       "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-11rjow",
+      "track": "technology",
+      "title": "China warns of global economic chaos over US chip law",
+      "hook": "3 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: China warns of global economic chaos over US chip law.",
+          "visual": {
+            "kind": "headline",
+            "text": "China warns of global economic chaos over US chip law"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, NPR, Ars Technica.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T14:01:20.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+          "publishedAt": "2026-12-24T09:46:32.000Z"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "publishedAt": "2026-12-23T17:22:03.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "generatedAt": "2026-12-25T15:49:51.929Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -79,7 +146,7 @@
       "id": "technology-19rhiwg",
       "track": "technology",
       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "hook": "4 outlets on this technology story",
+      "hook": "3 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -96,10 +163,10 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including BBC News, The Guardian, The Verge.",
+          "text": "3 outlets are covering it, including BBC News, The Guardian, Ars Technica.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -129,12 +196,6 @@
           "publishedAt": "2026-12-24T05:02:56.000Z"
         },
         {
-          "outlet": "The Verge",
-          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-          "publishedAt": "2026-12-23T21:40:44.000Z"
-        },
-        {
           "outlet": "Ars Technica",
           "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
           "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
@@ -143,36 +204,36 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T12:52:12.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
+      "generatedAt": "2026-12-25T15:49:51.929Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-mjt0bh",
-      "track": "technology",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "hook": "3 outlets on this technology story",
+      "id": "sports-el1wx8",
+      "track": "sports",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "hook": "2 outlets on this sports story",
       "segments": [
         {
-          "text": "Here's a technology story worth a minute of your time.",
+          "text": "Here's a sports story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US AI regulations, from principles to (a lack of) actions.",
+          "text": "The topic, in the outlets' own headline: Tribe out of tour after Christmas Eve eye surgery.",
           "visual": {
             "kind": "headline",
-            "text": "US AI regulations, from principles to (a lack of) actions"
+            "text": "Tribe out of tour after Christmas Eve eye surgery"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Guardian, TechCrunch, Ars Technica.",
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -191,27 +252,82 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-          "publishedAt": "2026-12-24T18:55:21.000Z"
+          "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+          "publishedAt": "2026-12-25T10:04:01.000Z"
         },
         {
-          "outlet": "TechCrunch",
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "publishedAt": "2026-12-23T22:19:38.000Z"
-        },
-        {
-          "outlet": "Ars Technica",
-          "title": "US AI regulations, from principles to (a lack of) actions",
-          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-          "publishedAt": "2026-12-23T16:01:07.000Z"
+          "outlet": "BBC Sport",
+          "title": "Tribe out of tour after Christmas Eve eye surgery",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T09:43:10.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T18:55:21.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-25T10:04:01.000Z",
+      "generatedAt": "2026-12-25T15:49:51.929Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-17ohfmz",
+      "track": "sports",
+      "title": "BBC Sport's big cricket quiz of the year",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: BBC Sport's big cricket quiz of the year.",
+          "visual": {
+            "kind": "headline",
+            "text": "BBC Sport's big cricket quiz of the year"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "BBC Sport's big cricket quiz of the year",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T08:25:35.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "The big sports quiz of the year: 26 questions about 26 sports in 2026",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/big-sports-quiz-year-2026-world-cups-winter-olympics-tournaments",
+          "publishedAt": "2026-12-24T08:00:57.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-25T08:25:35.000Z",
+      "generatedAt": "2026-12-25T15:49:51.929Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -219,7 +335,7 @@
       "id": "sports-1kj5hqc",
       "track": "sports",
       "title": "Paul knocked out before farcical KSI confrontation",
-      "hook": "3 outlets on this sports story",
+      "hook": "2 outlets on this sports story",
       "segments": [
         {
           "text": "Here's a sports story worth a minute of your time.",
@@ -236,10 +352,10 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC Sport, The Guardian.",
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -256,12 +372,6 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-          "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-          "publishedAt": "2026-12-25T05:55:39.000Z"
-        },
         {
           "outlet": "BBC Sport",
           "title": "Paul knocked out before farcical KSI confrontation",
@@ -276,265 +386,9 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T05:55:39.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1s322cg",
-      "track": "sports",
-      "title": "Draper won't make injury comeback in Australia",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Draper won't make injury comeback in Australia.",
-          "visual": {
-            "kind": "headline",
-            "text": "Draper won't make injury comeback in Australia"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
-          "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
-          "publishedAt": "2026-12-24T20:45:53.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Draper won't make injury comeback in Australia",
-          "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T18:41:07.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T20:45:53.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
+      "publishedAt": "2026-12-24T23:52:31.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-5cjuuf",
-      "track": "sports",
-      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: How England might reshuffle with Tribe 'in isolation' after illness.",
-          "visual": {
-            "kind": "headline",
-            "text": "How England might reshuffle with Tribe 'in isolation' after illness"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
-          "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
-          "publishedAt": "2026-12-24T13:48:25.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "How England might reshuffle with Tribe 'in isolation' after illness",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T13:26:21.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T13:48:25.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-fo38vm",
-      "track": "finance",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "hook": "3 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: In defense of OpenAI’s anti-capitalist poet AI agents.",
-          "visual": {
-            "kind": "headline",
-            "text": "In defense of OpenAI’s anti-capitalist poet AI agents"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Al Jazeera, TechCrunch, MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-          "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-          "publishedAt": "2026-12-25T04:58:44.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "publishedAt": "2026-12-24T22:32:42.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-24T21:03:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T04:58:44.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-12pbgnw",
-      "track": "finance",
-      "title": "US and China agree to extend trade truce by six months",
-      "hook": "3 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: US and China agree to extend trade truce by six months.",
-          "visual": {
-            "kind": "headline",
-            "text": "US and China agree to extend trade truce by six months"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, NPR, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T14:25:11.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "U.S. and China agree to extend their trade truce for 6 months",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-          "publishedAt": "2026-12-24T06:33:05.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "US and China agree to extend trade truce for another six months",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-          "publishedAt": "2026-12-23T22:48:12.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T14:25:11.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -594,33 +448,33 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T15:28:06.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-h3zopf",
-      "track": "politics",
-      "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-      "hook": "2 outlets on this politics story",
+      "id": "finance-fo38vm",
+      "track": "finance",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?.",
+          "text": "The topic, in the outlets' own headline: In defense of OpenAI’s anti-capitalist poet AI agents.",
           "visual": {
             "kind": "headline",
-            "text": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?"
+            "text": "In defense of OpenAI’s anti-capitalist poet AI agents"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, NPR.",
+          "text": "2 outlets are covering it, including TechCrunch, MarketWatch.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -641,83 +495,83 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-          "publishedAt": "2026-12-24T16:49:27.000Z"
+          "outlet": "TechCrunch",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "publishedAt": "2026-12-24T22:32:42.000Z"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-24T21:03:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-1htfugk",
+      "track": "finance",
+      "title": "US and China agree to extend trade truce by six months",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: US and China agree to extend trade truce by six months.",
+          "visual": {
+            "kind": "headline",
+            "text": "US and China agree to extend trade truce by six months"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T14:25:11.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
-          "publishedAt": "2026-12-23T23:36:02.000Z"
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "publishedAt": "2026-12-24T06:33:05.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T16:49:27.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-esx3uw",
-      "track": "politics",
-      "title": "Nigel Farage to be given taxpayer-funded armed security",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Nigel Farage to be given taxpayer-funded armed security.",
-          "visual": {
-            "kind": "headline",
-            "text": "Nigel Farage to be given taxpayer-funded armed security"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Nigel Farage to be given taxpayer-funded armed security",
-          "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
-          "publishedAt": "2026-12-24T12:02:41.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Farage to receive state-funded armed security after increase in threats",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T16:53:24.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T12:02:41.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-24T14:25:11.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -777,15 +631,131 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T09:26:38.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
       "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1mv2rzd",
+      "track": "politics",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: China reportedly considering rare earth export ban after US curbs on AI chips.",
+          "visual": {
+            "kind": "headline",
+            "text": "China reportedly considering rare earth export ban after US curbs on AI chips"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Fox News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
+          "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
+          "publishedAt": "2026-12-23T19:30:36.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "publishedAt": "2026-12-23T17:14:53.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-23T19:30:36.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-km9ldd",
+      "track": "politics",
+      "title": "Meet the 2028 holiday powerbrokers",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Meet the 2028 holiday powerbrokers.",
+          "visual": {
+            "kind": "headline",
+            "text": "Meet the 2028 holiday powerbrokers"
+          }
+        },
+        {
+          "text": "It's being reported by Politico.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Politico",
+          "title": "Meet the 2028 holiday powerbrokers",
+          "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
+          "publishedAt": "2026-12-25T14:00:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
+      "estDurationSec": 23,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "world-2q07v8",
       "track": "world",
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
       "hook": "5 outlets on this world story",
       "segments": [
         {
@@ -796,14 +766,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump welcomes Russia-Ukraine Christmas ceasefire.",
+          "text": "The topic, in the outlets' own headline: Could Russia-Ukraine Christmas truce lead to a longer ceasefire?.",
           "visual": {
             "kind": "headline",
-            "text": "Trump welcomes Russia-Ukraine Christmas ceasefire"
+            "text": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
           }
         },
         {
-          "text": "5 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "text": "5 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "5",
@@ -824,16 +794,16 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T05:56:40.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Russia says ceasefire holding as both sides report thousands of violations",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+          "publishedAt": "2026-12-25T13:23:27.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-          "publishedAt": "2026-12-25T03:58:01.000Z"
+          "outlet": "BBC News",
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T13:03:48.000Z"
         },
         {
           "outlet": "The Guardian",
@@ -855,96 +825,17 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T05:56:40.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-roeydw",
-      "track": "world",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "hook": "5 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: China and EU criticise US move to restrict AI chip exports.",
-          "visual": {
-            "kind": "headline",
-            "text": "China and EU criticise US move to restrict AI chip exports"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including Al Jazeera, NPR, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-          "publishedAt": "2026-12-25T04:52:42.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-          "publishedAt": "2026-12-24T09:46:32.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
-          "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
-          "publishedAt": "2026-12-23T19:30:36.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "publishedAt": "2026-12-23T17:14:53.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Why new US chip controls will be all but impossible to enforce",
-          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T09:57:01.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T04:52:42.000Z",
-      "generatedAt": "2026-12-25T06:31:38.785Z",
+      "publishedAt": "2026-12-25T13:23:27.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-jkooaq",
+      "id": "world-1tgrvn9",
       "track": "world",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "hook": "2 outlets on this world story",
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "hook": "3 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -954,75 +845,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: DR Congo floods kill at least 115 in Kinshasa.",
+          "text": "The topic, in the outlets' own headline: Pope Leo XIV calls for peace around the world at Christmas mass.",
           "visual": {
             "kind": "headline",
-            "text": "DR Congo floods kill at least 115 in Kinshasa"
+            "text": "Pope Leo XIV calls for peace around the world at Christmas mass"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-          "publishedAt": "2026-12-25T03:45:37.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "DR Congo floods kill at least 115 in Kinshasa",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T23:14:26.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T03:45:37.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-txudvx",
-      "track": "india",
-      "title": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai.",
-          "visual": {
-            "kind": "headline",
-            "text": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Times of India, The Hindu, NDTV.",
+          "text": "3 outlets are covering it, including The Guardian, Al Jazeera, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -1043,36 +873,103 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Times of India",
-          "title": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
-          "url": "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms",
-          "publishedAt": "2026-12-25T06:18:48.000Z"
+          "outlet": "The Guardian",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "publishedAt": "2026-12-25T14:57:53.000Z"
         },
         {
-          "outlet": "The Hindu",
-          "title": "Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai",
-          "url": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece",
-          "publishedAt": "2026-12-25T05:43:38.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+          "publishedAt": "2026-12-25T14:29:32.000Z"
         },
         {
-          "outlet": "NDTV",
-          "title": "CBI Brings Back Key Mahadev Betting Case Accused Anil Agrawal From Dubai",
-          "url": "https://www.ndtv.com/india-news/cbi-brings-back-key-mahadev-betting-case-accused-anil-agrawal-from-dubai-12511048#publisher=newsstand",
-          "publishedAt": "2026-12-25T05:21:53.000Z"
+          "outlet": "NPR",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "publishedAt": "2026-12-25T12:21:37.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T06:18:48.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
+      "publishedAt": "2026-12-25T14:57:53.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-rh2or3",
+      "track": "world",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Trump set to sign bill seeking AI chip curbs on China: What we know.",
+          "visual": {
+            "kind": "headline",
+            "text": "Trump set to sign bill seeking AI chip curbs on China: What we know"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including NPR, Al Jazeera, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "publishedAt": "2026-12-25T10:56:42.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+          "publishedAt": "2026-12-25T08:54:51.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "publishedAt": "2026-12-25T00:33:24.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-25T10:56:42.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1dkpinh",
+      "id": "india-1su6aua",
       "track": "india",
-      "title": "Fresh snowfall in Kashmir hits Srinagar airport operations",
-      "hook": "3 outlets on this india story",
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "hook": "4 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -1082,17 +979,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Fresh snowfall in Kashmir hits Srinagar airport operations.",
+          "text": "The topic, in the outlets' own headline: Bangladesh braces for possible return of ex-PM Sheikh Hasina.",
           "visual": {
             "kind": "headline",
-            "text": "Fresh snowfall in Kashmir hits Srinagar airport operations"
+            "text": "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
           }
         },
         {
-          "text": "3 outlets are covering it, including NDTV, The Hindu, Times of India.",
+          "text": "4 outlets are covering it, including DW, Times of India, Al Jazeera.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -1110,35 +1007,41 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "Video: All Flights Cancelled At Srinagar Airport Amid Heavy Snowfall",
-          "url": "https://www.ndtv.com/india-news/video-all-flights-cancelled-at-srinagar-airport-amid-heavy-snowfall-12511144#publisher=newsstand",
-          "publishedAt": "2026-12-25T06:05:40.000Z"
-        },
-        {
-          "outlet": "The Hindu",
-          "title": "Fresh snowfall in Kashmir hits Srinagar airport operations",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/fresh-snowfall-in-kashmir-hits-srinagar-airport-operations/article71855733.ece",
-          "publishedAt": "2026-12-25T06:03:53.000Z"
+          "outlet": "DW",
+          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-25T13:34:00.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "All flights at Srinagar airport cancelled due to heavy snowfall",
-          "url": "https://timesofindia.indiatimes.com/india/all-flights-at-srinagar-airport-cancelled-due-to-heavy-snowfall/articleshow/137033300.cms",
-          "publishedAt": "2026-12-25T05:30:39.000Z"
+          "title": "Evening news wrap: Hasina's return plan puts Bangladesh on edge; Akhilesh busts speculation over rift with Rahul & more",
+          "url": "https://timesofindia.indiatimes.com/india/evening-news-wrap-hasinas-return-plan-puts-bangladesh-on-edge-akhilesh-busts-speculation-over-rift-with-rahul-more/articleshow/137039128.cms",
+          "publishedAt": "2026-12-25T11:31:15.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+          "publishedAt": "2026-12-25T10:48:41.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T00:22:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T06:05:40.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-25T13:34:00.000Z",
+      "generatedAt": "2026-12-25T15:49:51.930Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-jd4wy2",
+      "id": "india-qkjmfk",
       "track": "india",
-      "title": "PM Modi Pays Tributes To Atal Bihari Vajpayee On His Birth Anniversary",
+      "title": "Explosion At Illegal Coal Mine In Meghalaya, Rescue Teams Called In",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1149,14 +1052,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: PM Modi Pays Tributes To Atal Bihari Vajpayee On His Birth Anniversary.",
+          "text": "The topic, in the outlets' own headline: Explosion At Illegal Coal Mine In Meghalaya, Rescue Teams Called In.",
           "visual": {
             "kind": "headline",
-            "text": "PM Modi Pays Tributes To Atal Bihari Vajpayee On His Birth Anniversary"
+            "text": "Explosion At Illegal Coal Mine In Meghalaya, Rescue Teams Called In"
           }
         },
         {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1177,22 +1080,83 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "President, PM In Attendance, Maithili Thakur Pays Musical Tribute To Atal Bihari Vajpayee",
-          "url": "https://www.ndtv.com/india-news/president-pm-in-attendance-maithili-thakur-pays-musical-tribute-to-atal-bihari-vajpayee-12511113#publisher=newsstand",
-          "publishedAt": "2026-12-25T05:45:17.000Z"
+          "outlet": "The Hindu",
+          "title": "Five Assam workers killed in explosion at illegal Meghalaya coal mine",
+          "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+          "publishedAt": "2026-12-25T15:13:31.000Z"
         },
         {
-          "outlet": "Times of India",
-          "title": "'Took democracy to new heights': PM Modi pays tribute to Atal Bihari Vajpayee on birth anniversary",
-          "url": "https://timesofindia.indiatimes.com/india/took-democracy-to-new-heights-pm-modi-pays-tribute-to-atal-bihari-vajpayee-on-birth-anniversary/articleshow/137031279.cms",
-          "publishedAt": "2026-12-25T02:49:21.000Z"
+          "outlet": "NDTV",
+          "title": "Explosion At Illegal Coal Mine In Meghalaya, Rescue Teams Called In",
+          "url": "https://www.ndtv.com/india-news/explosion-at-illegal-coal-mine-in-meghalaya-rescue-teams-called-in-12512417#publisher=newsstand",
+          "publishedAt": "2026-12-25T13:20:34.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T05:45:17.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-25T15:13:31.000Z",
+      "generatedAt": "2026-12-25T15:49:51.931Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1r4bwn8",
+      "track": "india",
+      "title": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach.",
+          "visual": {
+            "kind": "headline",
+            "text": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
+          "publishedAt": "2026-12-25T15:12:18.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "Day After Coimbatore Techie Beheading, Accused Boyfriend Arrested In Goa",
+          "url": "https://www.ndtv.com/india-news/boyfriend-accused-of-beheading-coimbatore-techie-arrested-in-goa-12512657#publisher=newsstand",
+          "publishedAt": "2026-12-25T14:31:03.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-25T15:12:18.000Z",
+      "generatedAt": "2026-12-25T15:49:51.932Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -1239,81 +1203,20 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T01:21:15.000Z"
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T13:26:26.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-          "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-          "publishedAt": "2026-12-24T20:24:59.000Z"
+          "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+          "publishedAt": "2026-12-25T12:38:55.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T01:21:15.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1f9v7yn",
-      "track": "science",
-      "title": "Christmas supermoon shines in festive skies",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Christmas supermoon shines in festive skies.",
-          "visual": {
-            "kind": "headline",
-            "text": "Christmas supermoon shines in festive skies"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Stunning supermoon lights up Christmas Eve sky",
-          "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
-          "publishedAt": "2026-12-24T13:51:01.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Christmas supermoon shines in festive skies",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T11:39:33.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T13:51:01.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
+      "publishedAt": "2026-12-25T13:26:26.000Z",
+      "generatedAt": "2026-12-25T15:49:51.932Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -1374,8 +1277,69 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T05:00:44.000Z",
-      "generatedAt": "2026-12-25T06:31:38.786Z",
+      "generatedAt": "2026-12-25T15:49:51.932Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1bzxvir",
+      "track": "science",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: SpaceX recovered Starship and its booster together for the first time.",
+          "visual": {
+            "kind": "headline",
+            "text": "SpaceX recovered Starship and its booster together for the first time"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
+          "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+          "publishedAt": "2026-12-22T23:26:03.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "publishedAt": "2026-12-22T20:30:12.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-22T23:26:03.000Z",
+      "generatedAt": "2026-12-25T15:49:51.932Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     }
