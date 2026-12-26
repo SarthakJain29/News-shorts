@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T14:59:06.961Z",
+  "generatedAt": "2026-12-26T20:12:17.208Z",
   "mode": "live",
   "shorts": [
     {
       "id": "technology-1u9y1if",
       "track": "technology",
       "title": "Sale of Meta smart glasses banned in Netherlands",
-      "hook": "4 outlets on this technology story",
+      "hook": "3 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -23,10 +23,10 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including Al Jazeera, BBC News, TechCrunch.",
+          "text": "3 outlets are covering it, including BBC News, TechCrunch, The Verge.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -43,12 +43,6 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-          "publishedAt": "2026-12-26T08:46:41.000Z"
-        },
         {
           "outlet": "BBC News",
           "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -69,9 +63,70 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T08:46:41.000Z",
-      "generatedAt": "2026-12-26T14:59:06.960Z",
+      "publishedAt": "2026-12-24T16:40:54.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-1t3739b",
+      "track": "technology",
+      "title": "Why tech made us feel insane this year",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Why tech made us feel insane this year.",
+          "visual": {
+            "kind": "headline",
+            "text": "Why tech made us feel insane this year"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "The year the big tech backlash got real",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+          "publishedAt": "2026-12-26T16:00:26.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Why tech made us feel insane this year",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "publishedAt": "2026-12-24T16:01:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T16:00:26.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -131,33 +186,33 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T08:00:16.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-184w90m",
-      "track": "technology",
-      "title": "China warns of global economic chaos over US chip law",
-      "hook": "2 outlets on this technology story",
+      "id": "sports-1vlwrlk",
+      "track": "sports",
+      "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+      "hook": "2 outlets on this sports story",
       "segments": [
         {
-          "text": "Here's a technology story worth a minute of your time.",
+          "text": "Here's a sports story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: China warns of global economic chaos over US chip law.",
+          "text": "The topic, in the outlets' own headline: Everton fans pile misery on Moyes as Sadiki ensures Sunderland win.",
           "visual": {
             "kind": "headline",
-            "text": "China warns of global economic chaos over US chip law"
+            "text": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, Ars Technica.",
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -178,156 +233,83 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T14:01:20.000Z"
-        },
-        {
-          "outlet": "Ars Technica",
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-          "publishedAt": "2026-12-23T17:22:03.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T14:01:20.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1kj5hqc",
-      "track": "sports",
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "hook": "3 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Paul knocked out before farcical KSI confrontation.",
-          "visual": {
-            "kind": "headline",
-            "text": "Paul knocked out before farcical KSI confrontation"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including The Guardian, ESPN, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
-          "publishedAt": "2026-12-26T04:34:41.000Z"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Jake Paul tested his limits in boxing, now he's going back to his YouTube roots",
-          "url": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
-          "publishedAt": "2026-12-25T22:57:58.000Z"
-        },
-        {
           "outlet": "BBC Sport",
-          "title": "Paul knocked out before farcical KSI confrontation",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T23:52:31.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T04:34:41.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-12wqtzd",
-      "track": "sports",
-      "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-      "hook": "3 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Bronny defends LeBron, bests dad in NBA's first father-son duel.",
-          "visual": {
-            "kind": "headline",
-            "text": "Bronny defends LeBron, bests dad in NBA's first father-son duel"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC Sport, ESPN, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-          "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T08:53:15.000Z"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-          "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-          "publishedAt": "2026-12-26T07:27:48.000Z"
+          "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T19:22:15.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "‘Tonight, he won’: LeBron and Bronny James become first father and son to face off in NBA",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
-          "publishedAt": "2026-12-26T01:58:23.000Z"
+          "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+          "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+          "publishedAt": "2026-12-26T17:11:51.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T08:53:15.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T19:22:15.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-rvksqd",
+      "track": "sports",
+      "title": "Lulamba becomes joint-youngest King George winner",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Lulamba becomes joint-youngest King George winner.",
+          "visual": {
+            "kind": "headline",
+            "text": "Lulamba becomes joint-youngest King George winner"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+          "publishedAt": "2026-12-26T16:50:57.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Lulamba becomes joint-youngest King George winner",
+          "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T15:59:30.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T16:50:57.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -387,7 +369,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T11:13:24.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -395,7 +377,7 @@
     {
       "id": "finance-1vs42oo",
       "track": "finance",
-      "title": "Boxing Day sales off to steady start, early data suggests",
+      "title": "Boxing Day sales footfall down 11% year on year",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -406,10 +388,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Boxing Day sales off to steady start, early data suggests.",
+          "text": "The topic, in the outlets' own headline: Boxing Day sales footfall down 11% year on year.",
           "visual": {
             "kind": "headline",
-            "text": "Boxing Day sales off to steady start, early data suggests"
+            "text": "Boxing Day sales footfall down 11% year on year"
           }
         },
         {
@@ -435,9 +417,9 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Boxing Day sales off to steady start, early data suggests",
+          "title": "Boxing Day sales footfall down 11% year on year",
           "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T13:45:48.000Z"
+          "publishedAt": "2026-12-26T18:08:04.000Z"
         },
         {
           "outlet": "The Guardian",
@@ -447,69 +429,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T13:45:48.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-vmao08",
-      "track": "finance",
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Unlicensed betting sponsors to be banned from Premier League.",
-          "visual": {
-            "kind": "headline",
-            "text": "Unlicensed betting sponsors to be banned from Premier League"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-          "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-          "publishedAt": "2026-12-26T09:00:17.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Unlicensed betting sponsors to be banned from Premier League",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T06:07:10.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T09:00:17.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T18:08:04.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -570,33 +491,33 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T15:28:06.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-rh2or3",
-      "track": "politics",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "hook": "2 outlets on this politics story",
+      "id": "finance-1htfugk",
+      "track": "finance",
+      "title": "US and China agree to extend trade truce by six months",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump says he will approve crackdown on Chinese access to advanced AI chips.",
+          "text": "The topic, in the outlets' own headline: US and China agree to extend trade truce by six months.",
           "visual": {
             "kind": "headline",
-            "text": "Trump says he will approve crackdown on Chinese access to advanced AI chips"
+            "text": "US and China agree to extend trade truce by six months"
           }
         },
         {
-          "text": "2 outlets are covering it, including NPR, The Guardian.",
+          "text": "2 outlets are covering it, including BBC News, NPR.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -616,91 +537,30 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T14:25:11.000Z"
+        },
         {
           "outlet": "NPR",
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "publishedAt": "2026-12-25T10:56:42.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-          "publishedAt": "2026-12-25T00:33:24.000Z"
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "publishedAt": "2026-12-24T06:33:05.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T10:56:42.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-24T14:25:11.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1mv2rzd",
+      "id": "politics-1sx95iq",
       "track": "politics",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: China reportedly considering rare earth export ban after US curbs on AI chips.",
-          "visual": {
-            "kind": "headline",
-            "text": "China reportedly considering rare earth export ban after US curbs on AI chips"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Fox News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
-          "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
-          "publishedAt": "2026-12-23T19:30:36.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "publishedAt": "2026-12-23T17:14:53.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-23T19:30:36.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1epvzma",
-      "track": "politics",
-      "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court",
+      "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
       "hook": "1 outlet on this politics story",
       "segments": [
         {
@@ -711,10 +571,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns.",
+          "text": "The topic, in the outlets' own headline: Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation.",
           "visual": {
             "kind": "headline",
-            "text": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Cou"
+            "text": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation"
           }
         },
         {
@@ -740,168 +600,205 @@
       "sources": [
         {
           "outlet": "Fox News",
-          "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
-          "url": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
-          "publishedAt": "2026-12-26T13:00:05.000Z"
+          "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+          "url": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+          "publishedAt": "2026-12-26T19:36:39.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T13:00:05.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T19:36:39.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1lcve60",
+      "track": "politics",
+      "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to pro",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings.",
+          "visual": {
+            "kind": "headline",
+            "text": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to p"
+          }
+        },
+        {
+          "text": "It's being reported by Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
+          "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
+          "publishedAt": "2026-12-26T19:00:07.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T19:00:07.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1jpkzpy",
+      "track": "politics",
+      "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Trump's intel chief backs feds' plan to ensure New York City subway safety.",
+          "visual": {
+            "kind": "headline",
+            "text": "Trump's intel chief backs feds' plan to ensure New York City subway safety"
+          }
+        },
+        {
+          "text": "It's being reported by Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+          "url": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+          "publishedAt": "2026-12-26T17:44:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T17:44:10.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-rh2or3",
+      "track": "world",
+      "title": "Can the US block China’s access to AI chips?",
+      "hook": "4 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Can the US block China’s access to AI chips?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Can the US block China’s access to AI chips?"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Can the US block China’s access to AI chips?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+          "publishedAt": "2026-12-26T19:04:00.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T14:01:20.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "publishedAt": "2026-12-25T10:56:42.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "publishedAt": "2026-12-25T00:33:24.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T19:04:00.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "world-2lfqn6",
       "track": "world",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "hook": "4 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Chad says 56 soldiers killed in Boko Haram attack.",
-          "visual": {
-            "kind": "headline",
-            "text": "Chad says 56 soldiers killed in Boko Haram attack"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including NPR, Al Jazeera, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "publishedAt": "2026-12-26T11:32:03.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-          "publishedAt": "2026-12-26T09:08:28.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T08:34:20.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "publishedAt": "2026-12-26T07:15:27.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T11:32:03.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-193f9pe",
-      "track": "world",
-      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "hook": "4 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Bangladesh braces for possible return of ex-PM Sheikh Hasina.",
-          "visual": {
-            "kind": "headline",
-            "text": "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including Al Jazeera, The Indian Express, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-          "publishedAt": "2026-12-26T10:25:09.000Z"
-        },
-        {
-          "outlet": "The Indian Express",
-          "title": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28, says her party",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
-          "publishedAt": "2026-12-25T14:42:19.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-25T13:34:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T00:22:28.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T10:25:09.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1jefwk4",
-      "track": "world",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -912,14 +809,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Russia hits Kyiv with missiles after Christmas truce ends.",
+          "text": "The topic, in the outlets' own headline: Boko Haram attack kills dozens of Chadian soldiers.",
           "visual": {
             "kind": "headline",
-            "text": "Russia hits Kyiv with missiles after Christmas truce ends"
+            "text": "Boko Haram attack kills dozens of Chadian soldiers"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Guardian, BBC News, NPR.",
+          "text": "3 outlets are covering it, including BBC News, NPR, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -940,35 +837,102 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "publishedAt": "2026-12-26T14:39:23.000Z"
-        },
-        {
           "outlet": "BBC News",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T13:05:14.000Z"
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T15:19:58.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-          "publishedAt": "2026-12-26T09:09:57.000Z"
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "publishedAt": "2026-12-26T11:32:03.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "publishedAt": "2026-12-26T07:15:27.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T14:39:23.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T15:19:58.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-q9g5n8",
+      "id": "world-193f9pe",
+      "track": "world",
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Bangladesh braces for possible return of ex-PM Sheikh Hasina.",
+          "visual": {
+            "kind": "headline",
+            "text": "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, DW, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+          "publishedAt": "2026-12-26T15:13:38.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-25T13:34:00.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T00:22:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T15:13:38.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-679fzj",
       "track": "india",
-      "title": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy",
+      "title": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -979,14 +943,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy.",
+          "text": "The topic, in the outlets' own headline: Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls.",
           "visual": {
             "kind": "headline",
-            "text": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy"
+            "text": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1007,29 +971,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy",
-          "url": "https://www.thehindu.com/news/national/telangana/insulting-rahul-gandhi-tantamounts-to-insulting-ambedkar-and-people-jagga-reddy/article71858800.ece",
-          "publishedAt": "2026-12-26T14:33:25.000Z"
+          "outlet": "NDTV",
+          "title": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls",
+          "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
+          "publishedAt": "2026-12-26T18:51:37.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'He may soon throw stones in Parliament': Ravneet Bittu targets Rahul over 'traitor' remark",
-          "url": "https://timesofindia.indiatimes.com/india/he-may-soon-throw-stones-in-parliament-ravneet-bittu-targets-rahul-over-traitor-remark/articleshow/137057360.cms",
-          "publishedAt": "2026-12-26T08:54:15.000Z"
+          "title": "'Impact travels far & wide': PM Modi hails BJP-SAD victory in Chandigarh civic polls, alliance wins 18 of 35 wards",
+          "url": "https://timesofindia.indiatimes.com/india/thank-you-chandigarh-pm-modi-reacts-to-bjp-sad-alliances-civic-poll-win/articleshow/137061920.cms",
+          "publishedAt": "2026-12-26T12:43:19.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T14:33:25.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T18:51:37.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-14bmli7",
+      "id": "india-1crxh9h",
       "track": "india",
-      "title": "CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide",
+      "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1040,14 +1004,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide.",
+          "text": "The topic, in the outlets' own headline: Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls.",
           "visual": {
             "kind": "headline",
-            "text": "CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide"
+            "text": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1068,29 +1032,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "CBI conducts searches at 13 locations in alleged corruption case involving Punjab CM’s aide",
-          "url": "https://www.thehindu.com/news/national/punjab/cbi-conducts-searches-at-13-locations-in-alleged-corruption-case-involving-punjab-cms-aide/article71859264.ece",
-          "publishedAt": "2026-12-26T14:22:05.000Z"
+          "outlet": "NDTV",
+          "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
+          "url": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
+          "publishedAt": "2026-12-26T18:27:10.000Z"
         },
         {
-          "outlet": "NDTV",
-          "title": "CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide",
-          "url": "https://www.ndtv.com/india-news/cbi-searches-13-premises-in-corruption-case-involving-bhagwant-mann-aide-12515187#publisher=newsstand",
-          "publishedAt": "2026-12-26T13:08:24.000Z"
+          "outlet": "Times of India",
+          "title": "‘UP poll discussions moving in right direction’: Congress-SP seat-sharing clarity expected next week",
+          "url": "https://timesofindia.indiatimes.com/india/up-poll-discussions-moving-in-right-direction-congress-sp-seat-sharing-clarity-expected-next-week/articleshow/137059642.cms",
+          "publishedAt": "2026-12-26T10:51:52.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T14:22:05.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T18:27:10.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-qhdebm",
+      "id": "india-l5npif",
       "track": "india",
-      "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+      "title": "Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1101,14 +1065,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora.",
+          "text": "The topic, in the outlets' own headline: Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case.",
           "visual": {
             "kind": "headline",
-            "text": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora"
+            "text": "Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case"
           }
         },
         {
-          "text": "2 outlets are covering it, including Times of India, The Indian Express.",
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1129,22 +1093,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Times of India",
-          "title": "Avalanches, boulder strike kill nine across J&K, Ladakh; 25 rescued, several missing",
-          "url": "https://timesofindia.indiatimes.com/india/avalanches-boulder-strike-kill-nine-across-jk-ladakh-25-rescued-several-missing/articleshow/137060780.cms",
-          "publishedAt": "2026-12-26T14:13:54.000Z"
+          "outlet": "NDTV",
+          "title": "Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case",
+          "url": "https://www.ndtv.com/india-news/assam-stf-arrests-key-suspect-in-kolkata-over-rs-2-500-crore-cross-border-cyber-fraud-syndicate-12516290#publisher=newsstand",
+          "publishedAt": "2026-12-26T18:25:23.000Z"
         },
         {
-          "outlet": "The Indian Express",
-          "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-          "url": "https://indianexpress.com/article/india/at-least-3-killed-one-missing-after-avalanche-in-jammu-and-kashmirs-bandipora-11021583/",
-          "publishedAt": "2026-12-26T05:49:52.000Z"
+          "outlet": "Times of India",
+          "title": "Assam STF arrests alleged mastermind of Pakistan-linked cyber fraud network in Kolkata",
+          "url": "https://timesofindia.indiatimes.com/india/assam-stf-arrests-alleged-mastermind-of-pakistan-linked-cyber-fraud-network-in-kolkata/articleshow/137058548.cms",
+          "publishedAt": "2026-12-26T09:36:08.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T14:13:54.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-26T18:25:23.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -1191,9 +1155,9 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "title": "US storm continues to disrupt holiday travel",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T21:15:05.000Z"
+          "publishedAt": "2026-12-26T15:12:08.000Z"
         },
         {
           "outlet": "DW",
@@ -1203,9 +1167,70 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T21:15:05.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "publishedAt": "2026-12-26T15:12:08.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
       "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-pn6ncg",
+      "track": "science",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Study finds AI chatbots abandon safe medical advice when users push back.",
+          "visual": {
+            "kind": "headline",
+            "text": "Study finds AI chatbots abandon safe medical advice when users push back"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including TechCrunch, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "publishedAt": "2026-12-26T18:25:12.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+          "publishedAt": "2026-12-24T19:00:31.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -1265,63 +1290,8 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T05:00:44.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "generatedAt": "2026-12-26T20:12:17.208Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-8jj219",
-      "track": "science",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: APOD: 2026 December 26 – Starry Night by Jean-François Millet.",
-          "visual": {
-            "kind": "headline",
-            "text": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
-          }
-        },
-        {
-          "text": "It's being reported by NASA.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NASA",
-          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-          "publishedAt": "2026-12-26T05:05:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T05:05:00.000Z",
-      "generatedAt": "2026-12-26T14:59:06.961Z",
-      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     }
