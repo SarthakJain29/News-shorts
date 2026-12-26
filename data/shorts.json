@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:09:48.817Z",
+  "generatedAt": "2026-12-26T14:59:06.961Z",
   "mode": "live",
   "shorts": [
     {
@@ -23,7 +23,7 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including BBC News, The Guardian, TechCrunch.",
+          "text": "4 outlets are covering it, including Al Jazeera, BBC News, TechCrunch.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -44,16 +44,16 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "Al Jazeera",
+          "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+          "publishedAt": "2026-12-26T08:46:41.000Z"
+        },
+        {
           "outlet": "BBC News",
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-24T16:40:54.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-          "publishedAt": "2026-12-24T14:01:14.000Z"
         },
         {
           "outlet": "TechCrunch",
@@ -69,17 +69,17 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T16:40:54.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
+      "publishedAt": "2026-12-26T08:46:41.000Z",
+      "generatedAt": "2026-12-26T14:59:06.960Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-mjt0bh",
+      "id": "technology-18p0qbl",
       "track": "technology",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "hook": "3 outlets on this technology story",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "hook": "2 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -89,17 +89,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US AI regulations, from principles to (a lack of) actions.",
+          "text": "The topic, in the outlets' own headline: 2026 was the year AI pace-quitting became a thing.",
           "visual": {
             "kind": "headline",
-            "text": "US AI regulations, from principles to (a lack of) actions"
+            "text": "2026 was the year AI pace-quitting became a thing"
           }
         },
         {
-          "text": "3 outlets are covering it, including Times of India, TechCrunch, Ars Technica.",
+          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -117,36 +117,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Times of India",
-          "title": "It’s time to regulate AI to ensure safety: IT minister Ashwini Vaishnaw",
-          "url": "https://timesofindia.indiatimes.com/india/its-time-to-regulate-ai-to-ensure-safety-it-minister-ashwini-vaishnaw/articleshow/137050974.cms",
-          "publishedAt": "2026-12-26T00:37:30.000Z"
+          "outlet": "The Guardian",
+          "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "publishedAt": "2026-12-26T08:00:16.000Z"
         },
         {
           "outlet": "TechCrunch",
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-          "publishedAt": "2026-12-23T22:19:38.000Z"
-        },
-        {
-          "outlet": "Ars Technica",
-          "title": "US AI regulations, from principles to (a lack of) actions",
-          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-          "publishedAt": "2026-12-23T16:01:07.000Z"
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "publishedAt": "2026-12-25T23:25:29.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T00:37:30.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-26T08:00:16.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-11rjow",
+      "id": "technology-184w90m",
       "track": "technology",
       "title": "China warns of global economic chaos over US chip law",
-      "hook": "3 outlets on this technology story",
+      "hook": "2 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -163,10 +157,10 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, NPR, Ars Technica.",
+          "text": "2 outlets are covering it, including BBC News, Ars Technica.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -190,12 +184,6 @@
           "publishedAt": "2026-12-25T14:01:20.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-          "publishedAt": "2026-12-24T09:46:32.000Z"
-        },
-        {
           "outlet": "Ars Technica",
           "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
           "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
@@ -204,16 +192,16 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T14:01:20.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
-      "estDurationSec": 28,
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-el1wx8",
+      "id": "sports-1kj5hqc",
       "track": "sports",
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "hook": "2 outlets on this sports story",
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "hook": "3 outlets on this sports story",
       "segments": [
         {
           "text": "Here's a sports story worth a minute of your time.",
@@ -223,17 +211,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Tribe out of tour after Christmas Eve eye surgery.",
+          "text": "The topic, in the outlets' own headline: Paul knocked out before farcical KSI confrontation.",
           "visual": {
             "kind": "headline",
-            "text": "Tribe out of tour after Christmas Eve eye surgery"
+            "text": "Paul knocked out before farcical KSI confrontation"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "text": "3 outlets are covering it, including The Guardian, ESPN, BBC Sport.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -252,28 +240,101 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
-          "publishedAt": "2026-12-25T10:04:01.000Z"
+          "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+          "publishedAt": "2026-12-26T04:34:41.000Z"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Jake Paul tested his limits in boxing, now he's going back to his YouTube roots",
+          "url": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
+          "publishedAt": "2026-12-25T22:57:58.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Tribe out of tour after Christmas Eve eye surgery",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T09:43:10.000Z"
+          "title": "Paul knocked out before farcical KSI confrontation",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T23:52:31.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T10:04:01.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-26T04:34:41.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1kj5hqc",
+      "id": "sports-12wqtzd",
       "track": "sports",
-      "title": "Paul knocked out before farcical KSI confrontation",
+      "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+      "hook": "3 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Bronny defends LeBron, bests dad in NBA's first father-son duel.",
+          "visual": {
+            "kind": "headline",
+            "text": "Bronny defends LeBron, bests dad in NBA's first father-son duel"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC Sport, ESPN, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+          "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T08:53:15.000Z"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+          "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+          "publishedAt": "2026-12-26T07:27:48.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "‘Tonight, he won’: LeBron and Bronny James become first father and son to face off in NBA",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+          "publishedAt": "2026-12-26T01:58:23.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T08:53:15.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-xtbjsu",
+      "track": "sports",
+      "title": "South African sprinter Munyai dies aged 28",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -284,10 +345,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Paul knocked out before farcical KSI confrontation.",
+          "text": "The topic, in the outlets' own headline: South African sprinter Munyai dies aged 28.",
           "visual": {
             "kind": "headline",
-            "text": "Paul knocked out before farcical KSI confrontation"
+            "text": "South African sprinter Munyai dies aged 28"
           }
         },
         {
@@ -313,42 +374,103 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Paul knocked out before farcical KSI confrontation",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T23:52:31.000Z"
+          "title": "South African sprinter Munyai dies aged 28",
+          "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T11:13:24.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-          "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-          "publishedAt": "2026-12-24T23:25:20.000Z"
+          "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
+          "publishedAt": "2026-12-25T15:38:56.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T23:52:31.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
+      "publishedAt": "2026-12-26T11:13:24.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1s322cg",
-      "track": "sports",
-      "title": "Draper will not make injury comeback in Australia",
-      "hook": "2 outlets on this sports story",
+      "id": "finance-1vs42oo",
+      "track": "finance",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a sports story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Draper will not make injury comeback in Australia.",
+          "text": "The topic, in the outlets' own headline: Boxing Day sales off to steady start, early data suggests.",
           "visual": {
             "kind": "headline",
-            "text": "Draper will not make injury comeback in Australia"
+            "text": "Boxing Day sales off to steady start, early data suggests"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Boxing Day sales off to steady start, early data suggests",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T13:45:48.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+          "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+          "publishedAt": "2026-12-26T07:00:14.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T13:45:48.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-vmao08",
+      "track": "finance",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Unlicensed betting sponsors to be banned from Premier League.",
+          "visual": {
+            "kind": "headline",
+            "text": "Unlicensed betting sponsors to be banned from Premier League"
           }
         },
         {
@@ -374,87 +496,26 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
-          "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
-          "publishedAt": "2026-12-24T20:45:53.000Z"
+          "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+          "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+          "publishedAt": "2026-12-26T09:00:17.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Draper will not make injury comeback in Australia",
-          "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T18:41:07.000Z"
+          "title": "Unlicensed betting sponsors to be banned from Premier League",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T06:07:10.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T20:45:53.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1y4sg6r",
-      "track": "finance",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Anthropic's internal AI agents could cheat safety controls, report says.",
-          "visual": {
-            "kind": "headline",
-            "text": "Anthropic's internal AI agents could cheat safety controls, report says"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including MarketWatch, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-25T20:30:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T12:36:17.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T20:30:00.000Z",
-      "generatedAt": "2026-12-26T06:09:48.816Z",
+      "publishedAt": "2026-12-26T09:00:17.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-123gnj",
+      "id": "finance-uzu7sf",
       "track": "finance",
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "hook": "2 outlets on this finance story",
@@ -509,130 +570,8 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T15:28:06.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-fo38vm",
-      "track": "finance",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: In defense of OpenAI’s anti-capitalist poet AI agents.",
-          "visual": {
-            "kind": "headline",
-            "text": "In defense of OpenAI’s anti-capitalist poet AI agents"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including TechCrunch, MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "publishedAt": "2026-12-24T22:32:42.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-24T21:03:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-nw3hh4",
-      "track": "politics",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 2026 was the year AI pace-quitting became a thing.",
-          "visual": {
-            "kind": "headline",
-            "text": "2026 was the year AI pace-quitting became a thing"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including TechCrunch, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "publishedAt": "2026-12-25T23:25:29.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-          "publishedAt": "2026-12-25T17:30:01.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
-      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -692,15 +631,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T10:56:42.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1aile3c",
+      "id": "politics-1mv2rzd",
       "track": "politics",
-      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -711,14 +650,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Farage taxes not being investigated by HMRC, Reform UK says.",
+          "text": "The topic, in the outlets' own headline: China reportedly considering rare earth export ban after US curbs on AI chips.",
           "visual": {
             "kind": "headline",
-            "text": "Farage taxes not being investigated by HMRC, Reform UK says"
+            "text": "China reportedly considering rare earth export ban after US curbs on AI chips"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including Fox News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -739,29 +678,84 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
-          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-          "publishedAt": "2026-12-24T09:26:38.000Z"
+          "outlet": "Fox News",
+          "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
+          "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
+          "publishedAt": "2026-12-23T19:30:36.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-          "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T01:50:32.000Z"
+          "outlet": "The Guardian",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "publishedAt": "2026-12-23T17:14:53.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T09:26:38.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-23T19:30:36.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-2q07v8",
+      "id": "politics-1epvzma",
+      "track": "politics",
+      "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns.",
+          "visual": {
+            "kind": "headline",
+            "text": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Cou"
+          }
+        },
+        {
+          "text": "It's being reported by Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+          "url": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+          "publishedAt": "2026-12-26T13:00:05.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T13:00:05.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-2lfqn6",
       "track": "world",
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
       "hook": "4 outlets on this world story",
       "segments": [
         {
@@ -772,14 +766,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Kyiv attacked by missiles as Christmas ceasefire ends.",
+          "text": "The topic, in the outlets' own headline: Chad says 56 soldiers killed in Boko Haram attack.",
           "visual": {
             "kind": "headline",
-            "text": "Kyiv attacked by missiles as Christmas ceasefire ends"
+            "text": "Chad says 56 soldiers killed in Boko Haram attack"
           }
         },
         {
-          "text": "4 outlets are covering it, including The Guardian, Al Jazeera, NPR.",
+          "text": "4 outlets are covering it, including NPR, Al Jazeera, BBC News.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -800,33 +794,33 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "publishedAt": "2026-12-26T05:10:34.000Z"
+          "outlet": "NPR",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "publishedAt": "2026-12-26T11:32:03.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-          "publishedAt": "2026-12-26T03:26:31.000Z"
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "publishedAt": "2026-12-26T09:08:28.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "publishedAt": "2026-12-24T14:40:34.000Z"
+          "outlet": "BBC News",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T08:34:20.000Z"
         },
         {
-          "outlet": "DW",
-          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-23T13:17:00.000Z"
+          "outlet": "The Guardian",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "publishedAt": "2026-12-26T07:15:27.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T05:10:34.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "publishedAt": "2026-12-26T11:32:03.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -835,7 +829,7 @@
       "id": "world-193f9pe",
       "track": "world",
       "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "hook": "3 outlets on this world story",
+      "hook": "4 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -852,10 +846,10 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including Times of India, DW, BBC News.",
+          "text": "4 outlets are covering it, including Al Jazeera, The Indian Express, DW.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -873,10 +867,16 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Times of India",
-          "title": "Sheikh Hasina set to return on Dec 28, Bangladesh on high alert",
-          "url": "https://timesofindia.indiatimes.com/india/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050897.cms",
-          "publishedAt": "2026-12-25T23:01:51.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+          "publishedAt": "2026-12-26T10:25:09.000Z"
+        },
+        {
+          "outlet": "The Indian Express",
+          "title": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28, says her party",
+          "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
+          "publishedAt": "2026-12-25T14:42:19.000Z"
         },
         {
           "outlet": "DW",
@@ -892,16 +892,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T23:01:51.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "publishedAt": "2026-12-26T10:25:09.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-nxzg75",
+      "id": "world-1jefwk4",
       "track": "world",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -912,14 +912,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing.",
+          "text": "The topic, in the outlets' own headline: Russia hits Kyiv with missiles after Christmas truce ends.",
           "visual": {
             "kind": "headline",
-            "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
+            "text": "Russia hits Kyiv with missiles after Christmas truce ends"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
+          "text": "3 outlets are covering it, including The Guardian, BBC News, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -940,96 +940,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T16:09:00.000Z"
+          "outlet": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "publishedAt": "2026-12-26T14:39:23.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "publishedAt": "2026-12-25T14:57:53.000Z"
+          "outlet": "BBC News",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T13:05:14.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-          "publishedAt": "2026-12-25T12:21:37.000Z"
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "publishedAt": "2026-12-26T09:09:57.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T16:09:00.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-w0plnm",
-      "track": "india",
-      "title": "Woman, 5-Year-Old Son Among 3 Killed In J&K Avalanche, 1 Missing",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Woman, 5-Year-Old Son Among 3 Killed In J&K Avalanche, 1 Missing.",
-          "visual": {
-            "kind": "headline",
-            "text": "Woman, 5-Year-Old Son Among 3 Killed In J&K Avalanche, 1 Missing"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "At least three killed, seven-year-old girl missing after avalanche hits village in Jammu Kashmir’s Bandipora",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-killed-7-year-old-girl-missing-after-avalanche-hits-village-in-jammu-kashmirs-bandipora/article71858427.ece",
-          "publishedAt": "2026-12-26T05:57:21.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Woman, 5-Year-Old Son Among 3 Killed In J&K Avalanche, 1 Missing",
-          "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand",
-          "publishedAt": "2026-12-26T04:00:17.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T05:57:21.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "publishedAt": "2026-12-26T14:39:23.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-10qn50i",
+      "id": "india-q9g5n8",
       "track": "india",
-      "title": "Pak Family Lived In India For 12 Years With Fake Indian Passports, Arrested",
+      "title": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1040,10 +979,71 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Pak Family Lived In India For 12 Years With Fake Indian Passports, Arrested.",
+          "text": "The topic, in the outlets' own headline: Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy.",
           "visual": {
             "kind": "headline",
-            "text": "Pak Family Lived In India For 12 Years With Fake Indian Passports, Arrested"
+            "text": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy",
+          "url": "https://www.thehindu.com/news/national/telangana/insulting-rahul-gandhi-tantamounts-to-insulting-ambedkar-and-people-jagga-reddy/article71858800.ece",
+          "publishedAt": "2026-12-26T14:33:25.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'He may soon throw stones in Parliament': Ravneet Bittu targets Rahul over 'traitor' remark",
+          "url": "https://timesofindia.indiatimes.com/india/he-may-soon-throw-stones-in-parliament-ravneet-bittu-targets-rahul-over-traitor-remark/articleshow/137057360.cms",
+          "publishedAt": "2026-12-26T08:54:15.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T14:33:25.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-14bmli7",
+      "track": "india",
+      "title": "CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide.",
+          "visual": {
+            "kind": "headline",
+            "text": "CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide"
           }
         },
         {
@@ -1069,28 +1069,28 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police",
-          "url": "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece",
-          "publishedAt": "2026-12-26T05:56:08.000Z"
+          "title": "CBI conducts searches at 13 locations in alleged corruption case involving Punjab CM’s aide",
+          "url": "https://www.thehindu.com/news/national/punjab/cbi-conducts-searches-at-13-locations-in-alleged-corruption-case-involving-punjab-cms-aide/article71859264.ece",
+          "publishedAt": "2026-12-26T14:22:05.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "Pak Family Lived In India For 12 Years With Fake Indian Passports, Arrested",
-          "url": "https://www.ndtv.com/india-news/pakistani-man-3-sons-nabbed-at-delhi-airport-with-indian-passports-booked-for-fraud-12513798#publisher=newsstand",
-          "publishedAt": "2026-12-26T05:05:57.000Z"
+          "title": "CBI Searches 13 Premises In Corruption Case Involving Bhagwant Mann' Aide",
+          "url": "https://www.ndtv.com/india-news/cbi-searches-13-premises-in-corruption-case-involving-bhagwant-mann-aide-12515187#publisher=newsstand",
+          "publishedAt": "2026-12-26T13:08:24.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T05:56:08.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-26T14:22:05.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1q5r6hm",
+      "id": "india-qhdebm",
       "track": "india",
-      "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+      "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1101,14 +1101,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Eight Assam workers killed in explosion at illegal Meghalaya coal mine.",
+          "text": "The topic, in the outlets' own headline: At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora.",
           "visual": {
             "kind": "headline",
-            "text": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine"
+            "text": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora"
           }
         },
         {
-          "text": "2 outlets are covering it, including Times of India, The Hindu.",
+          "text": "2 outlets are covering it, including Times of India, The Indian Express.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1130,26 +1130,26 @@
       "sources": [
         {
           "outlet": "Times of India",
-          "title": "'Coal mafia over workers' lives': Rahul slams BJP over Meghalaya mine blast, demands arrests of mine owners",
-          "url": "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms",
-          "publishedAt": "2026-12-26T05:43:46.000Z"
+          "title": "Avalanches, boulder strike kill nine across J&K, Ladakh; 25 rescued, several missing",
+          "url": "https://timesofindia.indiatimes.com/india/avalanches-boulder-strike-kill-nine-across-jk-ladakh-25-rescued-several-missing/articleshow/137060780.cms",
+          "publishedAt": "2026-12-26T14:13:54.000Z"
         },
         {
-          "outlet": "The Hindu",
-          "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-          "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-          "publishedAt": "2026-12-26T01:57:24.000Z"
+          "outlet": "The Indian Express",
+          "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+          "url": "https://indianexpress.com/article/india/at-least-3-killed-one-missing-after-avalanche-in-jammu-and-kashmirs-bandipora-11021583/",
+          "publishedAt": "2026-12-26T05:49:52.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T05:43:46.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-26T14:13:54.000Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-18uaj60",
+      "id": "science-1s1bdgr",
       "track": "science",
       "title": "Storms spark US holiday travel chaos",
       "hook": "2 outlets on this science story",
@@ -1204,7 +1204,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T21:15:05.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
@@ -1265,7 +1265,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T05:00:44.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -1320,7 +1320,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T05:05:00.000Z",
-      "generatedAt": "2026-12-26T06:09:48.817Z",
+      "generatedAt": "2026-12-26T14:59:06.961Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
