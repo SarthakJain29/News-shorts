@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:12:17.208Z",
+  "generatedAt": "2026-12-27T05:58:02.793Z",
   "mode": "live",
   "shorts": [
     {
@@ -64,7 +64,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T16:40:54.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -125,7 +125,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T16:00:26.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -186,15 +186,82 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T08:00:16.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-ztqvjj",
+      "track": "sports",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "hook": "3 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Doku spares Donnarumma's blushes as Man City beat Newcastle.",
+          "visual": {
+            "kind": "headline",
+            "text": "Doku spares Donnarumma's blushes as Man City beat Newcastle"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+          "publishedAt": "2026-12-26T23:25:44.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T22:37:47.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+          "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+          "publishedAt": "2026-12-26T22:11:36.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-26T23:25:44.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "sports-1vlwrlk",
       "track": "sports",
-      "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -205,10 +272,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Everton fans pile misery on Moyes as Sadiki ensures Sunderland win.",
+          "text": "The topic, in the outlets' own headline: Sunderland win at Everton as pressure mounts on Moyes.",
           "visual": {
             "kind": "headline",
-            "text": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win"
+            "text": "Sunderland win at Everton as pressure mounts on Moyes"
           }
         },
         {
@@ -234,9 +301,9 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T19:22:15.000Z"
+          "title": "Sunderland win at Everton as pressure mounts on Moyes",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T22:37:09.000Z"
         },
         {
           "outlet": "The Guardian",
@@ -246,16 +313,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T19:22:15.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-26T22:37:09.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-rvksqd",
+      "id": "sports-1djmc9p",
       "track": "sports",
-      "title": "Lulamba becomes joint-youngest King George winner",
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -266,71 +333,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Lulamba becomes joint-youngest King George winner.",
+          "text": "The topic, in the outlets' own headline: Early Maddison strike gives Spurs narrow win over Bournemouth.",
           "visual": {
             "kind": "headline",
-            "text": "Lulamba becomes joint-youngest King George winner"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
-          "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
-          "publishedAt": "2026-12-26T16:50:57.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "Lulamba becomes joint-youngest King George winner",
-          "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T15:59:30.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T16:50:57.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-xtbjsu",
-      "track": "sports",
-      "title": "South African sprinter Munyai dies aged 28",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: South African sprinter Munyai dies aged 28.",
-          "visual": {
-            "kind": "headline",
-            "text": "South African sprinter Munyai dies aged 28"
+            "text": "Early Maddison strike gives Spurs narrow win over Bournemouth"
           }
         },
         {
@@ -356,81 +362,20 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "South African sprinter Munyai dies aged 28",
-          "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T11:13:24.000Z"
+          "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T22:37:25.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
-          "publishedAt": "2026-12-25T15:38:56.000Z"
+          "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+          "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+          "publishedAt": "2026-12-26T17:11:09.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T11:13:24.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1vs42oo",
-      "track": "finance",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Boxing Day sales footfall down 11% year on year.",
-          "visual": {
-            "kind": "headline",
-            "text": "Boxing Day sales footfall down 11% year on year"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T18:08:04.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-          "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-          "publishedAt": "2026-12-26T07:00:14.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T18:08:04.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "publishedAt": "2026-12-26T22:37:25.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -491,7 +436,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T15:28:06.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -552,33 +497,33 @@
       ],
       "location": null,
       "publishedAt": "2026-12-24T14:25:11.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1sx95iq",
-      "track": "politics",
-      "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
-      "hook": "1 outlet on this politics story",
+      "id": "finance-1a5q2jq",
+      "track": "finance",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for o",
+      "hook": "1 outlet on this finance story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation.",
+          "text": "The topic, in the outlets' own headline: ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement.",
           "visual": {
             "kind": "headline",
-            "text": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation"
+            "text": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for"
           }
         },
         {
-          "text": "It's being reported by Fox News.",
+          "text": "It's being reported by MarketWatch.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -599,78 +544,23 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Fox News",
-          "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
-          "url": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
-          "publishedAt": "2026-12-26T19:36:39.000Z"
+          "outlet": "MarketWatch",
+          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+          "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-26T19:58:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T19:36:39.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1lcve60",
-      "track": "politics",
-      "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to pro",
-      "hook": "1 outlet on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings.",
-          "visual": {
-            "kind": "headline",
-            "text": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to p"
-          }
-        },
-        {
-          "text": "It's being reported by Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
-          "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
-          "publishedAt": "2026-12-26T19:00:07.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T19:00:07.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "publishedAt": "2026-12-26T19:58:00.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1jpkzpy",
+      "id": "politics-24knjw",
       "track": "politics",
-      "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "hook": "1 outlet on this politics story",
       "segments": [
         {
@@ -681,10 +571,65 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump's intel chief backs feds' plan to ensure New York City subway safety.",
+          "text": "The topic, in the outlets' own headline: Israeli protest against new government turns violent as Eisenkot warns against incitement.",
           "visual": {
             "kind": "headline",
-            "text": "Trump's intel chief backs feds' plan to ensure New York City subway safety"
+            "text": "Israeli protest against new government turns violent as Eisenkot warns against incitemen"
+          }
+        },
+        {
+          "text": "It's being reported by NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "publishedAt": "2026-12-27T04:25:20.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T04:25:20.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-ypxnqw",
+      "track": "politics",
+      "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fig",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report.",
+          "visual": {
+            "kind": "headline",
+            "text": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker f"
           }
         },
         {
@@ -710,15 +655,70 @@
       "sources": [
         {
           "outlet": "Fox News",
-          "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
-          "url": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
-          "publishedAt": "2026-12-26T17:44:10.000Z"
+          "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+          "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+          "publishedAt": "2026-12-27T01:04:09.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T17:44:10.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-27T01:04:09.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-149ktzv",
+      "track": "politics",
+      "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Ha",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report.",
+          "visual": {
+            "kind": "headline",
+            "text": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized "
+          }
+        },
+        {
+          "text": "It's being reported by Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+          "url": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
+          "publishedAt": "2026-12-27T00:30:55.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T00:30:55.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
@@ -790,7 +790,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T19:04:00.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -857,16 +857,16 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T15:19:58.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-193f9pe",
+      "id": "world-83w167",
       "track": "world",
-      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "hook": "3 outlets on this world story",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -876,17 +876,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Bangladesh braces for possible return of ex-PM Sheikh Hasina.",
+          "text": "The topic, in the outlets' own headline: Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon.",
           "visual": {
             "kind": "headline",
-            "text": "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
+            "text": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, DW, BBC News.",
+          "text": "2 outlets are covering it, including BBC News, Al Jazeera.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -903,36 +903,30 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-          "publishedAt": "2026-12-26T15:13:38.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-25T13:34:00.000Z"
-        },
         {
           "outlet": "BBC News",
-          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T00:22:28.000Z"
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T05:17:18.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+          "publishedAt": "2026-12-27T03:21:40.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T15:13:38.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "publishedAt": "2026-12-27T05:17:18.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-679fzj",
+      "id": "india-152u21m",
       "track": "india",
-      "title": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls",
+      "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -943,14 +937,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls.",
+          "text": "The topic, in the outlets' own headline: Meghalaya mine blast: 'Many still trapped' after ten bodies recovered.",
           "visual": {
             "kind": "headline",
-            "text": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls"
+            "text": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered"
           }
         },
         {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -971,29 +965,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls",
-          "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
-          "publishedAt": "2026-12-26T18:51:37.000Z"
+          "outlet": "The Hindu",
+          "title": "Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped",
+          "url": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
+          "publishedAt": "2026-12-27T05:21:07.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'Impact travels far & wide': PM Modi hails BJP-SAD victory in Chandigarh civic polls, alliance wins 18 of 35 wards",
-          "url": "https://timesofindia.indiatimes.com/india/thank-you-chandigarh-pm-modi-reacts-to-bjp-sad-alliances-civic-poll-win/articleshow/137061920.cms",
-          "publishedAt": "2026-12-26T12:43:19.000Z"
+          "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
+          "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
+          "publishedAt": "2026-12-26T15:43:40.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T18:51:37.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "publishedAt": "2026-12-27T05:21:07.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1crxh9h",
+      "id": "india-1drb98s",
       "track": "india",
-      "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
+      "title": "Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1004,14 +998,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls.",
+          "text": "The topic, in the outlets' own headline: Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit.",
           "visual": {
             "kind": "headline",
-            "text": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls"
+            "text": "Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit"
           }
         },
         {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1032,29 +1026,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
-          "url": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
-          "publishedAt": "2026-12-26T18:27:10.000Z"
+          "outlet": "The Hindu",
+          "title": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
+          "publishedAt": "2026-12-27T05:18:52.000Z"
         },
         {
-          "outlet": "Times of India",
-          "title": "‘UP poll discussions moving in right direction’: Congress-SP seat-sharing clarity expected next week",
-          "url": "https://timesofindia.indiatimes.com/india/up-poll-discussions-moving-in-right-direction-congress-sp-seat-sharing-clarity-expected-next-week/articleshow/137059642.cms",
-          "publishedAt": "2026-12-26T10:51:52.000Z"
+          "outlet": "NDTV",
+          "title": "Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit",
+          "url": "https://www.ndtv.com/india-news/srinagar-sees-highest-single-day-snowfall-in-10-years-road-air-rail-traffic-hit-12516634#publisher=newsstand",
+          "publishedAt": "2026-12-27T04:21:15.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T18:27:10.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-27T05:18:52.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-l5npif",
+      "id": "india-f3ja3j",
       "track": "india",
-      "title": "Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case",
+      "title": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1065,14 +1059,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case.",
+          "text": "The topic, in the outlets' own headline: 9 Pilgrims Returning From Tirupati Killed In Karnataka Crash.",
           "visual": {
             "kind": "headline",
-            "text": "Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case"
+            "text": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash"
           }
         },
         {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1093,22 +1087,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "Assam Police Arrest Key Suspect In Kolkata In Rs 2,500-Crore Cyber Fraud Case",
-          "url": "https://www.ndtv.com/india-news/assam-stf-arrests-key-suspect-in-kolkata-over-rs-2-500-crore-cross-border-cyber-fraud-syndicate-12516290#publisher=newsstand",
-          "publishedAt": "2026-12-26T18:25:23.000Z"
+          "outlet": "The Hindu",
+          "title": "Nine killed as car with two families returning from Tirupati crashes on Bengaluru–Mysuru highway",
+          "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
+          "publishedAt": "2026-12-27T03:59:02.000Z"
         },
         {
-          "outlet": "Times of India",
-          "title": "Assam STF arrests alleged mastermind of Pakistan-linked cyber fraud network in Kolkata",
-          "url": "https://timesofindia.indiatimes.com/india/assam-stf-arrests-alleged-mastermind-of-pakistan-linked-cyber-fraud-network-in-kolkata/articleshow/137058548.cms",
-          "publishedAt": "2026-12-26T09:36:08.000Z"
+          "outlet": "NDTV",
+          "title": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash",
+          "url": "https://www.ndtv.com/india-news/9-pilgrims-returning-from-tirupati-killed-in-karnataka-crash-bengaluru-mysuru-highway-12516607#publisher=newsstand",
+          "publishedAt": "2026-12-27T02:36:41.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T18:25:23.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-27T03:59:02.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -1168,7 +1162,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T15:12:08.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
@@ -1229,16 +1223,16 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T18:25:12.000Z",
-      "generatedAt": "2026-12-26T20:12:17.207Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-99kdd0",
+      "id": "science-1o3no6i",
       "track": "science",
-      "title": "Experience: I turned myself into a human chatbot",
-      "hook": "2 outlets on this science story",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "hook": "1 outlet on this science story",
       "segments": [
         {
           "text": "Here's a science story worth a minute of your time.",
@@ -1248,18 +1242,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Experience: I turned myself into a human chatbot.",
+          "text": "The topic, in the outlets' own headline: APOD: 2026 December 26 – Starry Night by Jean-François Millet.",
           "visual": {
             "kind": "headline",
-            "text": "Experience: I turned myself into a human chatbot"
+            "text": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, ScienceDaily.",
+          "text": "It's being reported by NASA.",
           "visual": {
             "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
+            "value": "1",
+            "label": "outlet covering this"
           }
         },
         {
@@ -1276,22 +1270,16 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Experience: I turned myself into a human chatbot",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-          "publishedAt": "2026-12-25T05:00:44.000Z"
-        },
-        {
-          "outlet": "ScienceDaily",
-          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-          "publishedAt": "2026-12-24T11:11:57.000Z"
+          "outlet": "NASA",
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "publishedAt": "2026-12-27T05:05:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-25T05:00:44.000Z",
-      "generatedAt": "2026-12-26T20:12:17.208Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-27T05:05:00.000Z",
+      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     }
