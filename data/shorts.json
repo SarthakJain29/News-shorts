@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:26:53.300Z",
+  "generatedAt": "2026-12-27T20:46:17.758Z",
   "mode": "live",
   "shorts": [
     {
@@ -64,69 +64,8 @@
       ],
       "location": null,
       "publishedAt": "2026-12-25T14:01:20.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "generatedAt": "2026-12-27T20:46:17.756Z",
       "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-1t3739b",
-      "track": "technology",
-      "title": "Why tech made us feel insane this year",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Why tech made us feel insane this year.",
-          "visual": {
-            "kind": "headline",
-            "text": "Why tech made us feel insane this year"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "The year the big tech backlash got real",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-          "publishedAt": "2026-12-26T16:00:26.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "Why tech made us feel insane this year",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-          "publishedAt": "2026-12-24T16:01:28.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T16:00:26.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
-      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -186,155 +125,33 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T08:00:16.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "generatedAt": "2026-12-27T20:46:17.756Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1yhrloh",
-      "track": "sports",
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "hook": "2 outlets on this sports story",
+      "id": "technology-17a5f60",
+      "track": "technology",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "hook": "1 outlet on this technology story",
       "segments": [
         {
-          "text": "Here's a sports story worth a minute of your time.",
+          "text": "Here's a technology story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Doku spares Donnarumma's blushes as Man City beat Newcastle.",
+          "text": "The topic, in the outlets' own headline: The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield.",
           "visual": {
             "kind": "headline",
-            "text": "Doku spares Donnarumma's blushes as Man City beat Newcastle"
+            "text": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T22:37:47.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-          "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-          "publishedAt": "2026-12-26T22:11:36.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T22:37:47.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-drnbzf",
-      "track": "sports",
-      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Hinshelwood stars as Brighton dominate struggling Fulham.",
-          "visual": {
-            "kind": "headline",
-            "text": "Hinshelwood stars as Brighton dominate struggling Fulham"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T22:37:14.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-          "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
-          "publishedAt": "2026-12-26T17:13:45.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T22:37:14.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-5q81s5",
-      "track": "sports",
-      "title": "South Africa v England: second Test, day two – live",
-      "hook": "1 outlet on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: South Africa v England: second Test, day two – live.",
-          "visual": {
-            "kind": "headline",
-            "text": "South Africa v England: second Test, day two – live"
-          }
-        },
-        {
-          "text": "It's being reported by The Guardian.",
+          "text": "It's being reported by TechCrunch.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -355,15 +172,204 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "South Africa v England: second Test, day two – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
-          "publishedAt": "2026-12-27T15:13:48.000Z"
+          "outlet": "TechCrunch",
+          "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "publishedAt": "2026-12-27T16:00:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T15:13:48.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "generatedAt": "2026-12-27T20:46:17.756Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-mo5aby",
+      "track": "sports",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "hook": "3 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: A rare win - but who rated highest for Man Utd against Nottm Forest?.",
+          "visual": {
+            "kind": "headline",
+            "text": "A rare win - but who rated highest for Man Utd against Nottm Forest?"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+          "publishedAt": "2026-12-27T19:04:23.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+          "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+          "publishedAt": "2026-12-27T18:40:31.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T18:24:04.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T19:04:23.000Z",
+      "generatedAt": "2026-12-27T20:46:17.756Z",
+      "estDurationSec": 30,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-xp6mng",
+      "track": "sports",
+      "title": "Atkinson keeps England alive in gripping Test",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Atkinson keeps England alive in gripping Test.",
+          "visual": {
+            "kind": "headline",
+            "text": "Atkinson keeps England alive in gripping Test"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T16:40:12.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+          "publishedAt": "2026-12-27T16:15:20.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T16:40:12.000Z",
+      "generatedAt": "2026-12-27T20:46:17.756Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-1qeco8p",
+      "track": "sports",
+      "title": "Exeter seal dramatic win over Saracens in Prem",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Exeter seal dramatic win over Saracens in Prem.",
+          "visual": {
+            "kind": "headline",
+            "text": "Exeter seal dramatic win over Saracens in Prem"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+          "publishedAt": "2026-12-27T20:20:48.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Exeter seal dramatic win over Saracens in Prem",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T17:58:20.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T20:20:48.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -413,26 +419,26 @@
           "outlet": "BBC News",
           "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
           "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T14:00:47.000Z"
+          "publishedAt": "2026-12-27T19:16:26.000Z"
         },
         {
           "outlet": "The Guardian",
           "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
           "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-          "publishedAt": "2026-12-27T11:36:38.000Z"
+          "publishedAt": "2026-12-27T15:28:41.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T14:00:47.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "publishedAt": "2026-12-27T19:16:26.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-18qhfv",
+      "id": "finance-1b59uzo",
       "track": "finance",
-      "title": "Boxing Day sales footfall down 11% year on year",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -443,14 +449,75 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Boxing Day sales footfall down 11% year on year.",
+          "text": "The topic, in the outlets' own headline: Vodafone says cyberattack affected ‘limited information about some customers’.",
           "visual": {
             "kind": "headline",
-            "text": "Boxing Day sales footfall down 11% year on year"
+            "text": "Vodafone says cyberattack affected ‘limited information about some customers’"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "2 outlets are covering it, including TechCrunch, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+          "publishedAt": "2026-12-27T17:18:49.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+          "publishedAt": "2026-12-27T15:18:24.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T17:18:49.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-5wu3e3",
+      "track": "finance",
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Britain’s safeguards against AI attacks are too weak | Letters.",
+          "visual": {
+            "kind": "headline",
+            "text": "Britain’s safeguards against AI attacks are too weak | Letters"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, MarketWatch.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -472,83 +539,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-          "publishedAt": "2026-12-27T13:21:26.000Z"
+          "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+          "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+          "publishedAt": "2026-12-27T16:03:10.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T18:08:04.000Z"
+          "outlet": "MarketWatch",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-27T15:30:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T13:21:26.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "publishedAt": "2026-12-27T16:03:10.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1h1ru53",
-      "track": "finance",
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I reta",
-      "hook": "1 outlet on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?.",
-          "visual": {
-            "kind": "headline",
-            "text": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I re"
-          }
-        },
-        {
-          "text": "It's being reported by MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-          "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-27T14:15:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T14:15:00.000Z",
-      "generatedAt": "2026-12-27T15:26:53.299Z",
-      "estDurationSec": 30,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1ojzfe6",
+      "id": "politics-ci6pxq",
       "track": "politics",
-      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -559,14 +571,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Why have US lawmakers warned Trump over attacking Cuba?.",
+          "text": "The topic, in the outlets' own headline: ‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government.",
           "visual": {
             "kind": "headline",
-            "text": "Why have US lawmakers warned Trump over attacking Cuba?"
+            "text": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK governme"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -587,22 +599,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-          "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-          "publishedAt": "2026-12-27T12:13:07.000Z"
+          "outlet": "BBC News",
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T18:22:24.000Z"
         },
         {
-          "outlet": "Fox News",
-          "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-          "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
-          "publishedAt": "2026-12-26T23:27:44.000Z"
+          "outlet": "The Guardian",
+          "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+          "publishedAt": "2026-12-27T15:25:24.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T12:13:07.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-27T18:22:24.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
@@ -662,15 +674,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-27T08:33:11.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-lu3tyf",
+      "id": "politics-so0oov",
       "track": "politics",
-      "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+      "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
       "hook": "1 outlet on this politics story",
       "segments": [
         {
@@ -681,14 +693,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Reform UK reported to watchdog amid claims of data harvesting from petitions.",
+          "text": "The topic, in the outlets' own headline: DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects.",
           "visual": {
             "kind": "headline",
-            "text": "Reform UK reported to watchdog amid claims of data harvesting from petitions"
+            "text": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects"
           }
         },
         {
-          "text": "It's being reported by The Guardian.",
+          "text": "It's being reported by Fox News.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -709,23 +721,96 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-          "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-          "publishedAt": "2026-12-27T14:00:54.000Z"
+          "outlet": "Fox News",
+          "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
+          "url": "https://www.foxnews.com/politics/doj-says-trump-critics-trying-judge-shop-block-capital-construction-projects",
+          "publishedAt": "2026-12-27T18:38:14.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T14:00:54.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-27T18:38:14.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-11piptr",
+      "id": "world-ma5yg9",
       "track": "world",
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "hook": "4 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Israel hits east Lebanon after strike kills Hezbollah leader.",
+          "visual": {
+            "kind": "headline",
+            "text": "Israel hits east Lebanon after strike kills Hezbollah leader"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including BBC News, Al Jazeera, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T17:51:10.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "publishedAt": "2026-12-27T16:17:30.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "publishedAt": "2026-12-27T14:56:47.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-27T10:53:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T17:51:10.000Z",
+      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-ggz74b",
+      "track": "world",
+      "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -736,14 +821,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Israeli fire kills at least 4 people in Gaza, and other Mideast news.",
+          "text": "The topic, in the outlets' own headline: Stampede kills concertgoers at french rapper Tiakola’s Cameroon show.",
           "visual": {
             "kind": "headline",
-            "text": "Israeli fire kills at least 4 people in Gaza, and other Mideast news"
+            "text": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "text": "3 outlets are covering it, including The Guardian, BBC News, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -764,35 +849,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-          "publishedAt": "2026-12-27T15:00:43.000Z"
+          "outlet": "The Guardian",
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "publishedAt": "2026-12-27T16:48:23.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T12:53:59.000Z"
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T15:37:15.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-          "publishedAt": "2026-12-26T17:13:16.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "publishedAt": "2026-12-27T15:21:37.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T15:00:43.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-27T16:48:23.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-ma5yg9",
+      "id": "world-18qu6rf",
       "track": "world",
-      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -803,10 +888,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Israel hits east Lebanon after strike kills Hezbollah leader.",
+          "text": "The topic, in the outlets' own headline: Ebola cases soar to 14,000 in DR Congo.",
           "visual": {
             "kind": "headline",
-            "text": "Israel hits east Lebanon after strike kills Hezbollah leader"
+            "text": "Ebola cases soar to 14,000 in DR Congo"
           }
         },
         {
@@ -832,52 +917,52 @@
       "sources": [
         {
           "outlet": "NPR",
-          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-          "publishedAt": "2026-12-27T14:56:47.000Z"
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "publishedAt": "2026-12-27T19:07:38.000Z"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-          "publishedAt": "2026-12-27T11:24:35.000Z"
+          "title": "Ebola cases soar to 14,000 in DR Congo",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+          "publishedAt": "2026-12-27T18:01:45.000Z"
         },
         {
           "outlet": "DW",
-          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-27T10:53:00.000Z"
+          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-26T10:48:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T14:56:47.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-27T19:07:38.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-24knjw",
-      "track": "world",
-      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-      "hook": "3 outlets on this world story",
+      "id": "india-10293d6",
+      "track": "india",
+      "title": "Congress, GFP and RGP finalise alliance for Goa polls",
+      "hook": "3 outlets on this india story",
       "segments": [
         {
-          "text": "Here's a world story worth a minute of your time.",
+          "text": "Here's a india story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Israel: Pro-Netanyahu protesters clash with police in Tel Aviv.",
+          "text": "The topic, in the outlets' own headline: Congress, GFP and RGP finalise alliance for Goa polls.",
           "visual": {
             "kind": "headline",
-            "text": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+            "text": "Congress, GFP and RGP finalise alliance for Goa polls"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, DW, NPR.",
+          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -898,157 +983,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T09:13:58.000Z"
+          "outlet": "The Hindu",
+          "title": "Congress, GFP and RGP finalise alliance for Goa polls",
+          "url": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
+          "publishedAt": "2026-12-27T18:33:04.000Z"
         },
-        {
-          "outlet": "DW",
-          "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-27T08:44:00.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-          "publishedAt": "2026-12-27T04:25:20.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T09:13:58.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-13h2zk3",
-      "track": "india",
-      "title": "'Youth development my priority': Mohammed Shami after joining RLD",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 'Youth development my priority': Mohammed Shami after joining RLD.",
-          "visual": {
-            "kind": "headline",
-            "text": "'Youth development my priority': Mohammed Shami after joining RLD"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
         {
           "outlet": "NDTV",
-          "title": "Cricketer Mohammed Shami Gets General Secretary Post In RLD Ahead Of UP Polls",
-          "url": "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084#publisher=newsstand",
-          "publishedAt": "2026-12-27T13:11:53.000Z"
+          "title": "Congress Allies With 2 Goan Parties Ahead Of 2027 Assembly Polls",
+          "url": "https://www.ndtv.com/india-news/karnataka-cm-shivakumar-finalises-congress-alliance-with-goa-forward-party-revolutionary-goans-party-12518830#publisher=newsstand",
+          "publishedAt": "2026-12-27T17:33:06.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'Youth development my priority': Mohammed Shami after joining RLD",
-          "url": "https://timesofindia.indiatimes.com/india/will-view-everyone-with-equal-eye-mohammed-shami-says-amroha-youth-development-will-be-his-priority/articleshow/137081303.cms",
-          "publishedAt": "2026-12-27T12:03:04.000Z"
+          "title": "Congress seals alliance with GFP, RGP for 2027 Goa assembly elections",
+          "url": "https://timesofindia.indiatimes.com/india/congress-seals-alliance-with-gfp-rgp-for-2027-goa-assembly-elections/articleshow/137084614.cms",
+          "publishedAt": "2026-12-27T15:00:55.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T13:11:53.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-pobm3e",
-      "track": "india",
-      "title": "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth.",
-          "visual": {
-            "kind": "headline",
-            "text": "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "title": "Earthquake Of Magnitude 4.3 Hits Himachal's Chamba, Tremors Felt In Punjab Too",
-          "url": "https://www.ndtv.com/india-news/earthquake-of-magnitude-4-3-hits-himachals-chamba-tremors-felt-in-punjab-12518205#publisher=newsstand",
-          "publishedAt": "2026-12-27T13:09:37.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth",
-          "url": "https://timesofindia.indiatimes.com/india/earthquake-of-magnitude-4-3-strikes-himachal-pradeshs-chamba-at-7-km-depth/articleshow/137082571.cms",
-          "publishedAt": "2026-12-27T12:58:27.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T13:09:37.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "publishedAt": "2026-12-27T18:33:04.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-162xfs9",
+      "id": "india-a8ei2k",
       "track": "india",
-      "title": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To ",
+      "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1059,14 +1022,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'.",
+          "text": "The topic, in the outlets' own headline: TDB president K. Jayakumar dies following collapse at Sabarimala.",
           "visual": {
             "kind": "headline",
-            "text": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come T"
+            "text": "TDB president K. Jayakumar dies following collapse at Sabarimala"
           }
         },
         {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1087,30 +1050,91 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'",
-          "url": "https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156#publisher=newsstand",
-          "publishedAt": "2026-12-27T12:39:06.000Z"
+          "outlet": "The Hindu",
+          "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+          "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+          "publishedAt": "2026-12-27T19:30:46.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'Start from your place and march for Benapole': Hasina urges supporters to mobilise ahead of Bangladesh return",
-          "url": "https://timesofindia.indiatimes.com/india/start-from-your-place-and-march-for-benapole-hasina-urges-supporters-to-mobilise-ahead-of-bangladesh-return/articleshow/137080846.cms",
-          "publishedAt": "2026-12-27T11:35:33.000Z"
+          "title": "TDB president K Jayakumar dies after collapsing on Sabarimala trek",
+          "url": "https://timesofindia.indiatimes.com/india/tdb-president-k-jayakumar-dies-after-collapsing-on-sabarimala-trek/articleshow/137090602.cms",
+          "publishedAt": "2026-12-27T19:17:16.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T12:39:06.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-27T19:30:46.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-pn6ncg",
+      "id": "india-af3d9w",
+      "track": "india",
+      "title": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: ‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament.",
+          "visual": {
+            "kind": "headline",
+            "text": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliamen"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Times of India, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Times of India",
+          "title": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament",
+          "url": "https://timesofindia.indiatimes.com/india/legally-untenable-hc-sets-aside-order-allowing-jailed-mp-amritpal-to-attend-parliament/articleshow/137090761.cms",
+          "publishedAt": "2026-12-27T19:28:14.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "'Attending Parliament Not An Emergency': High Court Quashes Punjab MP Amritpal Singh's Parole Order",
+          "url": "https://www.ndtv.com/india-news/punjab-and-haryana-hc-quashes-amritpal-singhs-custody-parole-bars-him-from-attending-parliament-session-12519137#publisher=newsstand",
+          "publishedAt": "2026-12-27T18:53:59.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T19:28:14.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1c5zpid",
       "track": "science",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "hook": "2 outlets on this science story",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "hook": "1 outlet on this science story",
       "segments": [
         {
           "text": "Here's a science story worth a minute of your time.",
@@ -1120,18 +1144,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Study finds AI chatbots abandon safe medical advice when users push back.",
+          "text": "The topic, in the outlets' own headline: Astronauts complete six-hour spacewalk to fix faulty pump on ISS.",
           "visual": {
             "kind": "headline",
-            "text": "Study finds AI chatbots abandon safe medical advice when users push back"
+            "text": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS"
           }
         },
         {
-          "text": "2 outlets are covering it, including TechCrunch, The Guardian.",
+          "text": "It's being reported by BBC News.",
           "visual": {
             "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
+            "value": "1",
+            "label": "outlet covering this"
           }
         },
         {
@@ -1148,22 +1172,71 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "publishedAt": "2026-12-26T18:25:12.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-          "publishedAt": "2026-12-24T19:00:31.000Z"
+          "outlet": "BBC News",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T19:07:14.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T18:25:12.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-27T19:07:14.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-t545zq",
+      "track": "science",
+      "title": "US storm continues to disrupt holiday travel",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: US storm continues to disrupt holiday travel.",
+          "visual": {
+            "kind": "headline",
+            "text": "US storm continues to disrupt holiday travel"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "US northeast braces for another powerful winter storm",
+          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T17:48:06.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T17:48:06.000Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     },
@@ -1217,62 +1290,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-27T05:05:00.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
-      "estDurationSec": 25,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-19puur",
-      "track": "science",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: El Niño-linked heatwave in Bolivia kills 13, president says.",
-          "visual": {
-            "kind": "headline",
-            "text": "El Niño-linked heatwave in Bolivia kills 13, president says"
-          }
-        },
-        {
-          "text": "It's being reported by BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T13:34:38.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T13:34:38.000Z",
-      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "generatedAt": "2026-12-27T20:46:17.758Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
