@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T05:58:02.793Z",
+  "generatedAt": "2026-12-27T15:26:53.300Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-1u9y1if",
+      "id": "technology-rh2or3",
       "track": "technology",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "title": "China warns of global economic chaos over US chip law",
       "hook": "3 outlets on this technology story",
       "segments": [
         {
@@ -16,14 +16,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Sale of Meta smart glasses banned in Netherlands.",
+          "text": "The topic, in the outlets' own headline: China warns of global economic chaos over US chip law.",
           "visual": {
             "kind": "headline",
-            "text": "Sale of Meta smart glasses banned in Netherlands"
+            "text": "China warns of global economic chaos over US chip law"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, TechCrunch, The Verge.",
+          "text": "3 outlets are covering it, including BBC News, NPR, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -45,27 +45,27 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T16:40:54.000Z"
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T14:01:20.000Z"
         },
         {
-          "outlet": "TechCrunch",
-          "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-          "publishedAt": "2026-12-24T13:45:26.000Z"
+          "outlet": "NPR",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "publishedAt": "2026-12-25T10:56:42.000Z"
         },
         {
-          "outlet": "The Verge",
-          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "publishedAt": "2026-12-24T12:34:55.000Z"
+          "outlet": "The Guardian",
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "publishedAt": "2026-12-25T00:33:24.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T16:40:54.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -125,7 +125,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T16:00:26.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -186,16 +186,16 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T08:00:16.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-ztqvjj",
+      "id": "sports-1yhrloh",
       "track": "sports",
       "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "hook": "3 outlets on this sports story",
+      "hook": "2 outlets on this sports story",
       "segments": [
         {
           "text": "Here's a sports story worth a minute of your time.",
@@ -212,10 +212,10 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, BBC Sport, The Guardian.",
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -232,12 +232,6 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-          "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-          "publishedAt": "2026-12-26T23:25:44.000Z"
-        },
         {
           "outlet": "BBC Sport",
           "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
@@ -252,16 +246,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T23:25:44.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-26T22:37:47.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1vlwrlk",
+      "id": "sports-drnbzf",
       "track": "sports",
-      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -272,10 +266,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Sunderland win at Everton as pressure mounts on Moyes.",
+          "text": "The topic, in the outlets' own headline: Hinshelwood stars as Brighton dominate struggling Fulham.",
           "visual": {
             "kind": "headline",
-            "text": "Sunderland win at Everton as pressure mounts on Moyes"
+            "text": "Hinshelwood stars as Brighton dominate struggling Fulham"
           }
         },
         {
@@ -301,29 +295,29 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Sunderland win at Everton as pressure mounts on Moyes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T22:37:09.000Z"
+          "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T22:37:14.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
-          "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
-          "publishedAt": "2026-12-26T17:11:51.000Z"
+          "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+          "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+          "publishedAt": "2026-12-26T17:13:45.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T22:37:09.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-26T22:37:14.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1djmc9p",
+      "id": "sports-5q81s5",
       "track": "sports",
-      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "hook": "2 outlets on this sports story",
+      "title": "South Africa v England: second Test, day two – live",
+      "hook": "1 outlet on this sports story",
       "segments": [
         {
           "text": "Here's a sports story worth a minute of your time.",
@@ -333,18 +327,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Early Maddison strike gives Spurs narrow win over Bournemouth.",
+          "text": "The topic, in the outlets' own headline: South Africa v England: second Test, day two – live.",
           "visual": {
             "kind": "headline",
-            "text": "Early Maddison strike gives Spurs narrow win over Bournemouth"
+            "text": "South Africa v England: second Test, day two – live"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "text": "It's being reported by The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
+            "value": "1",
+            "label": "outlet covering this"
           }
         },
         {
@@ -361,29 +355,23 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC Sport",
-          "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T22:37:25.000Z"
-        },
-        {
           "outlet": "The Guardian",
-          "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
-          "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-          "publishedAt": "2026-12-26T17:11:09.000Z"
+          "title": "South Africa v England: second Test, day two – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+          "publishedAt": "2026-12-27T15:13:48.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T22:37:25.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-27T15:13:48.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-uzu7sf",
+      "id": "finance-1cu4wnj",
       "track": "finance",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -394,10 +382,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover.",
+          "text": "The topic, in the outlets' own headline: Rail passengers urged to avoid Sunday travel across northern England and to Scotland.",
           "visual": {
             "kind": "headline",
-            "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover"
+            "text": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland"
           }
         },
         {
@@ -423,28 +411,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T15:28:06.000Z"
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T14:00:47.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-          "publishedAt": "2026-12-24T13:33:50.000Z"
+          "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+          "publishedAt": "2026-12-27T11:36:38.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T15:28:06.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "publishedAt": "2026-12-27T14:00:47.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1htfugk",
+      "id": "finance-18qhfv",
       "track": "finance",
-      "title": "US and China agree to extend trade truce by six months",
+      "title": "Boxing Day sales footfall down 11% year on year",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -455,14 +443,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US and China agree to extend trade truce by six months.",
+          "text": "The topic, in the outlets' own headline: Boxing Day sales footfall down 11% year on year.",
           "visual": {
             "kind": "headline",
-            "text": "US and China agree to extend trade truce by six months"
+            "text": "Boxing Day sales footfall down 11% year on year"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, NPR.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -483,29 +471,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T14:25:11.000Z"
+          "outlet": "The Guardian",
+          "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+          "publishedAt": "2026-12-27T13:21:26.000Z"
         },
         {
-          "outlet": "NPR",
-          "title": "U.S. and China agree to extend their trade truce for 6 months",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-          "publishedAt": "2026-12-24T06:33:05.000Z"
+          "outlet": "BBC News",
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T18:08:04.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-24T14:25:11.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "publishedAt": "2026-12-27T13:21:26.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1a5q2jq",
+      "id": "finance-1h1ru53",
       "track": "finance",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for o",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I reta",
       "hook": "1 outlet on this finance story",
       "segments": [
         {
@@ -516,10 +504,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement.",
+          "text": "The topic, in the outlets' own headline: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?.",
           "visual": {
             "kind": "headline",
-            "text": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for"
+            "text": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I re"
           }
         },
         {
@@ -545,23 +533,23 @@
       "sources": [
         {
           "outlet": "MarketWatch",
-          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-          "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-26T19:58:00.000Z"
+          "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+          "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-27T14:15:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T19:58:00.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-27T14:15:00.000Z",
+      "generatedAt": "2026-12-27T15:26:53.299Z",
+      "estDurationSec": 30,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-24knjw",
+      "id": "politics-1ojzfe6",
       "track": "politics",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "hook": "1 outlet on this politics story",
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -571,182 +559,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Israeli protest against new government turns violent as Eisenkot warns against incitement.",
+          "text": "The topic, in the outlets' own headline: Why have US lawmakers warned Trump over attacking Cuba?.",
           "visual": {
             "kind": "headline",
-            "text": "Israeli protest against new government turns violent as Eisenkot warns against incitemen"
+            "text": "Why have US lawmakers warned Trump over attacking Cuba?"
           }
         },
         {
-          "text": "It's being reported by NPR.",
+          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-          "publishedAt": "2026-12-27T04:25:20.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T04:25:20.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-ypxnqw",
-      "track": "politics",
-      "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fig",
-      "hook": "1 outlet on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report.",
-          "visual": {
-            "kind": "headline",
-            "text": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker f"
-          }
-        },
-        {
-          "text": "It's being reported by Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
-          "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
-          "publishedAt": "2026-12-27T01:04:09.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T01:04:09.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-149ktzv",
-      "track": "politics",
-      "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Ha",
-      "hook": "1 outlet on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report.",
-          "visual": {
-            "kind": "headline",
-            "text": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized "
-          }
-        },
-        {
-          "text": "It's being reported by Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
-          "url": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
-          "publishedAt": "2026-12-27T00:30:55.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T00:30:55.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-rh2or3",
-      "track": "world",
-      "title": "Can the US block China’s access to AI chips?",
-      "hook": "4 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Can the US block China’s access to AI chips?.",
-          "visual": {
-            "kind": "headline",
-            "text": "Can the US block China’s access to AI chips?"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including Al Jazeera, BBC News, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -765,40 +588,144 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Can the US block China’s access to AI chips?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-          "publishedAt": "2026-12-26T19:04:00.000Z"
+          "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-27T12:13:07.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T14:01:20.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "publishedAt": "2026-12-25T10:56:42.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-          "publishedAt": "2026-12-25T00:33:24.000Z"
+          "outlet": "Fox News",
+          "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+          "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+          "publishedAt": "2026-12-26T23:27:44.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T19:04:00.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "publishedAt": "2026-12-27T12:13:07.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-2lfqn6",
+      "id": "politics-bc9t96",
+      "track": "politics",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: US ambassador says Cuba's regime is 'shaky' as military activity draws attention.",
+          "visual": {
+            "kind": "headline",
+            "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T08:33:11.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+          "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+          "publishedAt": "2026-12-26T15:25:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T08:33:11.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-lu3tyf",
+      "track": "politics",
+      "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+      "hook": "1 outlet on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Reform UK reported to watchdog amid claims of data harvesting from petitions.",
+          "visual": {
+            "kind": "headline",
+            "text": "Reform UK reported to watchdog amid claims of data harvesting from petitions"
+          }
+        },
+        {
+          "text": "It's being reported by The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+          "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+          "publishedAt": "2026-12-27T14:00:54.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T14:00:54.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-11piptr",
       "track": "world",
-      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "hook": "3 outlets on this world story",
       "segments": [
         {
@@ -809,14 +736,148 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Boko Haram attack kills dozens of Chadian soldiers.",
+          "text": "The topic, in the outlets' own headline: Israeli fire kills at least 4 people in Gaza, and other Mideast news.",
           "visual": {
             "kind": "headline",
-            "text": "Boko Haram attack kills dozens of Chadian soldiers"
+            "text": "Israeli fire kills at least 4 people in Gaza, and other Mideast news"
           }
         },
         {
-          "text": "3 outlets are covering it, including BBC News, NPR, The Guardian.",
+          "text": "3 outlets are covering it, including Al Jazeera, BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+          "publishedAt": "2026-12-27T15:00:43.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T12:53:59.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+          "publishedAt": "2026-12-26T17:13:16.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T15:00:43.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-ma5yg9",
+      "track": "world",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Israel hits east Lebanon after strike kills Hezbollah leader.",
+          "visual": {
+            "kind": "headline",
+            "text": "Israel hits east Lebanon after strike kills Hezbollah leader"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including NPR, Al Jazeera, DW.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "publishedAt": "2026-12-27T14:56:47.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "publishedAt": "2026-12-27T11:24:35.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-27T10:53:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T14:56:47.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-24knjw",
+      "track": "world",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Israel: Pro-Netanyahu protesters clash with police in Tel Aviv.",
+          "visual": {
+            "kind": "headline",
+            "text": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, DW, NPR.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -838,332 +899,210 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T15:19:58.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "publishedAt": "2026-12-26T11:32:03.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "publishedAt": "2026-12-26T07:15:27.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-26T15:19:58.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-83w167",
-      "track": "world",
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "hook": "2 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon.",
-          "visual": {
-            "kind": "headline",
-            "text": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T05:17:18.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-          "publishedAt": "2026-12-27T03:21:40.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T05:17:18.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-152u21m",
-      "track": "india",
-      "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Meghalaya mine blast: 'Many still trapped' after ten bodies recovered.",
-          "visual": {
-            "kind": "headline",
-            "text": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped",
-          "url": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
-          "publishedAt": "2026-12-27T05:21:07.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
-          "url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
-          "publishedAt": "2026-12-26T15:43:40.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T05:21:07.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1drb98s",
-      "track": "india",
-      "title": "Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit.",
-          "visual": {
-            "kind": "headline",
-            "text": "Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
-          "publishedAt": "2026-12-27T05:18:52.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Srinagar Sees Highest Single-Day Snowfall In 10 Years, Road, Air Traffic Hit",
-          "url": "https://www.ndtv.com/india-news/srinagar-sees-highest-single-day-snowfall-in-10-years-road-air-rail-traffic-hit-12516634#publisher=newsstand",
-          "publishedAt": "2026-12-27T04:21:15.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T05:18:52.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-f3ja3j",
-      "track": "india",
-      "title": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 9 Pilgrims Returning From Tirupati Killed In Karnataka Crash.",
-          "visual": {
-            "kind": "headline",
-            "text": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Hindu, NDTV.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Nine killed as car with two families returning from Tirupati crashes on Bengaluru–Mysuru highway",
-          "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
-          "publishedAt": "2026-12-27T03:59:02.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash",
-          "url": "https://www.ndtv.com/india-news/9-pilgrims-returning-from-tirupati-killed-in-karnataka-crash-bengaluru-mysuru-highway-12516607#publisher=newsstand",
-          "publishedAt": "2026-12-27T02:36:41.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T03:59:02.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1s1bdgr",
-      "track": "science",
-      "title": "Storms spark US holiday travel chaos",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Storms spark US holiday travel chaos.",
-          "visual": {
-            "kind": "headline",
-            "text": "Storms spark US holiday travel chaos"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "US storm continues to disrupt holiday travel",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T15:12:08.000Z"
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T09:13:58.000Z"
         },
         {
           "outlet": "DW",
-          "title": "Storms spark US holiday travel chaos",
-          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-24T21:31:00.000Z"
+          "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-27T08:44:00.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "publishedAt": "2026-12-27T04:25:20.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-26T15:12:08.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
-      "estDurationSec": 25,
+      "publishedAt": "2026-12-27T09:13:58.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-13h2zk3",
+      "track": "india",
+      "title": "'Youth development my priority': Mohammed Shami after joining RLD",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: 'Youth development my priority': Mohammed Shami after joining RLD.",
+          "visual": {
+            "kind": "headline",
+            "text": "'Youth development my priority': Mohammed Shami after joining RLD"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "Cricketer Mohammed Shami Gets General Secretary Post In RLD Ahead Of UP Polls",
+          "url": "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084#publisher=newsstand",
+          "publishedAt": "2026-12-27T13:11:53.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'Youth development my priority': Mohammed Shami after joining RLD",
+          "url": "https://timesofindia.indiatimes.com/india/will-view-everyone-with-equal-eye-mohammed-shami-says-amroha-youth-development-will-be-his-priority/articleshow/137081303.cms",
+          "publishedAt": "2026-12-27T12:03:04.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T13:11:53.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-pobm3e",
+      "track": "india",
+      "title": "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth.",
+          "visual": {
+            "kind": "headline",
+            "text": "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "Earthquake Of Magnitude 4.3 Hits Himachal's Chamba, Tremors Felt In Punjab Too",
+          "url": "https://www.ndtv.com/india-news/earthquake-of-magnitude-4-3-hits-himachals-chamba-tremors-felt-in-punjab-12518205#publisher=newsstand",
+          "publishedAt": "2026-12-27T13:09:37.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth",
+          "url": "https://timesofindia.indiatimes.com/india/earthquake-of-magnitude-4-3-strikes-himachal-pradeshs-chamba-at-7-km-depth/articleshow/137082571.cms",
+          "publishedAt": "2026-12-27T12:58:27.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T13:09:37.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-162xfs9",
+      "track": "india",
+      "title": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To ",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'.",
+          "visual": {
+            "kind": "headline",
+            "text": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come T"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'",
+          "url": "https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156#publisher=newsstand",
+          "publishedAt": "2026-12-27T12:39:06.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'Start from your place and march for Benapole': Hasina urges supporters to mobilise ahead of Bangladesh return",
+          "url": "https://timesofindia.indiatimes.com/india/start-from-your-place-and-march-for-benapole-hasina-urges-supporters-to-mobilise-ahead-of-bangladesh-return/articleshow/137080846.cms",
+          "publishedAt": "2026-12-27T11:35:33.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T12:39:06.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
@@ -1223,7 +1162,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T18:25:12.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -1278,7 +1217,62 @@
       ],
       "location": null,
       "publishedAt": "2026-12-27T05:05:00.000Z",
-      "generatedAt": "2026-12-27T05:58:02.792Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-19puur",
+      "track": "science",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: El Niño-linked heatwave in Bolivia kills 13, president says.",
+          "visual": {
+            "kind": "headline",
+            "text": "El Niño-linked heatwave in Bolivia kills 13, president says"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T13:34:38.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T13:34:38.000Z",
+      "generatedAt": "2026-12-27T15:26:53.300Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
