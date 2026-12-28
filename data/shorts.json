@@ -1,74 +1,7 @@
 {
-  "generatedAt": "2026-12-27T20:46:17.758Z",
+  "generatedAt": "2026-12-28T06:54:37.275Z",
   "mode": "live",
   "shorts": [
-    {
-      "id": "technology-rh2or3",
-      "track": "technology",
-      "title": "China warns of global economic chaos over US chip law",
-      "hook": "3 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: China warns of global economic chaos over US chip law.",
-          "visual": {
-            "kind": "headline",
-            "text": "China warns of global economic chaos over US chip law"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, NPR, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T14:01:20.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "publishedAt": "2026-12-25T10:56:42.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-          "publishedAt": "2026-12-25T00:33:24.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-25T14:01:20.000Z",
-      "generatedAt": "2026-12-27T20:46:17.756Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
     {
       "id": "technology-18p0qbl",
       "track": "technology",
@@ -125,7 +58,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-26T08:00:16.000Z",
-      "generatedAt": "2026-12-27T20:46:17.756Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
@@ -180,37 +113,37 @@
       ],
       "location": null,
       "publishedAt": "2026-12-27T16:00:00.000Z",
-      "generatedAt": "2026-12-27T20:46:17.756Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-mo5aby",
-      "track": "sports",
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "hook": "3 outlets on this sports story",
+      "id": "technology-ib4tyo",
+      "track": "technology",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "hook": "1 outlet on this technology story",
       "segments": [
         {
-          "text": "Here's a sports story worth a minute of your time.",
+          "text": "Here's a technology story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: A rare win - but who rated highest for Man Utd against Nottm Forest?.",
+          "text": "The topic, in the outlets' own headline: Tired of doomscrolling? Try these apps instead.",
           "visual": {
             "kind": "headline",
-            "text": "A rare win - but who rated highest for Man Utd against Nottm Forest?"
+            "text": "Tired of doomscrolling? Try these apps instead"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, BBC Sport.",
+          "text": "It's being reported by TechCrunch.",
           "visual": {
             "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
+            "value": "1",
+            "label": "outlet covering this"
           }
         },
         {
@@ -227,35 +160,23 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-          "publishedAt": "2026-12-27T19:04:23.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
-          "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
-          "publishedAt": "2026-12-27T18:40:31.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T18:24:04.000Z"
+          "outlet": "TechCrunch",
+          "title": "Tired of doomscrolling? Try these apps instead",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+          "publishedAt": "2026-12-27T22:00:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T19:04:23.000Z",
-      "generatedAt": "2026-12-27T20:46:17.756Z",
-      "estDurationSec": 30,
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-xp6mng",
+      "id": "sports-129i7qn",
       "track": "sports",
-      "title": "Atkinson keeps England alive in gripping Test",
+      "title": "Greaves makes history with win to reach last 16",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -266,71 +187,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Atkinson keeps England alive in gripping Test.",
+          "text": "The topic, in the outlets' own headline: Greaves makes history with win to reach last 16.",
           "visual": {
             "kind": "headline",
-            "text": "Atkinson keeps England alive in gripping Test"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T16:40:12.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
-          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
-          "publishedAt": "2026-12-27T16:15:20.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T16:40:12.000Z",
-      "generatedAt": "2026-12-27T20:46:17.756Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1qeco8p",
-      "track": "sports",
-      "title": "Exeter seal dramatic win over Saracens in Prem",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Exeter seal dramatic win over Saracens in Prem.",
-          "visual": {
-            "kind": "headline",
-            "text": "Exeter seal dramatic win over Saracens in Prem"
+            "text": "Greaves makes history with win to reach last 16"
           }
         },
         {
@@ -356,21 +216,271 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
-          "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
-          "publishedAt": "2026-12-27T20:20:48.000Z"
+          "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+          "publishedAt": "2026-12-27T23:59:50.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Exeter seal dramatic win over Saracens in Prem",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T17:58:20.000Z"
+          "title": "Greaves makes history with win to reach last 16",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T23:45:03.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T20:20:48.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "publishedAt": "2026-12-27T23:59:50.000Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-1r5k5n1",
+      "track": "sports",
+      "title": "Disasi header earns Palace deserved draw against Arsenal",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Disasi header earns Palace deserved draw against Arsenal.",
+          "visual": {
+            "kind": "headline",
+            "text": "Disasi header earns Palace deserved draw against Arsenal"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+          "publishedAt": "2026-12-27T23:03:37.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Disasi header earns Palace deserved draw against Arsenal",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T21:32:28.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T23:03:37.000Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-gz1j85",
+      "track": "sports",
+      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Joao Pedro scores hat-trick as Chelsea win at Coventry.",
+          "visual": {
+            "kind": "headline",
+            "text": "Joao Pedro scores hat-trick as Chelsea win at Coventry"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T21:32:14.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+          "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+          "publishedAt": "2026-12-27T16:07:39.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T21:32:14.000Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-1jz3lwj",
+      "track": "finance",
+      "title": "China warns of global economic chaos over US chip law",
+      "hook": "3 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: China warns of global economic chaos over US chip law.",
+          "visual": {
+            "kind": "headline",
+            "text": "China warns of global economic chaos over US chip law"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, Al Jazeera, TechCrunch.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T04:52:41.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "publishedAt": "2026-12-28T00:09:28.000Z"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "publishedAt": "2026-12-27T22:15:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T04:52:41.000Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-ggfous",
+      "track": "finance",
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Britain’s safeguards against AI attacks are too weak | Letters.",
+          "visual": {
+            "kind": "headline",
+            "text": "Britain’s safeguards against AI attacks are too weak | Letters"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including MarketWatch, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-28T00:30:00.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+          "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+          "publishedAt": "2026-12-27T16:03:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "generatedAt": "2026-12-28T06:54:37.273Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -430,137 +540,82 @@
       ],
       "location": null,
       "publishedAt": "2026-12-27T19:16:26.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1b59uzo",
-      "track": "finance",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Vodafone says cyberattack affected ‘limited information about some customers’.",
-          "visual": {
-            "kind": "headline",
-            "text": "Vodafone says cyberattack affected ‘limited information about some customers’"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including TechCrunch, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-          "publishedAt": "2026-12-27T17:18:49.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-          "publishedAt": "2026-12-27T15:18:24.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T17:18:49.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-5wu3e3",
-      "track": "finance",
-      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Britain’s safeguards against AI attacks are too weak | Letters.",
-          "visual": {
-            "kind": "headline",
-            "text": "Britain’s safeguards against AI attacks are too weak | Letters"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-          "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-          "publishedAt": "2026-12-27T16:03:10.000Z"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-27T15:30:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T16:03:10.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-ci6pxq",
+      "id": "politics-1ojzfe6",
       "track": "politics",
-      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "hook": "3 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Lawmakers warn Trump not to attack Cuba as US flexes its muscle.",
+          "visual": {
+            "kind": "headline",
+            "text": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including The Guardian, Fox News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "publishedAt": "2026-12-27T21:47:29.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+          "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+          "publishedAt": "2026-12-27T21:37:04.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "publishedAt": "2026-12-27T21:12:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-27T21:47:29.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1owvea9",
+      "track": "politics",
+      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -571,10 +626,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: ‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government.",
+          "text": "The topic, in the outlets' own headline: Public sector workers can't afford pay cuts, TUC leader warns.",
           "visual": {
             "kind": "headline",
-            "text": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK governme"
+            "text": "Public sector workers can't afford pay cuts, TUC leader warns"
           }
         },
         {
@@ -600,28 +655,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T18:22:24.000Z"
+          "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+          "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T04:29:56.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-          "publishedAt": "2026-12-27T15:25:24.000Z"
+          "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+          "publishedAt": "2026-12-28T00:01:05.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T18:22:24.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-28T04:29:56.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-bc9t96",
+      "id": "politics-jxwp4k",
       "track": "politics",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -632,14 +687,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US ambassador says Cuba's regime is 'shaky' as military activity draws attention.",
+          "text": "The topic, in the outlets' own headline: Trump threatens US remittance ban to stop alleged Somali ‘scammers’.",
           "visual": {
             "kind": "headline",
-            "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+            "text": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, Fox News.",
+          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -660,51 +715,51 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T08:33:11.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+          "publishedAt": "2026-12-27T20:45:19.000Z"
         },
         {
           "outlet": "Fox News",
-          "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-          "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
-          "publishedAt": "2026-12-26T15:25:28.000Z"
+          "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+          "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+          "publishedAt": "2026-12-27T17:53:39.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T08:33:11.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-27T20:45:19.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-so0oov",
-      "track": "politics",
-      "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
-      "hook": "1 outlet on this politics story",
+      "id": "world-j96c1",
+      "track": "world",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "hook": "5 outlets on this world story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a world story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects.",
+          "text": "The topic, in the outlets' own headline: Serbia’s Saicic set to win presidential vote.",
           "visual": {
             "kind": "headline",
-            "text": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects"
+            "text": "Serbia’s Saicic set to win presidential vote"
           }
         },
         {
-          "text": "It's being reported by Fox News.",
+          "text": "5 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "5",
+            "label": "outlets covering this"
           }
         },
         {
@@ -721,15 +776,106 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Fox News",
-          "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
-          "url": "https://www.foxnews.com/politics/doj-says-trump-critics-trying-judge-shop-block-capital-construction-projects",
-          "publishedAt": "2026-12-27T18:38:14.000Z"
+          "outlet": "BBC News",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T03:10:33.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Serbia’s Saicic set to win presidential vote",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+          "publishedAt": "2026-12-28T00:37:14.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "publishedAt": "2026-12-27T22:33:48.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-27T20:31:00.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "publishedAt": "2026-12-27T07:31:29.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T18:38:14.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "publishedAt": "2026-12-28T03:10:33.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-fhsk9n",
+      "track": "world",
+      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Singapore charges Megaspeed with illegally transferring Nvidia chips.",
+          "visual": {
+            "kind": "headline",
+            "text": "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including NPR, BBC News, Al Jazeera.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "publishedAt": "2026-12-28T06:31:56.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T03:37:58.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "publishedAt": "2026-12-28T03:36:30.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T06:31:56.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -738,7 +884,7 @@
       "id": "world-ma5yg9",
       "track": "world",
       "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "hook": "4 outlets on this world story",
+      "hook": "3 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -755,10 +901,10 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including BBC News, Al Jazeera, NPR.",
+          "text": "3 outlets are covering it, including BBC News, NPR, DW.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -782,12 +928,6 @@
           "publishedAt": "2026-12-27T17:51:10.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-          "publishedAt": "2026-12-27T16:17:30.000Z"
-        },
-        {
           "outlet": "NPR",
           "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
           "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -802,216 +942,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-27T17:51:10.000Z",
-      "generatedAt": "2026-12-27T20:46:17.757Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-ggz74b",
-      "track": "world",
-      "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Stampede kills concertgoers at french rapper Tiakola’s Cameroon show.",
-          "visual": {
-            "kind": "headline",
-            "text": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including The Guardian, BBC News, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "publishedAt": "2026-12-27T16:48:23.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T15:37:15.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-          "publishedAt": "2026-12-27T15:21:37.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T16:48:23.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-18qu6rf",
-      "track": "world",
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Ebola cases soar to 14,000 in DR Congo.",
-          "visual": {
-            "kind": "headline",
-            "text": "Ebola cases soar to 14,000 in DR Congo"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including NPR, Al Jazeera, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-          "publishedAt": "2026-12-27T19:07:38.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Ebola cases soar to 14,000 in DR Congo",
-          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-          "publishedAt": "2026-12-27T18:01:45.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-26T10:48:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T19:07:38.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-10293d6",
+      "id": "india-1p8g512",
       "track": "india",
-      "title": "Congress, GFP and RGP finalise alliance for Goa polls",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Congress, GFP and RGP finalise alliance for Goa polls.",
-          "visual": {
-            "kind": "headline",
-            "text": "Congress, GFP and RGP finalise alliance for Goa polls"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Congress, GFP and RGP finalise alliance for Goa polls",
-          "url": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
-          "publishedAt": "2026-12-27T18:33:04.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Congress Allies With 2 Goan Parties Ahead Of 2027 Assembly Polls",
-          "url": "https://www.ndtv.com/india-news/karnataka-cm-shivakumar-finalises-congress-alliance-with-goa-forward-party-revolutionary-goans-party-12518830#publisher=newsstand",
-          "publishedAt": "2026-12-27T17:33:06.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Congress seals alliance with GFP, RGP for 2027 Goa assembly elections",
-          "url": "https://timesofindia.indiatimes.com/india/congress-seals-alliance-with-gfp-rgp-for-2027-goa-assembly-elections/articleshow/137084614.cms",
-          "publishedAt": "2026-12-27T15:00:55.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T18:33:04.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-a8ei2k",
-      "track": "india",
-      "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+      "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1022,14 +961,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: TDB president K. Jayakumar dies following collapse at Sabarimala.",
+          "text": "The topic, in the outlets' own headline: LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return.",
           "visual": {
             "kind": "headline",
-            "text": "TDB president K. Jayakumar dies following collapse at Sabarimala"
+            "text": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1051,28 +990,28 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
-          "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-          "publishedAt": "2026-12-27T19:30:46.000Z"
+          "title": "Sheikh Hasina crosses into Bangladesh through Petrapole land port, two years after fleeing to India",
+          "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+          "publishedAt": "2026-12-28T06:48:35.000Z"
         },
         {
-          "outlet": "Times of India",
-          "title": "TDB president K Jayakumar dies after collapsing on Sabarimala trek",
-          "url": "https://timesofindia.indiatimes.com/india/tdb-president-k-jayakumar-dies-after-collapsing-on-sabarimala-trek/articleshow/137090602.cms",
-          "publishedAt": "2026-12-27T19:17:16.000Z"
+          "outlet": "Al Jazeera",
+          "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "publishedAt": "2026-12-28T02:00:39.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T19:30:46.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-28T06:48:35.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-af3d9w",
+      "id": "india-62qj7l",
       "track": "india",
-      "title": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament",
+      "title": "Winter Session of Parliament Day 5 LIVE: Zero Hour begins in Lok Sabha; tribal issues to b",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1083,10 +1022,71 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: ‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament.",
+          "text": "The topic, in the outlets' own headline: Winter Session of Parliament Day 5 LIVE: Zero Hour begins in Lok Sabha; tribal issues to be taken up next.",
           "visual": {
             "kind": "headline",
-            "text": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliamen"
+            "text": "Winter Session of Parliament Day 5 LIVE: Zero Hour begins in Lok Sabha; tribal issues to"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Winter Session of Parliament Day 5 LIVE: Zero Hour begins in Lok Sabha; tribal issues to be taken up next",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+          "publishedAt": "2026-12-28T06:44:55.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate Tribal Rights Today Amid Government-Opposition Face-Off",
+          "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand",
+          "publishedAt": "2026-12-28T05:43:52.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T06:44:55.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 31,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-rhxqig",
+      "track": "india",
+      "title": "Meghalaya coal mine blast: 3 arrested in illegal rat-hole mining case",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Meghalaya coal mine blast: 3 arrested in illegal rat-hole mining case.",
+          "visual": {
+            "kind": "headline",
+            "text": "Meghalaya coal mine blast: 3 arrested in illegal rat-hole mining case"
           }
         },
         {
@@ -1112,28 +1112,28 @@
       "sources": [
         {
           "outlet": "Times of India",
-          "title": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament",
-          "url": "https://timesofindia.indiatimes.com/india/legally-untenable-hc-sets-aside-order-allowing-jailed-mp-amritpal-to-attend-parliament/articleshow/137090761.cms",
-          "publishedAt": "2026-12-27T19:28:14.000Z"
+          "title": "Meghalaya coal mine blast: 3 arrested in illegal rat-hole mining case",
+          "url": "https://timesofindia.indiatimes.com/india/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/articleshow/137096813.cms",
+          "publishedAt": "2026-12-28T04:32:17.000Z"
         },
         {
           "outlet": "NDTV",
-          "title": "'Attending Parliament Not An Emergency': High Court Quashes Punjab MP Amritpal Singh's Parole Order",
-          "url": "https://www.ndtv.com/india-news/punjab-and-haryana-hc-quashes-amritpal-singhs-custody-parole-bars-him-from-attending-parliament-session-12519137#publisher=newsstand",
-          "publishedAt": "2026-12-27T18:53:59.000Z"
+          "title": "3 Arrested In Meghalaya Coal Mine Blast Case, 2 Bodies Exhumed In Assam",
+          "url": "https://www.ndtv.com/india-news/3-arrested-in-meghalaya-coal-mine-blast-case-2-bodies-exhumed-in-assam-12519779#publisher=newsstand",
+          "publishedAt": "2026-12-28T03:58:59.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T19:28:14.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "publishedAt": "2026-12-28T04:32:17.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-1c5zpid",
+      "id": "science-10qi9h0",
       "track": "science",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1144,14 +1144,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Astronauts complete six-hour spacewalk to fix faulty pump on ISS.",
+          "text": "The topic, in the outlets' own headline: APOD: 2026 December 26 – Starry Night by Jean-François Millet.",
           "visual": {
             "kind": "headline",
-            "text": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS"
+            "text": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
           }
         },
         {
-          "text": "It's being reported by BBC News.",
+          "text": "It's being reported by NASA.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -1172,21 +1172,76 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T19:07:14.000Z"
+          "outlet": "NASA",
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "publishedAt": "2026-12-28T05:05:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T19:07:14.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-28T05:05:00.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-t545zq",
+      "id": "science-bi0l3l",
+      "track": "science",
+      "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Starwatch: Jupiter and Mars flank bright star Regulus.",
+          "visual": {
+            "kind": "headline",
+            "text": "Starwatch: Jupiter and Mars flank bright star Regulus"
+          }
+        },
+        {
+          "text": "It's being reported by The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+          "url": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
+          "publishedAt": "2026-12-28T06:00:14.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T06:00:14.000Z",
+      "generatedAt": "2026-12-28T06:54:37.274Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-9f8hsy",
       "track": "science",
       "title": "US storm continues to disrupt holiday travel",
       "hook": "1 outlet on this science story",
@@ -1230,68 +1285,13 @@
           "outlet": "BBC News",
           "title": "US northeast braces for another powerful winter storm",
           "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T17:48:06.000Z"
+          "publishedAt": "2026-12-27T22:04:40.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-27T17:48:06.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
+      "publishedAt": "2026-12-27T22:04:40.000Z",
+      "generatedAt": "2026-12-28T06:54:37.275Z",
       "estDurationSec": 24,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1o3no6i",
-      "track": "science",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: APOD: 2026 December 26 – Starry Night by Jean-François Millet.",
-          "visual": {
-            "kind": "headline",
-            "text": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
-          }
-        },
-        {
-          "text": "It's being reported by NASA.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NASA",
-          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-          "publishedAt": "2026-12-27T05:05:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T05:05:00.000Z",
-      "generatedAt": "2026-12-27T20:46:17.758Z",
-      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     }
