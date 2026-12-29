@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T19:13:32.716Z",
+  "generatedAt": "2026-12-29T07:21:29.206Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-1vxrlob",
+      "id": "technology-1ikesrs",
       "track": "technology",
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "hook": "3 outlets on this technology story",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "hook": "4 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -16,17 +16,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump says he will not veto bill to toughen controls on AI chip exports.",
+          "text": "The topic, in the outlets' own headline: Megaspeed now faces criminal charges in Singapore.",
           "visual": {
             "kind": "headline",
-            "text": "Trump says he will not veto bill to toughen controls on AI chip exports"
+            "text": "Megaspeed now faces criminal charges in Singapore"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Verge, BBC News, The Guardian.",
+          "text": "4 outlets are covering it, including TechCrunch, The Guardian, NPR.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -44,36 +44,42 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Verge",
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "publishedAt": "2026-12-28T15:13:10.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T08:29:23.000Z"
+          "outlet": "TechCrunch",
+          "title": "Megaspeed now faces criminal charges in Singapore",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+          "publishedAt": "2026-12-28T21:24:37.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-          "publishedAt": "2026-12-28T00:39:46.000Z"
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "publishedAt": "2026-12-28T14:35:19.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+          "publishedAt": "2026-12-28T11:48:20.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T03:37:58.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "generatedAt": "2026-12-28T19:13:32.715Z",
-      "estDurationSec": 30,
+      "publishedAt": "2026-12-28T21:24:37.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-18p0qbl",
+      "id": "technology-15m897f",
       "track": "technology",
-      "title": "The year the big tech backlash got real",
-      "hook": "3 outlets on this technology story",
+      "title": "2026 was the year that AI changed security forever",
+      "hook": "2 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -83,17 +89,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: The year the big tech backlash got real.",
+          "text": "The topic, in the outlets' own headline: 2026 was the year that AI changed security forever.",
           "visual": {
             "kind": "headline",
-            "text": "The year the big tech backlash got real"
+            "text": "2026 was the year that AI changed security forever"
           }
         },
         {
-          "text": "3 outlets are covering it, including Ars Technica, The Guardian, TechCrunch.",
+          "text": "2 outlets are covering it, including TechCrunch, Ars Technica.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -110,29 +116,23 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "publishedAt": "2026-12-28T22:30:28.000Z"
+        },
         {
           "outlet": "Ars Technica",
           "title": "2026 was the year that AI changed security forever",
           "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
           "publishedAt": "2026-12-28T13:00:38.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "The year the big tech backlash got real",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-          "publishedAt": "2026-12-26T16:00:26.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "publishedAt": "2026-12-25T23:25:29.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "generatedAt": "2026-12-28T19:13:32.715Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -192,129 +192,7 @@
       ],
       "location": null,
       "publishedAt": "2026-12-28T16:19:35.000Z",
-      "generatedAt": "2026-12-28T19:13:32.715Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1a67wjz",
-      "track": "sports",
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Rashford scores stunner as Man Utd beat Forest.",
-          "visual": {
-            "kind": "headline",
-            "text": "Rashford scores stunner as Man Utd beat Forest"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Rashford raising United from the depths would be a fine redemption arc",
-          "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-          "publishedAt": "2026-12-28T12:00:20.000Z"
-        },
-        {
-          "outlet": "BBC Sport",
-          "title": "How Rashford gave Man Utd something different in number nine role",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T23:21:05.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-28T12:00:20.000Z",
-      "generatedAt": "2026-12-28T19:13:32.715Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-tksl7w",
-      "track": "sports",
-      "title": "Jerry says changes coming for Cowboys in 2027, declines to reveal specifics",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Jerry says changes coming for Cowboys in 2027, declines to reveal specifics.",
-          "visual": {
-            "kind": "headline",
-            "text": "Jerry says changes coming for Cowboys in 2027, declines to reveal specifics"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including ESPN, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "ESPN",
-          "title": "Jerry says changes coming for Cowboys in 2027, declines to reveal specifics",
-          "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
-          "publishedAt": "2026-12-28T18:17:54.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Jones has never ‘felt stronger’ about making changes amid wreckage of Cowboys’ season",
-          "url": "https://www.theguardian.com/sport/2026/dec/28/jones-has-never-felt-stronger-about-making-changes-amid-wreckage-of-cowboys-season",
-          "publishedAt": "2026-12-28T17:03:04.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-28T18:17:54.000Z",
-      "generatedAt": "2026-12-28T19:13:32.715Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -322,7 +200,7 @@
     {
       "id": "sports-14oy49o",
       "track": "sports",
-      "title": "Anderson through but Self's dream run ends",
+      "title": "Second seed Van Veen out after superb Gurney comeback",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -333,10 +211,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Anderson through but Self's dream run ends.",
+          "text": "The topic, in the outlets' own headline: Second seed Van Veen out after superb Gurney comeback.",
           "visual": {
             "kind": "headline",
-            "text": "Anderson through but Self's dream run ends"
+            "text": "Second seed Van Veen out after superb Gurney comeback"
           }
         },
         {
@@ -362,28 +240,150 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Dream run ends for debutant Self as Anderson progresses in world championship",
+          "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
           "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-          "publishedAt": "2026-12-28T17:40:01.000Z"
+          "publishedAt": "2026-12-28T23:34:11.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Anderson through but Self's dream run ends",
+          "title": "Second seed Van Veen out after superb Gurney comeback",
           "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T16:22:33.000Z"
+          "publishedAt": "2026-12-28T23:10:35.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T17:40:01.000Z",
-      "generatedAt": "2026-12-28T19:13:32.715Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-28T23:34:11.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1ikesrs",
+      "id": "sports-17d2l36",
+      "track": "sports",
+      "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Fishery Lane claims shock 33-1 Welsh Grand National win.",
+          "visual": {
+            "kind": "headline",
+            "text": "Fishery Lane claims shock 33-1 Welsh Grand National win"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Fishery Lane wins Welsh Grand National as Drew celebrates sensational double",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live",
+          "publishedAt": "2026-12-28T15:46:47.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
+          "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T15:31:23.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T15:46:47.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-rznzbs",
+      "track": "sports",
+      "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale.",
+          "visual": {
+            "kind": "headline",
+            "text": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
+          "publishedAt": "2026-12-28T09:13:33.000Z"
+        },
+        {
+          "outlet": "BBC Sport",
+          "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+          "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T07:15:18.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-28T09:13:33.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-1vxrlob",
       "track": "finance",
-      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
       "hook": "3 outlets on this finance story",
       "segments": [
         {
@@ -394,14 +394,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Singapore charges Megaspeed for alleged transfers of Nvidia AI chips.",
+          "text": "The topic, in the outlets' own headline: Trump says he will not veto bill to toughen controls on AI chip exports.",
           "visual": {
             "kind": "headline",
-            "text": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips"
+            "text": "Trump says he will not veto bill to toughen controls on AI chip exports"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Guardian, NPR, BBC News.",
+          "text": "3 outlets are covering it, including The Verge, BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -422,28 +422,89 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-          "publishedAt": "2026-12-28T14:35:19.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-          "publishedAt": "2026-12-28T11:48:20.000Z"
+          "outlet": "The Verge",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "publishedAt": "2026-12-28T15:13:10.000Z"
         },
         {
           "outlet": "BBC News",
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T03:37:58.000Z"
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T08:29:23.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "publishedAt": "2026-12-28T00:39:46.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T14:35:19.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 30,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-ggfous",
+      "track": "finance",
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "hook": "2 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Britain’s safeguards against AI attacks are too weak | Letters.",
+          "visual": {
+            "kind": "headline",
+            "text": "Britain’s safeguards against AI attacks are too weak | Letters"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including MarketWatch, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-29T04:25:00.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+          "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+          "publishedAt": "2026-12-27T16:03:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-29T04:25:00.000Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -503,33 +564,100 @@
       ],
       "location": null,
       "publishedAt": "2026-12-28T18:13:00.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
+      "generatedAt": "2026-12-29T07:21:29.205Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-18qhfv",
-      "track": "finance",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "hook": "2 outlets on this finance story",
+      "id": "politics-s6c2rp",
+      "track": "politics",
+      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+      "hook": "3 outlets on this politics story",
       "segments": [
         {
-          "text": "Here's a finance story worth a minute of your time.",
+          "text": "Here's a politics story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Boxing Day sales footfall down 11% year on year.",
+          "text": "The topic, in the outlets' own headline: Potential 2028 Democrats seize on Trump’s Cuba strikes.",
           "visual": {
             "kind": "headline",
-            "text": "Boxing Day sales footfall down 11% year on year"
+            "text": "Potential 2028 Democrats seize on Trump’s Cuba strikes"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "text": "3 outlets are covering it, including BBC News, Politico, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T01:41:10.000Z"
+        },
+        {
+          "outlet": "Politico",
+          "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+          "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+          "publishedAt": "2026-12-29T01:30:00.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+          "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+          "publishedAt": "2026-12-28T15:37:54.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-29T01:41:10.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1ojzfe6",
+      "track": "politics",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Trump said Cuba's drones and weapons were a threat - what do analysts believe?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, Fox News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -550,101 +678,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-          "publishedAt": "2026-12-27T13:21:26.000Z"
-        },
-        {
           "outlet": "BBC News",
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T18:08:04.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T13:21:26.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1ojzfe6",
-      "track": "politics",
-      "title": "US launches strike on Cuba: What we know",
-      "hook": "5 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: US launches strike on Cuba: What we know.",
-          "visual": {
-            "kind": "headline",
-            "text": "US launches strike on Cuba: What we know"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including The Guardian, Fox News, Al Jazeera.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-          "publishedAt": "2026-12-28T18:37:22.000Z"
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T02:49:28.000Z"
         },
         {
           "outlet": "Fox News",
           "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
           "url": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting",
           "publishedAt": "2026-12-28T18:33:09.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-          "publishedAt": "2026-12-28T16:06:56.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-          "publishedAt": "2026-12-28T15:00:24.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "'Deeply concerning': Government calls for restraint as US strikes Cuba, warns of 'serious implications'",
-          "url": "https://timesofindia.indiatimes.com/india/deeply-concerning-government-calls-for-restrain-as-us-strikes-cuba-warns-of-serious-implications/articleshow/137112273.cms",
-          "publishedAt": "2026-12-28T13:36:17.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T18:37:22.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-29T02:49:28.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
@@ -704,76 +753,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-28T04:29:56.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-ci6pxq",
-      "track": "politics",
-      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: ‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government.",
-          "visual": {
-            "kind": "headline",
-            "text": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK governme"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T18:22:24.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-          "publishedAt": "2026-12-27T15:25:24.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-27T18:22:24.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-or1xjh",
+      "id": "world-yp3ohr",
       "track": "world",
-      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "title": "Why did Trump strike Cuba now?",
       "hook": "5 outlets on this world story",
       "segments": [
         {
@@ -784,14 +772,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump: Cuba was ‘a direct threat to our homeland’.",
+          "text": "The topic, in the outlets' own headline: Why did Trump strike Cuba now?.",
           "visual": {
             "kind": "headline",
-            "text": "Trump: Cuba was ‘a direct threat to our homeland’"
+            "text": "Why did Trump strike Cuba now?"
           }
         },
         {
-          "text": "5 outlets are covering it, including Al Jazeera, The Guardian, BBC News.",
+          "text": "5 outlets are covering it, including The Guardian, BBC News, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "5",
@@ -812,48 +800,48 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-          "publishedAt": "2026-12-28T17:52:55.000Z"
-        },
-        {
           "outlet": "The Guardian",
-          "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "publishedAt": "2026-12-28T17:40:38.000Z"
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+          "publishedAt": "2026-12-29T06:40:41.000Z"
         },
         {
           "outlet": "BBC News",
           "title": "Why has the US struck Cuba and what do we know so far?",
           "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T16:36:02.000Z"
+          "publishedAt": "2026-12-29T05:18:53.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Why did Trump strike Cuba now?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+          "publishedAt": "2026-12-28T22:34:25.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Trump made his case for Cuba strikes in press conference",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+          "publishedAt": "2026-12-28T22:23:02.000Z"
         },
         {
           "outlet": "Fox News",
           "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
           "url": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation",
           "publishedAt": "2026-12-28T15:00:22.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-          "publishedAt": "2026-12-28T12:24:34.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T17:52:55.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-29T06:40:41.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-19gron2",
+      "id": "world-1xwh3ws",
       "track": "world",
-      "title": "Cubans in Miami celebrate US strikes on Cuba",
-      "hook": "3 outlets on this world story",
+      "title": "World reacts to US strikes on Cuba",
+      "hook": "4 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -863,148 +851,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Cubans in Miami celebrate US strikes on Cuba.",
+          "text": "The topic, in the outlets' own headline: World reacts to US strikes on Cuba.",
           "visual": {
             "kind": "headline",
-            "text": "Cubans in Miami celebrate US strikes on Cuba"
+            "text": "World reacts to US strikes on Cuba"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Guardian, Al Jazeera, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-          "publishedAt": "2026-12-28T18:20:10.000Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Damage and destruction at Cuban site after US strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-          "publishedAt": "2026-12-28T18:20:01.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-          "publishedAt": "2026-12-28T16:42:44.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-28T18:20:10.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-52i6dt",
-      "track": "world",
-      "title": "Serbia's student movement declares victory in presidential election",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Serbia's student movement declares victory in presidential election.",
-          "visual": {
-            "kind": "headline",
-            "text": "Serbia's student movement declares victory in presidential election"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, The Guardian, DW.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T03:10:33.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-          "publishedAt": "2026-12-27T22:33:48.000Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Serbia's student movement declares victory in presidential election",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-27T20:31:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-28T03:10:33.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-24diu1",
-      "track": "india",
-      "title": "Seven Nagas gunned down in Manipur’s Kamjong district",
-      "hook": "4 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Seven Nagas gunned down in Manipur’s Kamjong district.",
-          "visual": {
-            "kind": "headline",
-            "text": "Seven Nagas gunned down in Manipur’s Kamjong district"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including The Indian Express, NDTV, The Hindu.",
+          "text": "4 outlets are covering it, including Al Jazeera, The Guardian, NPR.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -1025,42 +879,170 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Indian Express",
-          "title": "Seven Naga persons killed as suspected militants ambush vehicles in Manipur",
-          "url": "https://indianexpress.com/article/india/seven-naga-men-killed-as-suspected-militants-ambush-vehicles-in-manipur-11024696/",
-          "publishedAt": "2026-12-28T18:01:34.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Thousands march in Havana to condemn US military strikes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+          "publishedAt": "2026-12-29T05:22:18.000Z"
         },
         {
-          "outlet": "NDTV",
-          "title": "7 From Naga Community Killed In Ambush In Manipur's Kamjong, 2 Injured",
-          "url": "https://www.ndtv.com/india-news/7-from-naga-community-killed-in-ambush-in-manipurs-kamjong-2-injured-12523578#publisher=newsstand",
-          "publishedAt": "2026-12-28T17:52:23.000Z"
+          "outlet": "The Guardian",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "publishedAt": "2026-12-29T00:42:34.000Z"
         },
         {
-          "outlet": "The Hindu",
-          "title": "Seven Nagas gunned down in Manipur’s Kamjong district",
-          "url": "https://www.thehindu.com/news/national/manipur/nagas-gunned-down-in-manipur-kamjong-district/article71866301.ece",
-          "publishedAt": "2026-12-28T17:41:23.000Z"
+          "outlet": "NPR",
+          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+          "publishedAt": "2026-12-28T23:12:47.000Z"
         },
         {
-          "outlet": "Times of India",
-          "title": "Manipur violence: 7 Naga people killed, 1 injured in suspected militant attack in Kamjong",
-          "url": "https://timesofindia.indiatimes.com/india/manipur-violence-7-naga-people-killed-1-injured-in-suspected-militant-attack-in-kamjong/articleshow/137117761.cms",
-          "publishedAt": "2026-12-28T17:22:52.000Z"
+          "outlet": "Fox News",
+          "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+          "url": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
+          "publishedAt": "2026-12-28T12:44:11.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T18:01:34.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
+      "publishedAt": "2026-12-29T05:22:18.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-8jrfn7",
+      "track": "world",
+      "title": "Why did the US attack Cuba?",
+      "hook": "3 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Why did the US attack Cuba?.",
+          "visual": {
+            "kind": "headline",
+            "text": "Why did the US attack Cuba?"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including Al Jazeera, NPR, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "What does the US stand to gain from attacking Cuba?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-29T01:54:56.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+          "publishedAt": "2026-12-28T19:34:09.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Why has the US launched an attack on Cuba?",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T14:19:07.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-29T01:54:56.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-ddpvqj",
+      "track": "india",
+      "title": "Sonamarg Hit By A Dozen Avalanches, Road Clearance Gets Urgent Push",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Sonamarg Hit By A Dozen Avalanches, Road Clearance Gets Urgent Push.",
+          "visual": {
+            "kind": "headline",
+            "text": "Sonamarg Hit By A Dozen Avalanches, Road Clearance Gets Urgent Push"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+          "publishedAt": "2026-12-29T06:06:53.000Z"
+        },
+        {
+          "outlet": "NDTV",
+          "title": "Massive Snowfall Leaves Sonamarg Cut Off, 157 Tourists Safely Evacuated",
+          "url": "https://www.ndtv.com/india-news/sonamarg-snowfall-sonamarg-tourists-10-feet-of-snow-blocked-roads-157-tourists-evacuated-from-sonamarg-12524543#publisher=newsstand",
+          "publishedAt": "2026-12-29T05:41:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-29T06:06:53.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-iy9men",
+      "id": "india-1mixg00",
       "track": "india",
-      "title": "Extreme snowfall kills at least nine in Kashmir region",
-      "hook": "3 outlets on this india story",
+      "title": "Parliament Winter Session 2026 LIVE: After Lok Sabha, Rajya Sabha To Discuss Tribal Rights",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -1070,17 +1052,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Extreme snowfall kills at least nine in Kashmir region.",
+          "text": "The topic, in the outlets' own headline: Parliament Winter Session 2026 LIVE: After Lok Sabha, Rajya Sabha To Discuss Tribal Rights, BJP Whips MPs To Attend.",
           "visual": {
             "kind": "headline",
-            "text": "Extreme snowfall kills at least nine in Kashmir region"
+            "text": "Parliament Winter Session 2026 LIVE: After Lok Sabha, Rajya Sabha To Discuss Tribal Righ"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Indian Express, BBC News, The Guardian.",
+          "text": "2 outlets are covering it, including The Hindu, NDTV.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -1098,102 +1080,90 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Indian Express",
-          "title": "Kashmir snowfall: Railways facilitates 42,000 passengers, operates 13 special trains in 3 days",
-          "url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-42000-passengers-13-special-trains-11024616/",
-          "publishedAt": "2026-12-28T15:20:11.000Z"
+          "outlet": "The Hindu",
+          "title": "Winter Session of Parliament Day 6 LIVE updates: Disaster preparedness measures led to sharp decline in deaths, says Nityanand Rai",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+          "publishedAt": "2026-12-29T07:08:30.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-          "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T10:32:44.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Extreme snowfall kills at least nine in Kashmir region",
-          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-          "publishedAt": "2026-12-28T09:36:50.000Z"
+          "outlet": "NDTV",
+          "title": "Parliament Winter Session 2026 LIVE: After Lok Sabha, Rajya Sabha To Discuss Tribal Rights, BJP Whips MPs To Attend",
+          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand",
+          "publishedAt": "2026-12-29T03:51:07.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T15:20:11.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-jwk66v",
-      "track": "india",
-      "title": "Sheikh Hasina came to India legally, decided to go back ‘of her own will’",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Sheikh Hasina came to India legally, decided to go back ‘of her own will’.",
-          "visual": {
-            "kind": "headline",
-            "text": "Sheikh Hasina came to India legally, decided to go back ‘of her own will’"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including Times of India, BBC News, The Indian Express.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Times of India",
-          "title": "Evening news brief: Hasina’s return bid ends at Bangladesh border, Rahul-Rijiju clash in LS, US strikes Cuban military facilities & more",
-          "url": "https://timesofindia.indiatimes.com/india/evening-news-brief-hasinas-return-bid-ends-at-bangladesh-border-rahul-rijiju-clash-in-ls-us-strikes-cuban-military-facilities-more/articleshow/137110429.cms",
-          "publishedAt": "2026-12-28T13:01:45.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T10:58:53.000Z"
-        },
-        {
-          "outlet": "The Indian Express",
-          "title": "Sheikh Hasina came to India legally, decided to go back ‘of her own will’",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-return-request-vikram-misri-india-sources-extradition-bangladesh-11023917/",
-          "publishedAt": "2026-12-28T08:36:32.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-28T13:01:45.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
+      "publishedAt": "2026-12-29T07:08:30.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
       "estDurationSec": 30,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-10qi9h0",
+      "id": "india-1652a25",
+      "track": "india",
+      "title": "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home.",
+          "visual": {
+            "kind": "headline",
+            "text": "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home",
+          "url": "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece",
+          "publishedAt": "2026-12-29T07:06:41.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "Bangladesh summons Indian High Commissioner day after former PM Sheikh Hasina's failed return bid",
+          "url": "https://timesofindia.indiatimes.com/india/bangladesh-summons-indian-high-commissioner-day-after-former-pm-sheikh-hasinas-failed-return-bid/articleshow/137128939.cms",
+          "publishedAt": "2026-12-29T05:43:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-29T07:06:41.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1k84ne1",
       "track": "science",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1204,10 +1174,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: APOD: 2026 December 26 – Starry Night by Jean-François Millet.",
+          "text": "The topic, in the outlets' own headline: APOD: 2026 December 29 – The Rings and Moons of Uranus.",
           "visual": {
             "kind": "headline",
-            "text": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
+            "text": "APOD: 2026 December 29 – The Rings and Moons of Uranus"
           }
         },
         {
@@ -1233,22 +1203,22 @@
       "sources": [
         {
           "outlet": "NASA",
-          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-          "publishedAt": "2026-12-28T05:05:00.000Z"
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "publishedAt": "2026-12-29T05:05:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T05:05:00.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 25,
+      "publishedAt": "2026-12-29T05:05:00.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-xn3nja",
+      "id": "science-1xc9ksz",
       "track": "science",
-      "title": "Starry stories to steer by | Letter",
+      "title": "Cushendun teenager joins project to save hometown coastline",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1259,10 +1229,65 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Starry stories to steer by | Letter.",
+          "text": "The topic, in the outlets' own headline: Cushendun teenager joins project to save hometown coastline.",
           "visual": {
             "kind": "headline",
-            "text": "Starry stories to steer by | Letter"
+            "text": "Cushendun teenager joins project to save hometown coastline"
+          }
+        },
+        {
+          "text": "It's being reported by BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Cushendun teenager joins project to save hometown coastline",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T06:58:34.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-29T06:58:34.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-af358d",
+      "track": "science",
+      "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Best of 2026: Can red light masks really slow ageing? – podcast.",
+          "visual": {
+            "kind": "headline",
+            "text": "Best of 2026: Can red light masks really slow ageing? – podcast"
           }
         },
         {
@@ -1288,70 +1313,15 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Starry stories to steer by | Letter",
-          "url": "https://www.theguardian.com/science/2026/dec/28/starry-stories-to-steer-by",
-          "publishedAt": "2026-12-28T17:03:45.000Z"
+          "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
+          "url": "https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast",
+          "publishedAt": "2026-12-29T05:00:39.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-28T17:03:45.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 24,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-14j6y4p",
-      "track": "science",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Strange distortions in cosmic light could unmask dark matter.",
-          "visual": {
-            "kind": "headline",
-            "text": "Strange distortions in cosmic light could unmask dark matter"
-          }
-        },
-        {
-          "text": "It's being reported by ScienceDaily.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "ScienceDaily",
-          "title": "Strange distortions in cosmic light could unmask dark matter",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-          "publishedAt": "2026-12-28T16:53:48.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-28T16:53:48.000Z",
-      "generatedAt": "2026-12-28T19:13:32.716Z",
-      "estDurationSec": 25,
+      "publishedAt": "2026-12-29T05:00:39.000Z",
+      "generatedAt": "2026-12-29T07:21:29.206Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     }
