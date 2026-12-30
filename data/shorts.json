@@ -1,7 +1,141 @@
 {
-  "generatedAt": "2026-12-30T16:16:55.701Z",
+  "generatedAt": "2026-12-30T22:20:54.270Z",
   "mode": "live",
   "shorts": [
+    {
+      "id": "technology-scs1pm",
+      "track": "technology",
+      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "hook": "4 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Snap agrees to pay up to $500m over teen safety and usage limits.",
+          "visual": {
+            "kind": "headline",
+            "text": "Snap agrees to pay up to $500m over teen safety and usage limits"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including Al Jazeera, BBC News, The Verge.",
+          "visual": {
+            "kind": "number",
+            "value": "4",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+          "publishedAt": "2026-12-30T19:21:53.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T18:02:06.000Z"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "publishedAt": "2026-12-30T17:04:09.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+          "publishedAt": "2026-12-30T16:26:17.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T19:21:53.000Z",
+      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-1fx5vdg",
+      "track": "technology",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "hook": "2 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur.",
+          "visual": {
+            "kind": "headline",
+            "text": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+          "publishedAt": "2026-12-30T19:53:28.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T15:32:19.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T19:53:28.000Z",
+      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
     {
       "id": "technology-6162cz",
       "track": "technology",
@@ -58,137 +192,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T14:28:47.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
+      "generatedAt": "2026-12-30T22:20:54.269Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-z937mi",
-      "track": "technology",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t ",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work.",
-          "visual": {
-            "kind": "headline",
-            "text": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including TechCrunch, The Verge.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-          "publishedAt": "2026-12-30T00:02:26.000Z"
-        },
-        {
-          "outlet": "The Verge",
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "publishedAt": "2026-12-29T23:02:50.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T00:02:26.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-ar62em",
-      "track": "technology",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: AI will get cheaper to use, and pricier to build, in 2027.",
-          "visual": {
-            "kind": "headline",
-            "text": "AI will get cheaper to use, and pricier to build, in 2027"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, TechCrunch.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Big tech backlash, and even more datacenters: predictions for 2027",
-          "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
-          "publishedAt": "2026-12-29T16:29:11.000Z"
-        },
-        {
-          "outlet": "TechCrunch",
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "publishedAt": "2026-12-29T15:45:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-29T16:29:11.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-16elyay",
+      "id": "sports-1nkzl8s",
       "track": "sports",
-      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "title": "Aston Villa vs Liverpool LIVE: Premier League",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -199,14 +211,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Fleming is a coach, not a magician - he needs time to fix England's top seven.",
+          "text": "The topic, in the outlets' own headline: Aston Villa vs Liverpool LIVE: Premier League.",
           "visual": {
             "kind": "headline",
-            "text": "Fleming is a coach, not a magician - he needs time to fix England's top seven"
+            "text": "Aston Villa vs Liverpool LIVE: Premier League"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -228,21 +240,82 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
-          "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
-          "publishedAt": "2026-12-30T12:00:21.000Z"
+          "title": "Aston Villa v Liverpool: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+          "publishedAt": "2026-12-30T22:14:58.000Z"
         },
         {
-          "outlet": "BBC Sport",
-          "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-29T19:13:29.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Aston Villa vs Liverpool LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+          "publishedAt": "2026-12-30T17:15:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T12:00:21.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
-      "estDurationSec": 30,
+      "publishedAt": "2026-12-30T22:14:58.000Z",
+      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-1pcmpq7",
+      "track": "sports",
+      "title": "Loughnane breaks McCoy's record for most winners in a year",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Loughnane breaks McCoy's record for most winners in a year.",
+          "visual": {
+            "kind": "headline",
+            "text": "Loughnane breaks McCoy's record for most winners in a year"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Loughnane breaks McCoy's record for most winners in a year",
+          "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T19:30:19.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+          "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+          "publishedAt": "2026-12-30T18:23:17.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T19:30:19.000Z",
+      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -302,76 +375,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T09:34:42.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
       "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-dvicft",
-      "track": "sports",
-      "title": "Cross ends Greaves' dream run as Littler marches on",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Cross ends Greaves' dream run as Littler marches on.",
-          "visual": {
-            "kind": "headline",
-            "text": "Cross ends Greaves' dream run as Littler marches on"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Cross ends Greaves' dream run as Littler marches on",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-29T23:45:50.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross",
-          "url": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
-          "publishedAt": "2026-12-29T22:36:20.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-29T23:45:50.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
-      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "finance-nblgg9",
       "track": "finance",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -382,10 +394,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows.",
+          "text": "The topic, in the outlets' own headline: Can Gucci boss stay on after ‘self-damaging’ comments about customers?.",
           "visual": {
             "kind": "headline",
-            "text": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+            "text": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?"
           }
         },
         {
@@ -411,89 +423,28 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-          "publishedAt": "2026-12-30T15:42:55.000Z"
+          "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+          "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+          "publishedAt": "2026-12-30T18:02:05.000Z"
         },
         {
           "outlet": "BBC News",
           "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
           "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T15:10:12.000Z"
+          "publishedAt": "2026-12-30T16:27:31.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T15:42:55.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-30T18:02:05.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-3k9cu7",
+      "id": "finance-foo0qi",
       "track": "finance",
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading.",
-          "visual": {
-            "kind": "headline",
-            "text": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-          "publishedAt": "2026-12-29T17:22:00.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-          "publishedAt": "2026-12-29T10:00:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-29T17:22:00.000Z",
-      "generatedAt": "2026-12-30T16:16:55.700Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-1anoaux",
-      "track": "finance",
-      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people off",
+      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
       "hook": "1 outlet on this finance story",
       "segments": [
         {
@@ -504,10 +455,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk.",
+          "text": "The topic, in the outlets' own headline: Stocks got cheaper in 2026 without falling. But don’t get too excited yet..",
           "visual": {
             "kind": "headline",
-            "text": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people o"
+            "text": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
           }
         },
         {
@@ -533,23 +484,78 @@
       "sources": [
         {
           "outlet": "MarketWatch",
-          "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-          "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-30T16:04:00.000Z"
+          "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+          "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-30T20:21:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T16:04:00.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
+      "publishedAt": "2026-12-30T20:21:00.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-j0q9nj",
+      "track": "finance",
+      "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in sa",
+      "hook": "1 outlet on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: ‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?.",
+          "visual": {
+            "kind": "headline",
+            "text": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in "
+          }
+        },
+        {
+          "text": "It's being reported by MarketWatch.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+          "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-30T20:15:00.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T20:15:00.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
       "estDurationSec": 30,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-141hte5",
+      "id": "politics-1ndfdzj",
       "track": "politics",
-      "title": "What’s next after the Cuba strikes",
-      "hook": "4 outlets on this politics story",
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -559,17 +565,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What’s next after the Cuba strikes.",
+          "text": "The topic, in the outlets' own headline: ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel.",
           "visual": {
             "kind": "headline",
-            "text": "What’s next after the Cuba strikes"
+            "text": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel"
           }
         },
         {
-          "text": "4 outlets are covering it, including Fox News, NPR, BBC News.",
+          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -587,42 +593,30 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "Al Jazeera",
+          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+          "publishedAt": "2026-12-30T21:02:50.000Z"
+        },
+        {
           "outlet": "Fox News",
-          "title": "The cop killer, bombers and left-wing terrorists protected by Cuba",
-          "url": "https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
-          "publishedAt": "2026-12-30T11:00:12.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Five moments that defined the U.S.-Cuba relationship",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-          "publishedAt": "2026-12-30T10:45:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-29T21:34:32.000Z"
-        },
-        {
-          "outlet": "Politico",
-          "title": "What’s next after the Cuba strikes",
-          "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-          "publishedAt": "2026-12-29T10:45:00.000Z"
+          "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
+          "url": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
+          "publishedAt": "2026-12-30T15:42:08.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T11:00:12.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-30T21:02:50.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-13egzvu",
+      "id": "politics-1glb4nj",
       "track": "politics",
-      "title": "By attacking Cuba, what is Trump trying to achieve?",
-      "hook": "4 outlets on this politics story",
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -632,17 +626,78 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: By attacking Cuba, what is Trump trying to achieve?.",
+          "text": "The topic, in the outlets' own headline: New Ukraine peace talks possible in January, Kremlin says.",
           "visual": {
             "kind": "headline",
-            "text": "By attacking Cuba, what is Trump trying to achieve?"
+            "text": "New Ukraine peace talks possible in January, Kremlin says"
           }
         },
         {
-          "text": "4 outlets are covering it, including Fox News, DW, BBC News.",
+          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "New Ukraine peace talks possible in January, Kremlin says",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+          "publishedAt": "2026-12-30T20:26:15.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+          "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+          "publishedAt": "2026-12-30T17:30:37.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T20:26:15.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-13egzvu",
+      "track": "politics",
+      "title": "What’s next after the Cuba strikes",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: What’s next after the Cuba strikes.",
+          "visual": {
+            "kind": "headline",
+            "text": "What’s next after the Cuba strikes"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Fox News, Politico.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -666,56 +721,44 @@
           "publishedAt": "2026-12-30T13:00:42.000Z"
         },
         {
-          "outlet": "DW",
-          "title": "By attacking Cuba, what is Trump trying to achieve?",
-          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-29T21:04:00.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-29T01:41:10.000Z"
-        },
-        {
           "outlet": "Politico",
-          "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-          "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
-          "publishedAt": "2026-12-29T01:30:00.000Z"
+          "title": "What’s next after the Cuba strikes",
+          "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
+          "publishedAt": "2026-12-29T10:45:00.000Z"
         }
       ],
       "location": null,
       "publishedAt": "2026-12-30T13:00:42.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 27,
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-1132c9h",
-      "track": "politics",
-      "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-      "hook": "2 outlets on this politics story",
+      "id": "world-10p1frs",
+      "track": "world",
+      "title": "By attacking Cuba, what is Trump trying to achieve?",
+      "hook": "4 outlets on this world story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a world story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report.",
+          "text": "The topic, in the outlets' own headline: By attacking Cuba, what is Trump trying to achieve?.",
           "visual": {
             "kind": "headline",
-            "text": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report"
+            "text": "By attacking Cuba, what is Trump trying to achieve?"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
+          "text": "4 outlets are covering it, including BBC News, Fox News, NPR.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -733,22 +776,34 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
-          "publishedAt": "2026-12-30T16:00:25.000Z"
+          "outlet": "BBC News",
+          "title": "What reasons are US leaders giving for Cuba strikes?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T11:43:44.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-          "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-          "publishedAt": "2026-12-30T12:53:38.000Z"
+          "outlet": "Fox News",
+          "title": "The cop killer, bombers and left-wing terrorists protected by Cuba",
+          "url": "https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
+          "publishedAt": "2026-12-30T11:00:12.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Five moments that defined the U.S.-Cuba relationship",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+          "publishedAt": "2026-12-30T10:45:00.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "By attacking Cuba, what is Trump trying to achieve?",
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-29T21:04:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T16:00:25.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-30T11:43:44.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -773,7 +828,7 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including The Guardian, NPR, Fox News.",
+          "text": "3 outlets are covering it, including Al Jazeera, NPR, Fox News.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -794,10 +849,10 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "publishedAt": "2026-12-30T15:41:22.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+          "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+          "publishedAt": "2026-12-30T16:57:55.000Z"
         },
         {
           "outlet": "NPR",
@@ -813,8 +868,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T15:41:22.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
+      "publishedAt": "2026-12-30T16:57:55.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -881,36 +936,36 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T13:29:00.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-lq9rtd",
-      "track": "world",
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "hook": "2 outlets on this world story",
+      "id": "india-w2tzux",
+      "track": "india",
+      "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio membe",
+      "hook": "3 outlets on this india story",
       "segments": [
         {
-          "text": "Here's a world story worth a minute of your time.",
+          "text": "Here's a india story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire.",
+          "text": "The topic, in the outlets' own headline: Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member.",
           "visual": {
             "kind": "headline",
-            "text": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire"
+            "text": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio mem"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, BBC News.",
+          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -928,29 +983,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-          "publishedAt": "2026-12-30T15:31:35.000Z"
+          "outlet": "The Hindu",
+          "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+          "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+          "publishedAt": "2026-12-30T19:35:03.000Z"
         },
         {
-          "outlet": "BBC News",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T13:14:06.000Z"
+          "outlet": "NDTV",
+          "title": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
+          "url": "https://www.ndtv.com/india-news/delimitation-commission-formed-poll-body-chief-gyanesh-kumar-ex-top-court-judge-part-of-commission-formed-to-redraw-constituencies-12532440#publisher=newsstand",
+          "publishedAt": "2026-12-30T19:24:09.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
+          "url": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms",
+          "publishedAt": "2026-12-30T18:26:32.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T15:31:35.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-30T19:35:03.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1eyexbf",
+      "id": "india-shei0y",
       "track": "india",
-      "title": "\"Would Contest Against Him If Given Chance\": Mohammed Shami's Estranged Wife",
+      "title": "Jaishankar may go to Israel in January",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -961,10 +1022,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: \"Would Contest Against Him If Given Chance\": Mohammed Shami's Estranged Wife.",
+          "text": "The topic, in the outlets' own headline: Jaishankar may go to Israel in January.",
           "visual": {
             "kind": "headline",
-            "text": "\"Would Contest Against Him If Given Chance\": Mohammed Shami's Estranged Wife"
+            "text": "Jaishankar may go to Israel in January"
           }
         },
         {
@@ -990,28 +1051,28 @@
       "sources": [
         {
           "outlet": "NDTV",
-          "title": "\"Would Contest Against Him If Given Chance\": Mohammed Shami's Estranged Wife",
-          "url": "https://www.ndtv.com/india-news/would-contest-against-him-if-given-chance-mohammed-shamis-estranged-wife-12531233#publisher=newsstand",
-          "publishedAt": "2026-12-30T15:10:14.000Z"
+          "title": "S Jaishankar Likely To Visit Jordan, Palestine, Israel Next Month: Report",
+          "url": "https://www.ndtv.com/india-news/s-jaishankar-likely-to-visit-jordan-palestine-israel-next-month-report-12532584#publisher=newsstand",
+          "publishedAt": "2026-12-30T20:57:03.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "'Couldn't even look after his wife, child': Mohammed Shami's ex-wife hints at contesting UP polls",
-          "url": "https://timesofindia.indiatimes.com/india/intention-is-there-ex-wife-hasin-jahan-hints-at-contesting-up-polls-against-mohammed-shami-in-2027/articleshow/137169862.cms",
-          "publishedAt": "2026-12-30T12:01:54.000Z"
+          "title": "Jaishankar may go to Israel in January",
+          "url": "https://timesofindia.indiatimes.com/india/jaishankar-may-go-to-israel-in-january/articleshow/137182201.cms",
+          "publishedAt": "2026-12-30T20:48:12.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T15:10:14.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 28,
+      "publishedAt": "2026-12-30T20:57:03.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1jo405o",
+      "id": "india-1b3xf4k",
       "track": "india",
-      "title": "JNU Student Went For Movie, Returned Alone, Found Dead At Hostel Hours Later",
+      "title": "\"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Clai",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1022,10 +1083,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: JNU Student Went For Movie, Returned Alone, Found Dead At Hostel Hours Later.",
+          "text": "The topic, in the outlets' own headline: \"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Claim.",
           "visual": {
             "kind": "headline",
-            "text": "JNU Student Went For Movie, Returned Alone, Found Dead At Hostel Hours Later"
+            "text": "\"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Cl"
           }
         },
         {
@@ -1051,81 +1112,20 @@
       "sources": [
         {
           "outlet": "NDTV",
-          "title": "JNU Student Went For Movie, Returned Alone, Found Dead At Hostel Hours Later",
-          "url": "https://www.ndtv.com/india-news/jnu-student-death-ravi-teja-barak-hostel-jnu-student-went-for-movie-returned-alone-found-dead-at-hostel-hours-later-12531127#publisher=newsstand",
-          "publishedAt": "2026-12-30T14:32:39.000Z"
+          "title": "\"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Claim",
+          "url": "https://www.ndtv.com/india-news/serious-misrepresentation-of-facts-adani-group-rejects-congress-adivasi-land-gift-claim-12531964#publisher=newsstand",
+          "publishedAt": "2026-12-30T20:07:39.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "Evening news wrap: JNU student found dead inside hostel; Akhilesh hints at alliance with Congress & more",
-          "url": "https://timesofindia.indiatimes.com/india/evening-news-wrap-jnu-student-found-dead-inside-hostel-akhilesh-hints-at-alliance-with-congress-more/articleshow/137168669.cms",
-          "publishedAt": "2026-12-30T11:43:35.000Z"
+          "title": "Adani Group rejects Congress' allegation of being gifted 1.5 lakh acres of Adivasi land, issues project-wise clarification",
+          "url": "https://timesofindia.indiatimes.com/india/adani-group-rejects-congress-allegation-of-being-gifted-1-5-lakh-acres-of-adivasi-land-issues-project-wise-clarification/articleshow/137176378.cms",
+          "publishedAt": "2026-12-30T16:03:43.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T14:32:39.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1sza761",
-      "track": "india",
-      "title": "Raghav Chadha Seeks Option To Speak To Humans On Customer Care Helplines",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Raghav Chadha Seeks Option To Speak To Humans On Customer Care Helplines.",
-          "visual": {
-            "kind": "headline",
-            "text": "Raghav Chadha Seeks Option To Speak To Humans On Customer Care Helplines"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "title": "Raghav Chadha Seeks Option To Speak To Humans On Customer Care Helplines",
-          "url": "https://www.ndtv.com/india-news/raghav-chadha-seeks-option-to-speak-to-humans-on-customer-care-helplines-12529985#publisher=newsstand",
-          "publishedAt": "2026-12-30T14:27:27.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "‘Right to talk to a human’: Raghav Chadha seeks 5-minute customer care access, mandatory callback",
-          "url": "https://timesofindia.indiatimes.com/india/right-to-talk-to-a-human-raghav-chadha-seeks-5-minute-customer-care-access-mandatory-callback/articleshow/137167657.cms",
-          "publishedAt": "2026-12-30T11:01:28.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T14:27:27.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
+      "publishedAt": "2026-12-30T20:07:39.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -1186,76 +1186,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-29T23:18:10.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-hg8qdx",
+      "id": "science-ypbp90",
       "track": "science",
-      "title": "Spacewalk to replace faulty pump on ISS successful",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Spacewalk to replace faulty pump on ISS successful.",
-          "visual": {
-            "kind": "headline",
-            "text": "Spacewalk to replace faulty pump on ISS successful"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NPR, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Spacewalk to replace faulty pump on ISS successful",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-          "publishedAt": "2026-12-29T20:40:14.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T21:44:10.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-29T20:40:14.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-qs992z",
-      "track": "science",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1266,14 +1205,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Life on Mars could be hiding just millimeters beneath the surface.",
+          "text": "The topic, in the outlets' own headline: Powerful storm pummels California, flooding streets and submerging vehicles.",
           "visual": {
             "kind": "headline",
-            "text": "Life on Mars could be hiding just millimeters beneath the surface"
+            "text": "Powerful storm pummels California, flooding streets and submerging vehicles"
           }
         },
         {
-          "text": "It's being reported by ScienceDaily.",
+          "text": "It's being reported by BBC News.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -1294,16 +1233,71 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "ScienceDaily",
-          "title": "Life on Mars could be hiding just millimeters beneath the surface",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-          "publishedAt": "2026-12-30T15:49:22.000Z"
+          "outlet": "BBC News",
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T21:31:57.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T15:49:22.000Z",
-      "generatedAt": "2026-12-30T16:16:55.701Z",
-      "estDurationSec": 26,
+      "publishedAt": "2026-12-30T21:31:57.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1n7pd6r",
+      "track": "science",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "hook": "1 outlet on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: 2026 NASA Engineering & Safety Center Honor Awards.",
+          "visual": {
+            "kind": "headline",
+            "text": "2026 NASA Engineering & Safety Center Honor Awards"
+          }
+        },
+        {
+          "text": "It's being reported by NASA.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NASA",
+          "title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+          "publishedAt": "2026-12-30T20:20:27.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "estDurationSec": 24,
       "audio": null,
       "provider": "mock"
     }
