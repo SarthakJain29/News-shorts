@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T22:20:54.270Z",
+  "generatedAt": "2026-12-31T06:44:50.362Z",
   "mode": "live",
   "shorts": [
     {
-      "id": "technology-scs1pm",
+      "id": "technology-15m897f",
       "track": "technology",
-      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "hook": "4 outlets on this technology story",
+      "title": "2026 was the year that AI changed security forever",
+      "hook": "3 outlets on this technology story",
       "segments": [
         {
           "text": "Here's a technology story worth a minute of your time.",
@@ -16,17 +16,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Snap agrees to pay up to $500m over teen safety and usage limits.",
+          "text": "The topic, in the outlets' own headline: 2026 was the year that AI changed security forever.",
           "visual": {
             "kind": "headline",
-            "text": "Snap agrees to pay up to $500m over teen safety and usage limits"
+            "text": "2026 was the year that AI changed security forever"
           }
         },
         {
-          "text": "4 outlets are covering it, including Al Jazeera, BBC News, The Verge.",
+          "text": "3 outlets are covering it, including Al Jazeera, TechCrunch, Ars Technica.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -45,10 +45,71 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-          "publishedAt": "2026-12-30T19:21:53.000Z"
+          "title": "AI in 2027: What experts and investment banks predict",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+          "publishedAt": "2026-12-31T05:52:50.000Z"
         },
+        {
+          "outlet": "TechCrunch",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "publishedAt": "2026-12-29T15:45:00.000Z"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "publishedAt": "2026-12-28T13:00:38.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T05:52:50.000Z",
+      "generatedAt": "2026-12-31T06:44:50.361Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-scs1pm",
+      "track": "technology",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "hook": "3 outlets on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Snapchat owner agrees to pay up to $500m in US child safety settlement.",
+          "visual": {
+            "kind": "headline",
+            "text": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC News, The Verge, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
         {
           "outlet": "BBC News",
           "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -69,69 +130,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T19:21:53.000Z",
-      "generatedAt": "2026-12-30T22:20:54.269Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-1fx5vdg",
-      "track": "technology",
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur.",
-          "visual": {
-            "kind": "headline",
-            "text": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Guardian, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-          "publishedAt": "2026-12-30T19:53:28.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T15:32:19.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T19:53:28.000Z",
-      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "publishedAt": "2026-12-30T18:02:06.000Z",
+      "generatedAt": "2026-12-31T06:44:50.361Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
@@ -192,15 +192,82 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T14:28:47.000Z",
-      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "generatedAt": "2026-12-31T06:44:50.361Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1nkzl8s",
+      "id": "sports-d1el2g",
       "track": "sports",
-      "title": "Aston Villa vs Liverpool LIVE: Premier League",
+      "title": "Liverpool score five as they fight back to beat 10-man Villa",
+      "hook": "3 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Liverpool score five as they fight back to beat 10-man Villa.",
+          "visual": {
+            "kind": "headline",
+            "text": "Liverpool score five as they fight back to beat 10-man Villa"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including BBC Sport, Al Jazeera, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T00:58:09.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+          "publishedAt": "2026-12-30T22:46:57.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+          "publishedAt": "2026-12-30T22:25:11.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T00:58:09.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-1yhmmzw",
+      "track": "sports",
+      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -211,14 +278,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Aston Villa vs Liverpool LIVE: Premier League.",
+          "text": "The topic, in the outlets' own headline: MBEs for Weston, Stoecker and Norris in New Year Honours.",
           "visual": {
             "kind": "headline",
-            "text": "Aston Villa vs Liverpool LIVE: Premier League"
+            "text": "MBEs for Weston, Stoecker and Norris in New Year Honours"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, Al Jazeera.",
+          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -239,47 +306,108 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Aston Villa v Liverpool: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
-          "publishedAt": "2026-12-30T22:14:58.000Z"
+          "outlet": "Al Jazeera",
+          "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+          "publishedAt": "2026-12-31T06:01:34.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "Aston Villa vs Liverpool LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-          "publishedAt": "2026-12-30T17:15:00.000Z"
+          "outlet": "BBC Sport",
+          "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+          "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T22:31:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T22:14:58.000Z",
-      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "publishedAt": "2026-12-31T06:01:34.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-5209yw",
+      "track": "sports",
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Man Utd beat Sunderland to earn consecutive wins.",
+          "visual": {
+            "kind": "headline",
+            "text": "Man Utd beat Sunderland to earn consecutive wins"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Man Utd beat Sunderland to earn consecutive wins",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T22:28:36.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+          "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+          "publishedAt": "2026-12-30T22:03:33.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-30T22:28:36.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-1pcmpq7",
-      "track": "sports",
-      "title": "Loughnane breaks McCoy's record for most winners in a year",
-      "hook": "2 outlets on this sports story",
+      "id": "finance-11bbb1w",
+      "track": "finance",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
-          "text": "Here's a sports story worth a minute of your time.",
+          "text": "Here's a finance story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Loughnane breaks McCoy's record for most winners in a year.",
+          "text": "The topic, in the outlets' own headline: Trump signs legislation to ban Chinese cars from US market.",
           "visual": {
             "kind": "headline",
-            "text": "Loughnane breaks McCoy's record for most winners in a year"
+            "text": "Trump signs legislation to ban Chinese cars from US market"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -300,83 +428,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC Sport",
-          "title": "Loughnane breaks McCoy's record for most winners in a year",
-          "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T19:30:19.000Z"
+          "outlet": "BBC News",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T05:26:06.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
-          "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
-          "publishedAt": "2026-12-30T18:23:17.000Z"
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "publishedAt": "2026-12-31T05:15:51.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T19:30:19.000Z",
-      "generatedAt": "2026-12-30T22:20:54.269Z",
+      "publishedAt": "2026-12-31T05:26:06.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-10hawkn",
-      "track": "sports",
-      "title": "Emma Raducanu confident in body before latest comeback at United Cup",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Emma Raducanu confident in body before latest comeback at United Cup.",
-          "visual": {
-            "kind": "headline",
-            "text": "Emma Raducanu confident in body before latest comeback at United Cup"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC Sport",
-          "title": "Returning Raducanu confident but expects 'hiccups' after seven months out",
-          "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T09:34:42.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Emma Raducanu confident in body before latest comeback at United Cup",
-          "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
-          "publishedAt": "2026-12-30T08:45:05.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T09:34:42.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -436,16 +503,16 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T18:02:05.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-foo0qi",
+      "id": "finance-1fx5vdg",
       "track": "finance",
-      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-      "hook": "1 outlet on this finance story",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "hook": "2 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -455,124 +522,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Stocks got cheaper in 2026 without falling. But don’t get too excited yet..",
+          "text": "The topic, in the outlets' own headline: Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur.",
           "visual": {
             "kind": "headline",
-            "text": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
+            "text": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
           }
         },
         {
-          "text": "It's being reported by MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-          "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-30T20:21:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T20:21:00.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-j0q9nj",
-      "track": "finance",
-      "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in sa",
-      "hook": "1 outlet on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: ‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?.",
-          "visual": {
-            "kind": "headline",
-            "text": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in "
-          }
-        },
-        {
-          "text": "It's being reported by MarketWatch.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-          "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-30T20:15:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T20:15:00.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 30,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1ndfdzj",
-      "track": "politics",
-      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel.",
-          "visual": {
-            "kind": "headline",
-            "text": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -593,91 +550,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-          "publishedAt": "2026-12-30T21:02:50.000Z"
+          "outlet": "The Guardian",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+          "publishedAt": "2026-12-30T19:53:28.000Z"
         },
         {
-          "outlet": "Fox News",
-          "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
-          "url": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
-          "publishedAt": "2026-12-30T15:42:08.000Z"
+          "outlet": "BBC News",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T15:32:19.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T21:02:50.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "politics-1glb4nj",
-      "track": "politics",
-      "title": "New Ukraine peace talks possible in January, Kremlin says",
-      "hook": "2 outlets on this politics story",
-      "segments": [
-        {
-          "text": "Here's a politics story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: New Ukraine peace talks possible in January, Kremlin says.",
-          "visual": {
-            "kind": "headline",
-            "text": "New Ukraine peace talks possible in January, Kremlin says"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "New Ukraine peace talks possible in January, Kremlin says",
-          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-          "publishedAt": "2026-12-30T20:26:15.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-          "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-          "publishedAt": "2026-12-30T17:30:37.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T20:26:15.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-30T19:53:28.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "politics-13egzvu",
       "track": "politics",
-      "title": "What’s next after the Cuba strikes",
-      "hook": "2 outlets on this politics story",
+      "title": "By attacking Cuba, what is Trump trying to achieve?",
+      "hook": "3 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -687,17 +583,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What’s next after the Cuba strikes.",
+          "text": "The topic, in the outlets' own headline: By attacking Cuba, what is Trump trying to achieve?.",
           "visual": {
             "kind": "headline",
-            "text": "What’s next after the Cuba strikes"
+            "text": "By attacking Cuba, what is Trump trying to achieve?"
           }
         },
         {
-          "text": "2 outlets are covering it, including Fox News, Politico.",
+          "text": "3 outlets are covering it, including Fox News, DW, Politico.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -721,117 +617,50 @@
           "publishedAt": "2026-12-30T13:00:42.000Z"
         },
         {
-          "outlet": "Politico",
-          "title": "What’s next after the Cuba strikes",
-          "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-          "publishedAt": "2026-12-29T10:45:00.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T13:00:42.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 25,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-10p1frs",
-      "track": "world",
-      "title": "By attacking Cuba, what is Trump trying to achieve?",
-      "hook": "4 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: By attacking Cuba, what is Trump trying to achieve?.",
-          "visual": {
-            "kind": "headline",
-            "text": "By attacking Cuba, what is Trump trying to achieve?"
-          }
-        },
-        {
-          "text": "4 outlets are covering it, including BBC News, Fox News, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "4",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "What reasons are US leaders giving for Cuba strikes?",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T11:43:44.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "The cop killer, bombers and left-wing terrorists protected by Cuba",
-          "url": "https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
-          "publishedAt": "2026-12-30T11:00:12.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Five moments that defined the U.S.-Cuba relationship",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-          "publishedAt": "2026-12-30T10:45:00.000Z"
-        },
-        {
           "outlet": "DW",
           "title": "By attacking Cuba, what is Trump trying to achieve?",
           "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
           "publishedAt": "2026-12-29T21:04:00.000Z"
+        },
+        {
+          "outlet": "Politico",
+          "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+          "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+          "publishedAt": "2026-12-29T01:30:00.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T11:43:44.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "publishedAt": "2026-12-30T13:00:42.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-sz66s3",
-      "track": "world",
-      "title": "Trump's Havana strike lights fuse on war powers showdown",
-      "hook": "3 outlets on this world story",
+      "id": "politics-1hjvg50",
+      "track": "politics",
+      "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
-          "text": "Here's a world story worth a minute of your time.",
+          "text": "Here's a politics story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump's Havana strike lights fuse on war powers showdown.",
+          "text": "The topic, in the outlets' own headline: New report sheds light on Epstein abuses at Zorro Ranch in New Mexico.",
           "visual": {
             "kind": "headline",
-            "text": "Trump's Havana strike lights fuse on war powers showdown"
+            "text": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, NPR, Fox News.",
+          "text": "2 outlets are covering it, including Al Jazeera, NPR.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -850,27 +679,82 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-          "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-          "publishedAt": "2026-12-30T16:57:55.000Z"
+          "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+          "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+          "publishedAt": "2026-12-31T02:26:07.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-          "publishedAt": "2026-12-30T12:46:19.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
-          "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn",
-          "publishedAt": "2026-12-29T18:55:45.000Z"
+          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+          "publishedAt": "2026-12-30T22:44:09.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T16:57:55.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 27,
+      "publishedAt": "2026-12-31T02:26:07.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-1glb4nj",
+      "track": "politics",
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Russia-Ukraine brief ceasefire takes effect after prisoner swap.",
+          "visual": {
+            "kind": "headline",
+            "text": "Russia-Ukraine brief ceasefire takes effect after prisoner swap"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Al Jazeera, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+          "publishedAt": "2026-12-31T02:25:41.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+          "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+          "publishedAt": "2026-12-30T17:30:37.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T02:25:41.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -936,16 +820,138 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T13:29:00.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-w2tzux",
+      "id": "world-181t0pv",
+      "track": "world",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Al Jazeera cameraman killed in drone strike on hotel in Sudan.",
+          "visual": {
+            "kind": "headline",
+            "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, Al Jazeera.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T06:32:41.000Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "publishedAt": "2026-12-31T00:40:46.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T06:32:41.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-1aie4m4",
+      "track": "world",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Australian supermarket giant Woolworths says cyber-attack cost it $647m.",
+          "visual": {
+            "kind": "headline",
+            "text": "Australian supermarket giant Woolworths says cyber-attack cost it $647m"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+          "publishedAt": "2026-12-31T05:37:00.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T01:52:39.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T05:37:00.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1ddcmyp",
       "track": "india",
-      "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio membe",
-      "hook": "3 outlets on this india story",
+      "title": "\"Last Rites Of Democracy\": Congress Slams Centre Over Delimitation Commission",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -955,17 +961,78 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member.",
+          "text": "The topic, in the outlets' own headline: \"Last Rites Of Democracy\": Congress Slams Centre Over Delimitation Commission.",
           "visual": {
             "kind": "headline",
-            "text": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio mem"
+            "text": "\"Last Rites Of Democracy\": Congress Slams Centre Over Delimitation Commission"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Hindu, NDTV, Times of India.",
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "title": "\"Last Rites Of Democracy\": Congress Slams Centre Over Delimitation Commission",
+          "url": "https://www.ndtv.com/india-news/last-rites-of-democracy-congress-slams-centre-over-delimitation-commission-gyanesh-kumar-12533434#publisher=newsstand",
+          "publishedAt": "2026-12-31T06:21:02.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
+          "url": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
+          "publishedAt": "2026-12-31T03:51:51.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T06:21:02.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-gsu71q",
+      "track": "india",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: The 'quiet' Indian films that made a mark in 2026.",
+          "visual": {
+            "kind": "headline",
+            "text": "The 'quiet' Indian films that made a mark in 2026"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -984,34 +1051,28 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-          "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
-          "publishedAt": "2026-12-30T19:35:03.000Z"
+          "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+          "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+          "publishedAt": "2026-12-31T05:48:30.000Z"
         },
         {
-          "outlet": "NDTV",
-          "title": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
-          "url": "https://www.ndtv.com/india-news/delimitation-commission-formed-poll-body-chief-gyanesh-kumar-ex-top-court-judge-part-of-commission-formed-to-redraw-constituencies-12532440#publisher=newsstand",
-          "publishedAt": "2026-12-30T19:24:09.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-          "url": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms",
-          "publishedAt": "2026-12-30T18:26:32.000Z"
+          "outlet": "BBC News",
+          "title": "The 'quiet' Indian films that made a mark in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T23:17:53.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T19:35:03.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 29,
+      "publishedAt": "2026-12-31T05:48:30.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-shei0y",
+      "id": "india-zh9q70",
       "track": "india",
-      "title": "Jaishankar may go to Israel in January",
+      "title": "Who Is Justice SC Sharma, Ex-Top Court Judge To Lead Delimitation Panel?",
       "hook": "2 outlets on this india story",
       "segments": [
         {
@@ -1022,10 +1083,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Jaishankar may go to Israel in January.",
+          "text": "The topic, in the outlets' own headline: Who Is Justice SC Sharma, Ex-Top Court Judge To Lead Delimitation Panel?.",
           "visual": {
             "kind": "headline",
-            "text": "Jaishankar may go to Israel in January"
+            "text": "Who Is Justice SC Sharma, Ex-Top Court Judge To Lead Delimitation Panel?"
           }
         },
         {
@@ -1051,82 +1112,82 @@
       "sources": [
         {
           "outlet": "NDTV",
-          "title": "S Jaishankar Likely To Visit Jordan, Palestine, Israel Next Month: Report",
-          "url": "https://www.ndtv.com/india-news/s-jaishankar-likely-to-visit-jordan-palestine-israel-next-month-report-12532584#publisher=newsstand",
-          "publishedAt": "2026-12-30T20:57:03.000Z"
+          "title": "Who Is Justice SC Sharma, Ex-Top Court Judge To Lead Delimitation Panel?",
+          "url": "https://www.ndtv.com/india-news/justice-satish-chandra-sharma-the-ex-supreme-court-judge-who-will-lead-delimitation-panel-along-side-gyanesh-kumar-12532894#publisher=newsstand",
+          "publishedAt": "2026-12-31T02:44:10.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "Jaishankar may go to Israel in January",
-          "url": "https://timesofindia.indiatimes.com/india/jaishankar-may-go-to-israel-in-january/articleshow/137182201.cms",
-          "publishedAt": "2026-12-30T20:48:12.000Z"
+          "title": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
+          "url": "https://timesofindia.indiatimes.com/india/retired-sc-judge-sc-sharma-head-of-delimitation-panel-cec-is-member/articleshow/137185786.cms",
+          "publishedAt": "2026-12-31T01:55:18.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T20:57:03.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1b3xf4k",
-      "track": "india",
-      "title": "\"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Clai",
-      "hook": "2 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: \"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Claim.",
-          "visual": {
-            "kind": "headline",
-            "text": "\"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Cl"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NDTV, Times of India.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "title": "\"Serious Misrepresentation Of Facts\": Adani Group Rejects Congress' Adivasi Land Gift Claim",
-          "url": "https://www.ndtv.com/india-news/serious-misrepresentation-of-facts-adani-group-rejects-congress-adivasi-land-gift-claim-12531964#publisher=newsstand",
-          "publishedAt": "2026-12-30T20:07:39.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Adani Group rejects Congress' allegation of being gifted 1.5 lakh acres of Adivasi land, issues project-wise clarification",
-          "url": "https://timesofindia.indiatimes.com/india/adani-group-rejects-congress-allegation-of-being-gifted-1-5-lakh-acres-of-adivasi-land-issues-project-wise-clarification/articleshow/137176378.cms",
-          "publishedAt": "2026-12-30T16:03:43.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T20:07:39.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "publishedAt": "2026-12-31T02:44:10.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-oz76si",
+      "track": "science",
+      "title": "California hit with record breaking storm, impacting millions",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: California hit with record breaking storm, impacting millions.",
+          "visual": {
+            "kind": "headline",
+            "text": "California hit with record breaking storm, impacting millions"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including Al Jazeera, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "California hit with record breaking storm, impacting millions",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+          "publishedAt": "2026-12-31T00:30:02.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T21:31:57.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T00:30:02.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -1186,15 +1247,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-29T23:18:10.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
       "estDurationSec": 25,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-ypbp90",
+      "id": "science-1kqdvhu",
       "track": "science",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
       "hook": "1 outlet on this science story",
       "segments": [
         {
@@ -1205,14 +1266,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Powerful storm pummels California, flooding streets and submerging vehicles.",
+          "text": "The topic, in the outlets' own headline: AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman.",
           "visual": {
             "kind": "headline",
-            "text": "Powerful storm pummels California, flooding streets and submerging vehicles"
+            "text": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman"
           }
         },
         {
-          "text": "It's being reported by BBC News.",
+          "text": "It's being reported by The Guardian.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -1233,71 +1294,16 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T21:31:57.000Z"
+          "outlet": "The Guardian",
+          "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+          "publishedAt": "2026-12-31T06:00:42.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-30T21:31:57.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 25,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1n7pd6r",
-      "track": "science",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "hook": "1 outlet on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: 2026 NASA Engineering & Safety Center Honor Awards.",
-          "visual": {
-            "kind": "headline",
-            "text": "2026 NASA Engineering & Safety Center Honor Awards"
-          }
-        },
-        {
-          "text": "It's being reported by NASA.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NASA",
-          "title": "2026 NASA Engineering & Safety Center Honor Awards",
-          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-          "publishedAt": "2026-12-30T20:20:27.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T20:20:27.000Z",
-      "generatedAt": "2026-12-30T22:20:54.270Z",
-      "estDurationSec": 24,
+      "publishedAt": "2026-12-31T06:00:42.000Z",
+      "generatedAt": "2026-12-31T06:44:50.362Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     }
