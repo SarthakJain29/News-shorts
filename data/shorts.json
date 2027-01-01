@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:11:19.448Z",
+  "generatedAt": "2027-01-01T16:48:28.596Z",
   "mode": "live",
   "shorts": [
     {
@@ -58,76 +58,15 @@
       ],
       "location": null,
       "publishedAt": "2026-12-30T18:02:06.000Z",
-      "generatedAt": "2027-01-01T07:11:19.447Z",
+      "generatedAt": "2027-01-01T16:48:28.595Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-6162cz",
+      "id": "technology-no5jns",
       "track": "technology",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "hook": "2 outlets on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Google says cutting-edge AI code stolen in Christmas hack.",
-          "visual": {
-            "kind": "headline",
-            "text": "Google says cutting-edge AI code stolen in Christmas hack"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including The Verge, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "publishedAt": "2026-12-30T14:28:47.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T10:47:35.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "generatedAt": "2027-01-01T07:11:19.447Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-7fh41q",
-      "track": "technology",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
       "hook": "1 outlet on this technology story",
       "segments": [
         {
@@ -138,14 +77,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: AI will get cheaper to use, and pricier to build, in 2027.",
+          "text": "The topic, in the outlets' own headline: Meet the NSA's top secret hidden figures: the Queens of Code.",
           "visual": {
             "kind": "headline",
-            "text": "AI will get cheaper to use, and pricier to build, in 2027"
+            "text": "Meet the NSA's top secret hidden figures: the Queens of Code"
           }
         },
         {
-          "text": "It's being reported by TechCrunch.",
+          "text": "It's being reported by Ars Technica.",
           "visual": {
             "kind": "number",
             "value": "1",
@@ -166,23 +105,78 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "title": "The government squeezes in one more startup stake before 2027",
-          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-          "publishedAt": "2027-01-01T00:27:13.000Z"
+          "outlet": "Ars Technica",
+          "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "publishedAt": "2027-01-01T16:21:15.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T00:27:13.000Z",
-      "generatedAt": "2027-01-01T07:11:19.447Z",
+      "publishedAt": "2027-01-01T16:21:15.000Z",
+      "generatedAt": "2027-01-01T16:48:28.595Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-fckxkt",
+      "id": "technology-16qi17s",
+      "track": "technology",
+      "title": "Inside the lobbying war over the US AI laws",
+      "hook": "1 outlet on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Inside the lobbying war over the US AI laws.",
+          "visual": {
+            "kind": "headline",
+            "text": "Inside the lobbying war over the US AI laws"
+          }
+        },
+        {
+          "text": "It's being reported by The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Inside the lobbying war over the US AI laws",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+          "publishedAt": "2027-01-01T15:00:22.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-01T15:00:22.000Z",
+      "generatedAt": "2027-01-01T16:48:28.595Z",
+      "estDurationSec": 25,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-dada2c",
       "track": "sports",
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "title": "Burrow & Chase inspire Bengals to win over Ravens",
       "hook": "3 outlets on this sports story",
       "segments": [
         {
@@ -193,14 +187,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Real Madrid agree to sign Gabriel, 16, on three-year deal.",
+          "text": "The topic, in the outlets' own headline: Burrow & Chase inspire Bengals to win over Ravens.",
           "visual": {
             "kind": "headline",
-            "text": "Real Madrid agree to sign Gabriel, 16, on three-year deal"
+            "text": "Burrow & Chase inspire Bengals to win over Ravens"
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, BBC Sport.",
+          "text": "3 outlets are covering it, including ESPN, BBC Sport, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -221,35 +215,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-          "publishedAt": "2027-01-01T06:02:08.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-          "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-          "publishedAt": "2026-12-31T17:43:10.000Z"
+          "outlet": "ESPN",
+          "title": "Ravens fumble away shot at upset, make dubious history in latest collapse",
+          "url": "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over",
+          "publishedAt": "2027-01-01T15:22:54.000Z"
         },
         {
           "outlet": "BBC Sport",
-          "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T16:28:02.000Z"
+          "title": "Burrow & Chase inspire Bengals to win over Ravens",
+          "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T11:39:16.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
+          "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+          "publishedAt": "2027-01-01T04:57:47.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T06:02:08.000Z",
-      "generatedAt": "2027-01-01T07:11:19.447Z",
-      "estDurationSec": 28,
+      "publishedAt": "2027-01-01T15:22:54.000Z",
+      "generatedAt": "2027-01-01T16:48:28.595Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-13uc5d0",
+      "id": "sports-w18bo4",
       "track": "sports",
-      "title": "The men's footballers who could be on the move in January",
+      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -260,14 +254,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: The men's footballers who could be on the move in January.",
+          "text": "The topic, in the outlets' own headline: Superb Smith dismantles Anderson to book Joyce semi-final.",
           "visual": {
             "kind": "headline",
-            "text": "The men's footballers who could be on the move in January"
+            "text": "Superb Smith dismantles Anderson to book Joyce semi-final"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -288,29 +282,29 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-          "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-          "publishedAt": "2027-01-01T00:00:05.000Z"
+          "outlet": "BBC Sport",
+          "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T16:12:40.000Z"
         },
         {
-          "outlet": "BBC Sport",
-          "title": "The men's footballers who could be on the move in January",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T19:07:30.000Z"
+          "outlet": "The Guardian",
+          "title": "PDC world darts quarter-finals: Smith surges past Anderson and joins Joyce in last four – live",
+          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+          "publishedAt": "2027-01-01T15:57:13.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T00:00:05.000Z",
-      "generatedAt": "2027-01-01T07:11:19.447Z",
-      "estDurationSec": 28,
+      "publishedAt": "2027-01-01T16:12:40.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-n61s1o",
+      "id": "sports-5iy0lk",
       "track": "sports",
-      "title": "Falcons release Pearce after 2 fights with teammate Smith",
+      "title": "'Doesn't get any better than this:' The battle for NFC North title",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -321,10 +315,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Falcons release Pearce after 2 fights with teammate Smith.",
+          "text": "The topic, in the outlets' own headline: 'Doesn't get any better than this:' The battle for NFC North title.",
           "visual": {
             "kind": "headline",
-            "text": "Falcons release Pearce after 2 fights with teammate Smith"
+            "text": "'Doesn't get any better than this:' The battle for NFC North title"
           }
         },
         {
@@ -350,29 +344,29 @@
       "sources": [
         {
           "outlet": "ESPN",
-          "title": "Falcons release Pearce after 2 fights with teammate Smith",
-          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
-          "publishedAt": "2027-01-01T05:02:34.000Z"
+          "title": "'Doesn't get any better than this:' The battle for NFC North title",
+          "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
+          "publishedAt": "2027-01-01T15:13:34.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
-          "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
-          "publishedAt": "2026-12-31T18:38:36.000Z"
+          "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+          "publishedAt": "2027-01-01T09:00:17.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T05:02:34.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 26,
+      "publishedAt": "2027-01-01T15:13:34.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-3k9cu7",
+      "id": "finance-kooha6",
       "track": "finance",
-      "title": "Betting on the Cuba strike: What we know",
-      "hook": "2 outlets on this finance story",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "hook": "4 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -382,17 +376,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Betting on the Cuba strike: What we know.",
+          "text": "The topic, in the outlets' own headline: Trump raises US auto tariffs on Canada in trade war escalation.",
           "visual": {
             "kind": "headline",
-            "text": "Betting on the Cuba strike: What we know"
+            "text": "Trump raises US auto tariffs on Canada in trade war escalation"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, NPR.",
+          "text": "4 outlets are covering it, including Al Jazeera, BBC News, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "4",
             "label": "outlets covering this"
           }
         },
@@ -411,28 +405,40 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Betting on the Cuba strike: What we know",
-          "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-          "publishedAt": "2027-01-01T00:58:06.000Z"
+          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "publishedAt": "2027-01-01T14:16:47.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T04:10:27.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "publishedAt": "2026-12-31T23:20:27.000Z"
         },
         {
           "outlet": "NPR",
-          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-          "publishedAt": "2026-12-29T10:00:00.000Z"
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "publishedAt": "2026-12-31T22:50:49.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T00:58:06.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 26,
+      "publishedAt": "2027-01-01T14:16:47.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-2n0efv",
+      "id": "finance-cpndc1",
       "track": "finance",
-      "title": "Why has the US banned Chinese cars?",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -443,10 +449,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Why has the US banned Chinese cars?.",
+          "text": "The topic, in the outlets' own headline: Energy bills rise for millions as price cap jumps by 26%.",
           "visual": {
             "kind": "headline",
-            "text": "Why has the US banned Chinese cars?"
+            "text": "Energy bills rise for millions as price cap jumps by 26%"
           }
         },
         {
@@ -472,28 +478,28 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Why has the US banned Chinese cars?",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T15:16:36.000Z"
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T10:43:50.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-          "publishedAt": "2026-12-31T10:27:05.000Z"
+          "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+          "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+          "publishedAt": "2027-01-01T10:00:17.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-31T15:16:36.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 26,
+      "publishedAt": "2027-01-01T10:43:50.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-rfng3x",
+      "id": "finance-xuzeq3",
       "track": "finance",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "title": "The year ahead: What the world can expect in 2027",
       "hook": "2 outlets on this finance story",
       "segments": [
         {
@@ -504,14 +510,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Nvidia’s biggest startup bets since 2023, from AI labs to robots.",
+          "text": "The topic, in the outlets' own headline: The year ahead: What the world can expect in 2027.",
           "visual": {
             "kind": "headline",
-            "text": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+            "text": "The year ahead: What the world can expect in 2027"
           }
         },
         {
-          "text": "2 outlets are covering it, including MarketWatch, TechCrunch.",
+          "text": "2 outlets are covering it, including NPR, BBC News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -532,30 +538,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "MarketWatch",
-          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-31T20:35:00.000Z"
+          "outlet": "NPR",
+          "title": "The year ahead: What the world can expect in 2027",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "publishedAt": "2027-01-01T05:00:00.000Z"
         },
         {
-          "outlet": "TechCrunch",
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-          "publishedAt": "2026-12-29T16:05:00.000Z"
+          "outlet": "BBC News",
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T01:03:49.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-31T20:35:00.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-rj8epl",
+      "id": "politics-fqebg8",
       "track": "politics",
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "hook": "3 outlets on this politics story",
+      "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -565,17 +571,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump triggers Cold War-era anti-communist law to target ties to Cuba.",
+          "text": "The topic, in the outlets' own headline: EPA head to serve as acting U.S. ambassador to the U.N..",
           "visual": {
             "kind": "headline",
-            "text": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+            "text": "EPA head to serve as acting U.S. ambassador to the U.N."
           }
         },
         {
-          "text": "3 outlets are covering it, including Al Jazeera, The Guardian, Fox News.",
+          "text": "2 outlets are covering it, including NPR, Fox News.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -593,11 +599,66 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-          "publishedAt": "2027-01-01T02:18:25.000Z"
+          "outlet": "NPR",
+          "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+          "publishedAt": "2027-01-01T09:16:06.000Z"
         },
+        {
+          "outlet": "Fox News",
+          "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+          "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+          "publishedAt": "2026-12-31T21:28:10.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-01T09:16:06.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "politics-rj8epl",
+      "track": "politics",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "hook": "2 outlets on this politics story",
+      "segments": [
+        {
+          "text": "Here's a politics story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Trump seeks use of 1950s anti-communist law to target supporters of Cuban government.",
+          "visual": {
+            "kind": "headline",
+            "text": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, Fox News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
         {
           "outlet": "The Guardian",
           "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
@@ -612,8 +673,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T02:18:25.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
+      "publishedAt": "2027-01-01T01:02:27.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -622,7 +683,7 @@
       "id": "politics-uq1hir",
       "track": "politics",
       "title": "California Supreme Court blocks Newsom's death row clemency push",
-      "hook": "3 outlets on this politics story",
+      "hook": "2 outlets on this politics story",
       "segments": [
         {
           "text": "Here's a politics story worth a minute of your time.",
@@ -639,10 +700,10 @@
           }
         },
         {
-          "text": "3 outlets are covering it, including NPR, Al Jazeera, Fox News.",
+          "text": "2 outlets are covering it, including NPR, Fox News.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -666,12 +727,6 @@
           "publishedAt": "2027-01-01T05:22:10.000Z"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-          "publishedAt": "2027-01-01T04:47:57.000Z"
-        },
-        {
           "outlet": "Fox News",
           "title": "California Supreme Court blocks Newsom's death row clemency push",
           "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
@@ -680,33 +735,100 @@
       ],
       "location": null,
       "publishedAt": "2027-01-01T05:22:10.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 27,
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-10jsz0k",
-      "track": "politics",
-      "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed fail",
-      "hook": "2 outlets on this politics story",
+      "id": "world-2ofk3n",
+      "track": "world",
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "hook": "3 outlets on this world story",
       "segments": [
         {
-          "text": "Here's a politics story worth a minute of your time.",
+          "text": "Here's a world story worth a minute of your time.",
           "visual": {
             "kind": "headline",
             "text": "Developing story"
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures.",
+          "text": "The topic, in the outlets' own headline: Russia violated new year ceasefire killing six people, says Ukraine.",
           "visual": {
             "kind": "headline",
-            "text": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed fa"
+            "text": "Russia violated new year ceasefire killing six people, says Ukraine"
           }
         },
         {
-          "text": "2 outlets are covering it, including Fox News, The Guardian.",
+          "text": "3 outlets are covering it, including The Guardian, BBC News, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "publishedAt": "2027-01-01T13:26:36.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T20:15:31.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "publishedAt": "2026-12-31T09:56:52.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-01T13:26:36.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-lvpjer",
+      "track": "world",
+      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: New Year attacks kill seven relatives of Al Jazeera reporter in Gaza.",
+          "visual": {
+            "kind": "headline",
+            "text": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC News, Al Jazeera.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -727,30 +849,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Fox News",
-          "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
-          "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
-          "publishedAt": "2026-12-31T23:20:55.000Z"
+          "outlet": "BBC News",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T16:22:45.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
-          "publishedAt": "2026-12-31T17:24:38.000Z"
+          "outlet": "Al Jazeera",
+          "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+          "publishedAt": "2027-01-01T12:54:02.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2026-12-31T23:20:55.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 29,
+      "publishedAt": "2027-01-01T16:22:45.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-kooha6",
+      "id": "world-as3aze",
       "track": "world",
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "hook": "4 outlets on this world story",
+      "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+      "hook": "2 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -760,14 +882,75 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US raises tariffs on Canadian autos from 25 to 35 percent.",
+          "text": "The topic, in the outlets' own headline: Pope Leo warns against ‘worship of power’ in New Year address.",
           "visual": {
             "kind": "headline",
-            "text": "US raises tariffs on Canadian autos from 25 to 35 percent"
+            "text": "Pope Leo warns against ‘worship of power’ in New Year address"
           }
         },
         {
-          "text": "4 outlets are covering it, including BBC News, Al Jazeera, The Guardian.",
+          "text": "2 outlets are covering it, including Al Jazeera, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+          "publishedAt": "2027-01-01T13:25:57.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+          "publishedAt": "2027-01-01T11:50:49.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-01T13:25:57.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-1du05iw",
+      "track": "india",
+      "title": "Kashmiri man mourns 28 family members killed in avalanche",
+      "hook": "4 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Kashmiri man mourns 28 family members killed in avalanche.",
+          "visual": {
+            "kind": "headline",
+            "text": "Kashmiri man mourns 28 family members killed in avalanche"
+          }
+        },
+        {
+          "text": "4 outlets are covering it, including Al Jazeera, BBC News, NDTV.",
           "visual": {
             "kind": "number",
             "value": "4",
@@ -788,223 +971,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T04:10:27.000Z"
-        },
-        {
           "outlet": "Al Jazeera",
-          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-          "publishedAt": "2027-01-01T00:17:15.000Z"
+          "title": "Kashmiri man mourns 28 family members killed in avalanche",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+          "publishedAt": "2027-01-01T15:42:13.000Z"
         },
-        {
-          "outlet": "The Guardian",
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "publishedAt": "2026-12-31T23:20:27.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-          "publishedAt": "2026-12-31T22:50:49.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-01T04:10:27.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-15mf5ud",
-      "track": "world",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Trump says US working to get stranded Americans out of Cuba.",
-          "visual": {
-            "kind": "headline",
-            "text": "Trump says US working to get stranded Americans out of Cuba"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, The Guardian, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
         {
           "outlet": "BBC News",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T21:46:27.000Z"
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T15:17:33.000Z"
         },
-        {
-          "outlet": "The Guardian",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "publishedAt": "2026-12-31T20:27:00.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-          "publishedAt": "2026-12-30T12:19:32.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-31T21:46:27.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1glb4nj",
-      "track": "world",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "hook": "3 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners.",
-          "visual": {
-            "kind": "headline",
-            "text": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including BBC News, NPR, Fox News.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T20:15:31.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "publishedAt": "2026-12-31T09:56:52.000Z"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-          "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-          "publishedAt": "2026-12-30T17:30:37.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2026-12-31T20:15:31.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 29,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1du05iw",
-      "track": "india",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "hook": "3 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: At least 60 dead after avalanche buries Kashmir village.",
-          "visual": {
-            "kind": "headline",
-            "text": "At least 60 dead after avalanche buries Kashmir village"
-          }
-        },
-        {
-          "text": "3 outlets are covering it, including NDTV, BBC News, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "3",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
         {
           "outlet": "NDTV",
-          "title": "\"Even Army Did Not Know Exact Situation\": Omar Abdullah On Avalanche Rescue Op Delay",
-          "url": "https://www.ndtv.com/india-news/gurez-valley-avalanche-omar-abdullah-on-avalanche-op-delay-even-army-did-not-know-exact-situation-12537536#publisher=newsstand",
-          "publishedAt": "2027-01-01T07:02:07.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T01:43:18.000Z"
+          "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
+          "publishedAt": "2027-01-01T14:26:55.000Z"
         },
         {
           "outlet": "NPR",
@@ -1014,8 +996,8 @@
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T07:02:07.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
+      "publishedAt": "2027-01-01T15:42:13.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
@@ -1023,7 +1005,7 @@
     {
       "id": "india-jamtv9",
       "track": "india",
-      "title": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+      "title": "Month before avalanche, protest at ill-fated Gurez village had warned of danger",
       "hook": "3 outlets on this india story",
       "segments": [
         {
@@ -1034,14 +1016,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM.",
+          "text": "The topic, in the outlets' own headline: Month before avalanche, protest at ill-fated Gurez village had warned of danger.",
           "visual": {
             "kind": "headline",
-            "text": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM"
+            "text": "Month before avalanche, protest at ill-fated Gurez village had warned of danger"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Hindu, The Indian Express, NDTV.",
+          "text": "3 outlets are covering it, including NDTV, Times of India, The Indian Express.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -1062,35 +1044,35 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece",
-          "publishedAt": "2027-01-01T06:49:32.000Z"
+          "outlet": "NDTV",
+          "title": "\"Please, Save Us\": MLA Of Avalanche-Hit Gurez In J&K Breaks Down, Makes An Appeal",
+          "url": "https://www.ndtv.com/india-news/please-save-us-mla-of-avalanche-hit-gurez-in-j-k-breaks-down-makes-an-appeal-12539283#publisher=newsstand",
+          "publishedAt": "2027-01-01T14:54:25.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "From devastation to rescue: Visuals show aftermath of Gurez avalanche and massive evacuation effort",
+          "url": "https://timesofindia.indiatimes.com/india/from-devastation-to-rescue-visuals-show-aftermath-of-gurez-avalanche-and-massive-evacuation-effort/articleshow/137222075.cms",
+          "publishedAt": "2027-01-01T11:48:28.000Z"
         },
         {
           "outlet": "The Indian Express",
           "title": "Month before avalanche, protest at ill-fated Gurez village had warned of danger",
           "url": "https://indianexpress.com/article/india/gurez-avalanche-kashmir-protest-death-toll-rescue-operation-11029188/",
           "publishedAt": "2027-01-01T05:37:09.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "A Month Before Avalanche, A Warning And Video Appeal From Gurez Villagers",
-          "url": "https://www.ndtv.com/india-news/gurez-avalanche-kashmir-gg-sheikh-village-a-month-before-avalanche-a-warning-and-video-appeal-from-gurez-villagers-12536988#publisher=newsstand",
-          "publishedAt": "2027-01-01T03:32:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T06:49:32.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 28,
+      "publishedAt": "2027-01-01T14:54:25.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1h8pyar",
+      "id": "india-xvcr0z",
       "track": "india",
-      "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+      "title": "13 died in another avalanche in Gurez, officials say",
       "hook": "3 outlets on this india story",
       "segments": [
         {
@@ -1101,14 +1083,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz.",
+          "text": "The topic, in the outlets' own headline: 13 died in another avalanche in Gurez, officials say.",
           "visual": {
             "kind": "headline",
-            "text": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz"
+            "text": "13 died in another avalanche in Gurez, officials say"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Hindu, The Indian Express, Times of India.",
+          "text": "3 outlets are covering it, including NDTV, Times of India, The Indian Express.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -1129,97 +1111,36 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
-          "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
-          "publishedAt": "2027-01-01T06:01:47.000Z"
-        },
-        {
-          "outlet": "The Indian Express",
-          "title": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz",
-          "url": "https://indianexpress.com/article/india/two-indian-seafarers-missing-oil-tanker-attack-strait-of-hormuz-mt-al-faya-11029082/",
-          "publishedAt": "2027-01-01T03:51:54.000Z"
+          "outlet": "NDTV",
+          "title": "72 Dead In Avalanches In J&K's Gurez, At Least 10 Still Missing As Extent Becomes Clearer",
+          "url": "https://www.ndtv.com/india-news/abdulahan-village-casualties-feared-as-another-avalanche-strikes-jammu-and-kashmirs-gurez-12538653#publisher=newsstand",
+          "publishedAt": "2027-01-01T14:35:20.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
-          "url": "https://timesofindia.indiatimes.com/india/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-near-strait-of-hormuz/articleshow/137214297.cms",
-          "publishedAt": "2027-01-01T02:37:19.000Z"
+          "title": "Evening Newswrap: Another avalanche hits Gurez, 13 bodies recovered; India rebuts Pakistan over Bangladesh claim & more",
+          "url": "https://timesofindia.indiatimes.com/india/evening-newswrap-another-avalanche-hits-gurez-13-bodies-recovered-india-rebuts-pakistan-over-bangladesh-claim-more/articleshow/137224962.cms",
+          "publishedAt": "2027-01-01T13:19:46.000Z"
+        },
+        {
+          "outlet": "The Indian Express",
+          "title": "13 died in another avalanche in Gurez, officials say",
+          "url": "https://indianexpress.com/article/india/avalanches-jammu-and-kashmir-abdulahan-died-separate-gurez-officials-say-11029699/",
+          "publishedAt": "2027-01-01T12:24:27.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T06:01:47.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 30,
+      "publishedAt": "2027-01-01T14:35:20.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
       "id": "science-oz76si",
       "track": "science",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Tornado hits LA as powerful storm upends California New Year celebrations.",
-          "visual": {
-            "kind": "headline",
-            "text": "Tornado hits LA as powerful storm upends California New Year celebrations"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including BBC News, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T02:52:11.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "publishedAt": "2026-12-31T12:23:21.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-01T02:52:11.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1e6lhgu",
-      "track": "science",
       "title": "What made California storms bad enough to postpone the Rose Parade",
-      "hook": "2 outlets on this science story",
+      "hook": "3 outlets on this science story",
       "segments": [
         {
           "text": "Here's a science story worth a minute of your time.",
@@ -1236,7 +1157,74 @@
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, The Verge.",
+          "text": "3 outlets are covering it, including The Verge, NPR, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "publishedAt": "2026-12-31T19:24:54.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "publishedAt": "2026-12-31T12:23:21.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T21:31:57.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2026-12-31T19:24:54.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-o4xg8r",
+      "track": "science",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: What’s Up: January 2027 Skywatching Tips from NASA.",
+          "visual": {
+            "kind": "headline",
+            "text": "What’s Up: January 2027 Skywatching Tips from NASA"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Guardian, NASA.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -1257,30 +1245,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T02:43:08.000Z"
+          "outlet": "The Guardian",
+          "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+          "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+          "publishedAt": "2027-01-01T16:03:57.000Z"
         },
         {
-          "outlet": "The Verge",
-          "title": "What made California storms bad enough to postpone the Rose Parade",
-          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-          "publishedAt": "2026-12-31T19:24:54.000Z"
+          "outlet": "NASA",
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "publishedAt": "2026-12-31T17:00:05.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T02:43:08.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 28,
+      "publishedAt": "2027-01-01T16:03:57.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "science-1q6c6nq",
+      "id": "science-1ox46lk",
       "track": "science",
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "hook": "1 outlet on this science story",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "hook": "2 outlets on this science story",
       "segments": [
         {
           "text": "Here's a science story worth a minute of your time.",
@@ -1290,18 +1278,18 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: APOD: 2026 December 31 – A Year of Launches.",
+          "text": "The topic, in the outlets' own headline: Physical AI’s big year came with warning signs of a possible slowdown.",
           "visual": {
             "kind": "headline",
-            "text": "APOD: 2026 December 31 – A Year of Launches"
+            "text": "Physical AI’s big year came with warning signs of a possible slowdown"
           }
         },
         {
-          "text": "It's being reported by NASA.",
+          "text": "2 outlets are covering it, including Ars Technica, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
+            "value": "2",
+            "label": "outlets covering this"
           }
         },
         {
@@ -1318,16 +1306,22 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NASA",
-          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-          "publishedAt": "2027-01-01T05:05:00.000Z"
+          "outlet": "Ars Technica",
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "publishedAt": "2027-01-01T12:00:59.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+          "publishedAt": "2026-12-31T06:00:42.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T05:05:00.000Z",
-      "generatedAt": "2027-01-01T07:11:19.448Z",
-      "estDurationSec": 25,
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "generatedAt": "2027-01-01T16:48:28.596Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     }
