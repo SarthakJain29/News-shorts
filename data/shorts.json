@@ -1,7 +1,117 @@
 {
-  "generatedAt": "2027-01-02T06:42:00.350Z",
+  "generatedAt": "2027-01-02T15:28:30.742Z",
   "mode": "live",
   "shorts": [
+    {
+      "id": "technology-1pol2j3",
+      "track": "technology",
+      "title": "What to expect at CES 2027",
+      "hook": "1 outlet on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: What to expect at CES 2027.",
+          "visual": {
+            "kind": "headline",
+            "text": "What to expect at CES 2027"
+          }
+        },
+        {
+          "text": "It's being reported by The Verge.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "What to expect at CES 2027",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "publishedAt": "2027-01-02T14:48:29.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-02T14:48:29.000Z",
+      "generatedAt": "2027-01-02T15:28:30.740Z",
+      "estDurationSec": 24,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "technology-8vm5un",
+      "track": "technology",
+      "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+      "hook": "1 outlet on this technology story",
+      "segments": [
+        {
+          "text": "Here's a technology story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look.",
+          "visual": {
+            "kind": "headline",
+            "text": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look"
+          }
+        },
+        {
+          "text": "It's being reported by The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "1",
+            "label": "outlet covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+          "url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+          "publishedAt": "2027-01-02T13:00:49.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-02T13:00:49.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
     {
       "id": "technology-17bmohf",
       "track": "technology",
@@ -52,126 +162,16 @@
       ],
       "location": null,
       "publishedAt": "2027-01-01T21:55:18.000Z",
-      "generatedAt": "2027-01-02T06:42:00.349Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "technology-1azpthf",
-      "track": "technology",
-      "title": "Black Box: The Chatbots | The Line | Episode 5",
-      "hook": "1 outlet on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Black Box: The Chatbots | The Line | Episode 5.",
-          "visual": {
-            "kind": "headline",
-            "text": "Black Box: The Chatbots | The Line | Episode 5"
-          }
-        },
-        {
-          "text": "It's being reported by The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Black Box: The Chatbots | The Line | Episode 5",
-          "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
-          "publishedAt": "2027-01-01T14:00:22.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-01T14:00:22.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "technology-h2ydax",
-      "track": "technology",
-      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "hook": "1 outlet on this technology story",
-      "segments": [
-        {
-          "text": "Here's a technology story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Exotic quantum vortexes can be modeled with soap bubbles.",
-          "visual": {
-            "kind": "headline",
-            "text": "Exotic quantum vortexes can be modeled with soap bubbles"
-          }
-        },
-        {
-          "text": "It's being reported by Ars Technica.",
-          "visual": {
-            "kind": "number",
-            "value": "1",
-            "label": "outlet covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-          "publishedAt": "2027-01-01T19:01:50.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-01T19:01:50.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 25,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-oqahvm",
+      "id": "sports-wbqvbo",
       "track": "sports",
-      "title": "I'm happy to have Calvert-Lewin - Farke",
-      "hook": "2 outlets on this sports story",
+      "title": "Benitez appointed as Ipswich boss",
+      "hook": "3 outlets on this sports story",
       "segments": [
         {
           "text": "Here's a sports story worth a minute of your time.",
@@ -181,17 +181,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: I'm happy to have Calvert-Lewin - Farke.",
+          "text": "The topic, in the outlets' own headline: Benitez appointed as Ipswich boss.",
           "visual": {
             "kind": "headline",
-            "text": "I'm happy to have Calvert-Lewin - Farke"
+            "text": "Benitez appointed as Ipswich boss"
           }
         },
         {
-          "text": "2 outlets are covering it, including The Guardian, BBC Sport.",
+          "text": "3 outlets are covering it, including BBC Sport, Al Jazeera, The Guardian.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -208,91 +208,36 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-          "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
-          "publishedAt": "2027-01-01T23:20:45.000Z"
-        },
         {
           "outlet": "BBC Sport",
-          "title": "I'm happy to have Calvert-Lewin - Farke",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T22:46:49.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-01T23:20:45.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "sports-1isfrsj",
-      "track": "sports",
-      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-      "hook": "2 outlets on this sports story",
-      "segments": [
-        {
-          "text": "Here's a sports story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
+          "title": "Benitez appointed as Ipswich boss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T12:48:39.000Z"
         },
-        {
-          "text": "The topic, in the outlets' own headline: Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury.",
-          "visual": {
-            "kind": "headline",
-            "text": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Al Jazeera, BBC Sport.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-          "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-          "publishedAt": "2027-01-02T05:59:33.000Z"
+          "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+          "publishedAt": "2027-01-02T12:39:03.000Z"
         },
         {
-          "outlet": "BBC Sport",
-          "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T19:08:26.000Z"
+          "outlet": "The Guardian",
+          "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+          "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
+          "publishedAt": "2027-01-02T11:16:33.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T05:59:33.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 27,
+      "publishedAt": "2027-01-02T12:48:39.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "sports-94yshq",
+      "id": "sports-zbk0pq",
       "track": "sports",
-      "title": "Littler to face Humphries in titanic semi-final tie",
+      "title": "Raducanu makes winning return in United Cup",
       "hook": "2 outlets on this sports story",
       "segments": [
         {
@@ -303,10 +248,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Littler to face Humphries in titanic semi-final tie.",
+          "text": "The topic, in the outlets' own headline: Raducanu makes winning return in United Cup.",
           "visual": {
             "kind": "headline",
-            "text": "Littler to face Humphries in titanic semi-final tie"
+            "text": "Raducanu makes winning return in United Cup"
           }
         },
         {
@@ -332,21 +277,149 @@
       "sources": [
         {
           "outlet": "BBC Sport",
-          "title": "Littler to face Humphries in titanic semi-final tie",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-02T00:03:42.000Z"
+          "title": "Raducanu makes winning return in United Cup",
+          "url": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T11:34:29.000Z"
         },
         {
           "outlet": "The Guardian",
-          "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
-          "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
-          "publishedAt": "2027-01-01T23:36:54.000Z"
+          "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
+          "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+          "publishedAt": "2027-01-02T03:59:28.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T00:03:42.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "publishedAt": "2027-01-02T11:34:29.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
       "estDurationSec": 26,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "sports-ngbtji",
+      "track": "sports",
+      "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+      "hook": "2 outlets on this sports story",
+      "segments": [
+        {
+          "text": "Here's a sports story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Pochettino sees 'a lot of positives' despite Brighton defeat.",
+          "visual": {
+            "kind": "headline",
+            "text": "Pochettino sees 'a lot of positives' despite Brighton defeat"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including BBC Sport, The Guardian.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "BBC Sport",
+          "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T15:23:25.000Z"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Brighton put brakes on Manchester United revival with thrilling 4-2 victory",
+          "url": "https://www.theguardian.com/football/2027/jan/02/brighton-manchester-united-premier-league-match-report",
+          "publishedAt": "2027-01-02T14:43:07.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-02T15:23:25.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 27,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "finance-ss70if",
+      "track": "finance",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "hook": "3 outlets on this finance story",
+      "segments": [
+        {
+          "text": "Here's a finance story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: 2026 was the year that AI became impossible to ignore.",
+          "visual": {
+            "kind": "headline",
+            "text": "2026 was the year that AI became impossible to ignore"
+          }
+        },
+        {
+          "text": "3 outlets are covering it, including The Guardian, Ars Technica, NPR.",
+          "visual": {
+            "kind": "number",
+            "value": "3",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+          "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+          "publishedAt": "2027-01-02T06:00:43.000Z"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "publishedAt": "2027-01-01T12:00:59.000Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "2026 was the year that AI became impossible to ignore",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+          "publishedAt": "2026-12-31T17:31:03.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-02T06:00:43.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
@@ -354,7 +427,7 @@
       "id": "finance-kooha6",
       "track": "finance",
       "title": "US raises tariffs on Canadian vehicles, auto parts",
-      "hook": "4 outlets on this finance story",
+      "hook": "3 outlets on this finance story",
       "segments": [
         {
           "text": "Here's a finance story worth a minute of your time.",
@@ -371,10 +444,10 @@
           }
         },
         {
-          "text": "4 outlets are covering it, including DW, BBC News, The Guardian.",
+          "text": "3 outlets are covering it, including DW, BBC News, NPR.",
           "visual": {
             "kind": "number",
-            "value": "4",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -404,12 +477,6 @@
           "publishedAt": "2027-01-01T04:10:27.000Z"
         },
         {
-          "outlet": "The Guardian",
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "publishedAt": "2026-12-31T23:20:27.000Z"
-        },
-        {
           "outlet": "NPR",
           "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
           "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
@@ -418,74 +485,13 @@
       ],
       "location": null,
       "publishedAt": "2027-01-01T08:37:00.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 27,
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "finance-1qs2zy8",
-      "track": "finance",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "hook": "2 outlets on this finance story",
-      "segments": [
-        {
-          "text": "Here's a finance story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Oil price jumps after Trump said to be weighing up fresh strikes on Iran.",
-          "visual": {
-            "kind": "headline",
-            "text": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including MarketWatch, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-          "publishedAt": "2027-01-02T02:26:00.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-          "publishedAt": "2026-12-31T17:05:15.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-02T02:26:00.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 28,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "finance-cpndc1",
+      "id": "finance-1f6gjcp",
       "track": "finance",
       "title": "Energy bills rise for millions as price cap jumps by 26%",
       "hook": "2 outlets on this finance story",
@@ -533,22 +539,22 @@
         },
         {
           "outlet": "The Guardian",
-          "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
-          "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
-          "publishedAt": "2027-01-01T10:00:17.000Z"
+          "title": "Energy bills jump: how to switch providers and is it worth it?",
+          "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+          "publishedAt": "2026-12-31T15:08:33.000Z"
         }
       ],
       "location": null,
       "publishedAt": "2027-01-01T10:43:50.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-15mf5ud",
+      "id": "politics-19nh6ss",
       "track": "politics",
-      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "title": "Trump holds news conference on renewed attacks on Iran",
       "hook": "3 outlets on this politics story",
       "segments": [
         {
@@ -559,14 +565,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Trump promises a 'free Cuba' at meeting of Latin American allies.",
+          "text": "The topic, in the outlets' own headline: Trump holds news conference on renewed attacks on Iran.",
           "visual": {
             "kind": "headline",
-            "text": "Trump promises a 'free Cuba' at meeting of Latin American allies"
+            "text": "Trump holds news conference on renewed attacks on Iran"
           }
         },
         {
-          "text": "3 outlets are covering it, including The Guardian, Fox News, NPR.",
+          "text": "3 outlets are covering it, including NPR, The Guardian, Fox News.",
           "visual": {
             "kind": "number",
             "value": "3",
@@ -587,35 +593,35 @@
       "coverage": [],
       "sources": [
         {
+          "outlet": "NPR",
+          "title": "Trump holds news conference on renewed attacks on Iran",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+          "publishedAt": "2027-01-02T13:06:16.000Z"
+        },
+        {
           "outlet": "The Guardian",
-          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-          "publishedAt": "2027-01-01T01:02:27.000Z"
+          "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+          "publishedAt": "2027-01-02T02:24:40.000Z"
         },
         {
           "outlet": "Fox News",
-          "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-          "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
-          "publishedAt": "2027-01-01T00:28:50.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-          "publishedAt": "2026-12-30T12:19:32.000Z"
+          "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+          "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+          "publishedAt": "2027-01-02T00:23:08.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-01T01:02:27.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 28,
+      "publishedAt": "2027-01-02T13:06:16.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "politics-hqg2tw",
+      "id": "politics-1ae0k5z",
       "track": "politics",
-      "title": "What we know about US and Israel's latest strikes on Iran",
+      "title": "Burnham says UK does not support US-Israel strikes on Iran",
       "hook": "2 outlets on this politics story",
       "segments": [
         {
@@ -626,14 +632,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What we know about US and Israel's latest strikes on Iran.",
+          "text": "The topic, in the outlets' own headline: Burnham says UK does not support US-Israel strikes on Iran.",
           "visual": {
             "kind": "headline",
-            "text": "What we know about US and Israel's latest strikes on Iran"
+            "text": "Burnham says UK does not support US-Israel strikes on Iran"
           }
         },
         {
-          "text": "2 outlets are covering it, including BBC News, Fox News.",
+          "text": "2 outlets are covering it, including BBC News, The Guardian.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -655,21 +661,21 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "What we know about US and Israel's latest strikes on Iran",
-          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-02T06:21:36.000Z"
+          "title": "Burnham says UK does not support US-Israel strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T15:11:15.000Z"
         },
         {
-          "outlet": "Fox News",
-          "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
-          "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
-          "publishedAt": "2027-01-02T03:29:27.000Z"
+          "outlet": "The Guardian",
+          "title": "UK does not support Iran strikes, says Burnham after urging Trump to consider ‘alternatives’",
+          "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+          "publishedAt": "2027-01-02T15:06:31.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T06:21:36.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 28,
+      "publishedAt": "2027-01-02T15:11:15.000Z",
+      "generatedAt": "2027-01-02T15:28:30.741Z",
+      "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
@@ -729,16 +735,16 @@
       ],
       "location": null,
       "publishedAt": "2027-01-01T21:33:54.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-11waesa",
+      "id": "world-r9ppi4",
       "track": "world",
-      "title": "US and Israel attack Iran again: What we know so far",
-      "hook": "2 outlets on this world story",
+      "title": "Iranians brace for wider war as US, Israel strike",
+      "hook": "3 outlets on this world story",
       "segments": [
         {
           "text": "Here's a world story worth a minute of your time.",
@@ -748,17 +754,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: US and Israel attack Iran again: What we know so far.",
+          "text": "The topic, in the outlets' own headline: Iranians brace for wider war as US, Israel strike.",
           "visual": {
             "kind": "headline",
-            "text": "US and Israel attack Iran again: What we know so far"
+            "text": "Iranians brace for wider war as US, Israel strike"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, NPR.",
+          "text": "3 outlets are covering it, including Al Jazeera, DW, NPR.",
           "visual": {
             "kind": "number",
-            "value": "2",
+            "value": "3",
             "label": "outlets covering this"
           }
         },
@@ -777,9 +783,15 @@
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "US and Israel attack Iran again: What we know so far",
-          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-          "publishedAt": "2027-01-02T04:35:53.000Z"
+          "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "publishedAt": "2027-01-02T14:43:40.000Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "Iranians brace for wider war as US, Israel strike",
+          "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2027-01-02T14:03:00.000Z"
         },
         {
           "outlet": "NPR",
@@ -789,16 +801,16 @@
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T04:35:53.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "publishedAt": "2027-01-02T14:43:40.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
       "estDurationSec": 27,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "world-1273lha",
+      "id": "world-hqg2tw",
       "track": "world",
-      "title": "New year storm hits California",
+      "title": "What we know about US and Israel's latest strikes on Iran",
       "hook": "2 outlets on this world story",
       "segments": [
         {
@@ -809,14 +821,14 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: New year storm hits California.",
+          "text": "The topic, in the outlets' own headline: What we know about US and Israel's latest strikes on Iran.",
           "visual": {
             "kind": "headline",
-            "text": "New year storm hits California"
+            "text": "What we know about US and Israel's latest strikes on Iran"
           }
         },
         {
-          "text": "2 outlets are covering it, including Al Jazeera, NPR.",
+          "text": "2 outlets are covering it, including BBC News, Fox News.",
           "visual": {
             "kind": "number",
             "value": "2",
@@ -836,171 +848,92 @@
       "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
       "coverage": [],
       "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T15:20:32.000Z"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+          "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+          "publishedAt": "2027-01-02T03:29:27.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-02T15:20:32.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "world-1p911wl",
+      "track": "world",
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "hook": "2 outlets on this world story",
+      "segments": [
+        {
+          "text": "Here's a world story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Photos: Aftermath of US-Israeli strikes on Iran.",
+          "visual": {
+            "kind": "headline",
+            "text": "Photos: Aftermath of US-Israeli strikes on Iran"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NPR, Al Jazeera.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Photos; See the aftermath of U.S.-Israel strikes",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+          "publishedAt": "2027-01-02T15:07:59.000Z"
+        },
         {
           "outlet": "Al Jazeera",
-          "title": "California hit by flash floods on New Year’s Day",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-          "publishedAt": "2027-01-02T01:07:09.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "publishedAt": "2026-12-31T12:23:21.000Z"
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "publishedAt": "2027-01-02T13:24:32.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T01:07:09.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 25,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "world-1v42mrk",
-      "track": "world",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "hook": "2 outlets on this world story",
-      "segments": [
-        {
-          "text": "Here's a world story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Cuba says drones targeted in US strikes were for 'defensive' use.",
-          "visual": {
-            "kind": "headline",
-            "text": "Cuba says drones targeted in US strikes were for 'defensive' use"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including NPR, BBC News.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
-          "publishedAt": "2027-01-02T03:38:24.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T18:18:02.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-02T03:38:24.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 27,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "india-1du05iw",
-      "track": "india",
-      "title": "Kashmir avalanches kill at least 72 people",
-      "hook": "5 outlets on this india story",
-      "segments": [
-        {
-          "text": "Here's a india story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Kashmir avalanches kill at least 72 people.",
-          "visual": {
-            "kind": "headline",
-            "text": "Kashmir avalanches kill at least 72 people"
-          }
-        },
-        {
-          "text": "5 outlets are covering it, including The Hindu, NDTV, NPR.",
-          "visual": {
-            "kind": "number",
-            "value": "5",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
-          "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
-          "publishedAt": "2027-01-02T06:05:04.000Z"
-        },
-        {
-          "outlet": "NDTV",
-          "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
-          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
-          "publishedAt": "2027-01-02T03:16:19.000Z"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Avalanches kill dozens in the Indian Himalayas",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
-          "publishedAt": "2027-01-01T23:13:48.000Z"
-        },
-        {
-          "outlet": "Times of India",
-          "title": "Death toll in avalanche-hit Gurez valley rises to 72, overall 85, one rescued alive",
-          "url": "https://timesofindia.indiatimes.com/india/death-toll-in-avalanche-hit-gurez-valley-rises-to-72-overall-85-one-rescued-alive/articleshow/137232754.cms",
-          "publishedAt": "2027-01-01T18:49:50.000Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Kashmir avalanches kill at least 72 people",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T18:29:39.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-02T06:05:04.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "publishedAt": "2027-01-02T15:07:59.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
       "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-1joa5kp",
+      "id": "india-zmtfcd",
       "track": "india",
-      "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
-      "hook": "3 outlets on this india story",
+      "title": "Safety of Indians in West Asia is the highest priority, says PM Modi",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -1010,17 +943,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes.",
+          "text": "The topic, in the outlets' own headline: Safety of Indians in West Asia is the highest priority, says PM Modi.",
           "visual": {
             "kind": "headline",
-            "text": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes"
+            "text": "Safety of Indians in West Asia is the highest priority, says PM Modi"
           }
         },
         {
-          "text": "3 outlets are covering it, including NDTV, The Hindu, Times of India.",
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -1038,36 +971,30 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "NDTV",
-          "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
-          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746#publisher=newsstand",
-          "publishedAt": "2027-01-02T05:49:33.000Z"
-        },
-        {
           "outlet": "The Hindu",
-          "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
-          "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
-          "publishedAt": "2027-01-02T05:21:54.000Z"
+          "title": "Safety of Indians in West Asia is the highest priority, says PM Modi",
+          "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
+          "publishedAt": "2027-01-02T15:18:25.000Z"
         },
         {
           "outlet": "Times of India",
-          "title": "West Asia crisis: Multiple Air India long hauls diverting; flights to, via region to be impacted",
-          "url": "https://timesofindia.indiatimes.com/india/west-asia-crisis-multiple-air-india-long-hauls-diverting-flights-to-via-region-to-be-impacted/articleshow/137239586.cms",
-          "publishedAt": "2027-01-02T05:01:57.000Z"
+          "title": "West Asia conflict: India sets up 24x7 MEA control room for assistance to citizens",
+          "url": "https://timesofindia.indiatimes.com/india/west-asia-conflict-india-sets-up-24x7-mea-control-room-for-assistance-to-citizens/articleshow/137246256.cms",
+          "publishedAt": "2027-01-02T10:53:49.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T05:49:33.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "publishedAt": "2027-01-02T15:18:25.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
       "estDurationSec": 29,
       "audio": null,
       "provider": "mock"
     },
     {
-      "id": "india-10r4npb",
+      "id": "india-5nl1y",
       "track": "india",
-      "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
-      "hook": "3 outlets on this india story",
+      "title": "PM Modi chairs key security meet as West Asia hostilities escalate",
+      "hook": "2 outlets on this india story",
       "segments": [
         {
           "text": "Here's a india story worth a minute of your time.",
@@ -1077,17 +1004,17 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K.",
+          "text": "The topic, in the outlets' own headline: PM Modi chairs key security meet as West Asia hostilities escalate.",
           "visual": {
             "kind": "headline",
-            "text": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K"
+            "text": "PM Modi chairs key security meet as West Asia hostilities escalate"
           }
         },
         {
-          "text": "3 outlets are covering it, including Times of India, The Hindu, NDTV.",
+          "text": "2 outlets are covering it, including NDTV, Times of India.",
           "visual": {
             "kind": "number",
-            "value": "3",
+            "value": "2",
             "label": "outlets covering this"
           }
         },
@@ -1105,27 +1032,82 @@
       "coverage": [],
       "sources": [
         {
-          "outlet": "Times of India",
-          "title": "'Standing shoulder to shoulder': Army steps up rescue efforts in avalanche-hit Gurez Valley as toll reaches 72",
-          "url": "https://timesofindia.indiatimes.com/india/standing-shoulder-to-shoulder-army-steps-up-rescue-efforts-in-avalanche-hit-gurez-valley-as-toll-reaches-72/articleshow/137240842.cms",
-          "publishedAt": "2027-01-02T06:13:59.000Z"
-        },
-        {
-          "outlet": "The Hindu",
-          "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
-          "publishedAt": "2027-01-02T05:49:15.000Z"
-        },
-        {
           "outlet": "NDTV",
-          "title": "Army Rescues 120 In Avalanche-Hit Gurez, Mobile Services Restored In Niru",
-          "url": "https://www.ndtv.com/india-news/army-rescues-120-in-avalanche-hit-gurez-mobile-services-restored-in-niru-12539896#publisher=newsstand",
-          "publishedAt": "2027-01-01T18:32:08.000Z"
+          "title": "PM Modi Chairs Cabinet Committee On Security Meet On Middle East Conflict",
+          "url": "https://www.ndtv.com/india-news/us-iran-war-pm-modi-chairs-cabinet-committee-on-security-meet-on-middle-east-conflict-12541784#publisher=newsstand",
+          "publishedAt": "2027-01-02T10:13:45.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "PM Modi chairs key security meet as West Asia hostilities escalate",
+          "url": "https://timesofindia.indiatimes.com/india/india-stands-ready-to-contribute-to-restoring-peace-pm-modi-urges-restraint-as-middle-east-conflict-flares-up-again-to-hold-security-meeting/articleshow/137241569.cms",
+          "publishedAt": "2027-01-02T07:04:34.000Z"
         }
       ],
       "location": null,
-      "publishedAt": "2027-01-02T06:13:59.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "publishedAt": "2027-01-02T10:13:45.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
+      "estDurationSec": 28,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "india-lw7kkr",
+      "track": "india",
+      "title": "Trade agreements to create more jobs, says PM Modi at Rozgar Mela",
+      "hook": "2 outlets on this india story",
+      "segments": [
+        {
+          "text": "Here's a india story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Trade agreements to create more jobs, says PM Modi at Rozgar Mela.",
+          "visual": {
+            "kind": "headline",
+            "text": "Trade agreements to create more jobs, says PM Modi at Rozgar Mela"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including The Hindu, Times of India.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Trade agreements to create more jobs, says PM Modi at Rozgar Mela",
+          "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+          "publishedAt": "2027-01-02T15:12:50.000Z"
+        },
+        {
+          "outlet": "Times of India",
+          "title": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela",
+          "url": "https://timesofindia.indiatimes.com/india/markets-abroad-jobs-at-home-pm-modi-hails-mega-trade-deals-at-rozgar-mela/articleshow/137242576.cms",
+          "publishedAt": "2027-01-02T07:50:40.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-02T15:12:50.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
       "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
@@ -1133,7 +1115,7 @@
     {
       "id": "science-1e6lhgu",
       "track": "science",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "hook": "3 outlets on this science story",
       "segments": [
         {
@@ -1144,10 +1126,10 @@
           }
         },
         {
-          "text": "The topic, in the outlets' own headline: What made California storms bad enough to postpone the Rose Parade.",
+          "text": "The topic, in the outlets' own headline: Rose Bowl halted for first time as tornado and heavy rain slam LA.",
           "visual": {
             "kind": "headline",
-            "text": "What made California storms bad enough to postpone the Rose Parade"
+            "text": "Rose Bowl halted for first time as tornado and heavy rain slam LA"
           }
         },
         {
@@ -1173,7 +1155,7 @@
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
           "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2027-01-01T21:48:47.000Z"
         },
@@ -1192,8 +1174,69 @@
       ],
       "location": null,
       "publishedAt": "2027-01-01T21:48:47.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 28,
+      "generatedAt": "2027-01-02T15:28:30.742Z",
+      "estDurationSec": 29,
+      "audio": null,
+      "provider": "mock"
+    },
+    {
+      "id": "science-1w6sqwr",
+      "track": "science",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "hook": "2 outlets on this science story",
+      "segments": [
+        {
+          "text": "Here's a science story worth a minute of your time.",
+          "visual": {
+            "kind": "headline",
+            "text": "Developing story"
+          }
+        },
+        {
+          "text": "The topic, in the outlets' own headline: Kashmir avalanches kill at least 72 people.",
+          "visual": {
+            "kind": "headline",
+            "text": "Kashmir avalanches kill at least 72 people"
+          }
+        },
+        {
+          "text": "2 outlets are covering it, including NPR, BBC News.",
+          "visual": {
+            "kind": "number",
+            "value": "2",
+            "label": "outlets covering this"
+          }
+        },
+        {
+          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
+          "visual": null
+        },
+        {
+          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
+          "visual": null
+        }
+      ],
+      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
+      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
+      "coverage": [],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Avalanches kill dozens in the Indian Himalayas",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+          "publishedAt": "2027-01-01T23:13:48.000Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Kashmir avalanches kill at least 72 people",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T18:29:39.000Z"
+        }
+      ],
+      "location": null,
+      "publishedAt": "2027-01-01T23:13:48.000Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
+      "estDurationSec": 26,
       "audio": null,
       "provider": "mock"
     },
@@ -1253,69 +1296,8 @@
       ],
       "location": null,
       "publishedAt": "2027-01-01T16:03:57.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
+      "generatedAt": "2027-01-02T15:28:30.742Z",
       "estDurationSec": 26,
-      "audio": null,
-      "provider": "mock"
-    },
-    {
-      "id": "science-1ox46lk",
-      "track": "science",
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "hook": "2 outlets on this science story",
-      "segments": [
-        {
-          "text": "Here's a science story worth a minute of your time.",
-          "visual": {
-            "kind": "headline",
-            "text": "Developing story"
-          }
-        },
-        {
-          "text": "The topic, in the outlets' own headline: Physical AI’s big year came with warning signs of a possible slowdown.",
-          "visual": {
-            "kind": "headline",
-            "text": "Physical AI’s big year came with warning signs of a possible slowdown"
-          }
-        },
-        {
-          "text": "2 outlets are covering it, including Ars Technica, The Guardian.",
-          "visual": {
-            "kind": "number",
-            "value": "2",
-            "label": "outlets covering this"
-          }
-        },
-        {
-          "text": "This short was prepared in offline mode, so we haven't written a full explainer yet.",
-          "visual": null
-        },
-        {
-          "text": "Tap the sources button to read the original reporting, and check back after the next refresh.",
-          "visual": null
-        }
-      ],
-      "whyItMatters": "A full explainer will be generated when an AI provider is available. Until then, the original sources are one tap away.",
-      "context": "This card was produced by the offline fallback writer, which never rewrites article text.",
-      "coverage": [],
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-          "publishedAt": "2027-01-01T12:00:59.000Z"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-          "publishedAt": "2026-12-31T06:00:42.000Z"
-        }
-      ],
-      "location": null,
-      "publishedAt": "2027-01-01T12:00:59.000Z",
-      "generatedAt": "2027-01-02T06:42:00.350Z",
-      "estDurationSec": 28,
       "audio": null,
       "provider": "mock"
     }
